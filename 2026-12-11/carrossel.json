@@ -1,0 +1,63 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no trabalho",
+   "title": "5 formas de a IA te poupar horas.",
+   "sub": "Sem precisares de ser [especialista]."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Resumir reuniões",
+   "body": "Cola as tuas notas e pede o essencial.",
+   "try": "«Resume estas notas em decisões, tarefas e responsáveis.»"
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Responder a emails",
+   "body": "Pede um rascunho e adapta ao teu estilo.",
+   "try": "«Responde de forma cordial e recusa a reunião de sexta.»"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Preparar apresentações",
+   "body": "Pede uma estrutura a partir de um tema ou documento.",
+   "try": "«Cria a estrutura de 8 slides para apresentar os resultados do trimestre.»"
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Folhas de cálculo",
+   "body": "Pede ajuda com fórmulas ou para explicar os teus números.",
+   "try": "«Que fórmula soma as vendas por mês nesta tabela?»"
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Traduzir e rever",
+   "body": "Textos noutras línguas ou erros corrigidos num instante.",
+   "try": "«Revê este texto e corrige os erros sem mudar o tom.»"
+  },
+  {
+   "kind": "end",
+   "kicker": "Atenção",
+   "title": "Respeita as regras da tua empresa.",
+   "body": "Antes de colar documentos de trabalho, confirma que ferramentas de IA estão autorizadas.",
+   "cta1": "Guarda este post para segunda-feira.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "5 formas de a IA te poupar horas no trabalho.",
+  "1: Resumir reuniões em decisões, tarefas e responsáveis.",
+  "2: Responder a emails a partir de um rascunho.",
+  "3: Preparar a estrutura de apresentações.",
+  "4: Ajuda com fórmulas em folhas de cálculo.",
+  "5: Traduzir e rever textos.",
+  "Atenção: respeita as regras da tua empresa sobre ferramentas de IA."
+ ],
+ "caption": "5 tarefas do dia a dia em que a IA te pode poupar horas:\n\n1. Resumir reuniões\n2. Responder a emails\n3. Preparar apresentações\n4. Fórmulas e folhas de cálculo\n5. Traduzir e rever textos\n\nSó uma regra: antes de colar documentos de trabalho, confirma o que a tua empresa permite.\n\nQual destas já usas? E qual vais experimentar?\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #produtividade #trabalho"
+}

@@ -1,0 +1,65 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no dia a dia",
+   "title": "Esta imagem é real?",
+   "sub": "[6 pistas] para detetar imagens criadas por IA."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Olha para as mãos",
+   "body": "Dedos a mais, a menos ou fundidos ainda são um sinal frequente."
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Lê o texto",
+   "body": "Letras deformadas ou palavras sem sentido em placas e rótulos denunciam muitas imagens falsas."
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Observa o fundo",
+   "body": "Objetos que se derretem uns nos outros, linhas que não batem certo, rostos desfocados de forma estranha."
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Pele perfeita demais",
+   "body": "Um aspeto liso, brilhante, quase de plástico, é típico de muitas imagens geradas."
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Luz e sombras",
+   "body": "Sombras em direções diferentes ou reflexos que não correspondem à cena."
+  },
+  {
+   "kind": "tip",
+   "num": "06",
+   "title": "Procura a origem",
+   "body": "Faz uma pesquisa inversa de imagem, por exemplo com o Google Lens, e vê quem a publicou primeiro."
+  },
+  {
+   "kind": "end",
+   "kicker": "Atenção",
+   "title": "Nenhuma pista é infalível.",
+   "body": "As imagens geradas melhoram todos os meses. Na dúvida, confirma a fonte antes de partilhar.",
+   "cta1": "Guarda este post para a próxima imagem duvidosa.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "Esta imagem é real? 6 pistas para detetar imagens criadas por IA.",
+  "1: Olha para as mãos: dedos a mais, a menos ou fundidos.",
+  "2: Lê o texto: letras deformadas ou palavras sem sentido.",
+  "3: Observa o fundo: objetos que se derretem, linhas que não batem certo.",
+  "4: Pele perfeita demais, com aspeto de plástico.",
+  "5: Luz e sombras incoerentes.",
+  "6: Procura a origem com uma pesquisa inversa de imagem.",
+  "Atenção: nenhuma pista é infalível. Confirma a fonte antes de partilhar."
+ ],
+ "caption": "Já partilhaste uma imagem que afinal tinha sido criada por IA? Acontece a muita gente.\n\n6 pistas para desconfiar: mãos, texto, fundo, pele perfeita demais, luz e sombras, e a origem da imagem.\n\nNenhuma é infalível, por isso o melhor reflexo continua a ser: na dúvida, não partilhes antes de confirmar a fonte.\n\nQual destas pistas não conhecias?\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #desinformacao"
+}

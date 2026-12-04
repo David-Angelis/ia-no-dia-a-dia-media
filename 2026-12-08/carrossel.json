@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no dia a dia",
+   "title": "O que é, afinal, uma IA?",
+   "sub": "Explicado [sem jargão], em 1 minuto."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Um aluno que leu quase tudo",
+   "body": "Uma IA como o ChatGPT ou o Claude aprendeu com enormes quantidades de texto: livros, sites, artigos."
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Adivinha a palavra seguinte",
+   "body": "Quando lhe escreves, calcula qual é a continuação mais provável, palavra a palavra. Por isso as respostas soam tão naturais."
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Não pensa como nós",
+   "body": "Não tem opiniões nem sentimentos. Reconhece padrões na linguagem e, por isso, também pode errar com toda a confiança."
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Para que serve, então?",
+   "body": "Algumas tarefas em que ajuda mesmo:",
+   "chips": [
+    "Escrever e rever textos",
+    "Resumir documentos",
+    "Explicar temas difíceis",
+    "Dar ideias",
+    "Traduzir"
+   ]
+  },
+  {
+   "kind": "end",
+   "kicker": "Em resumo",
+   "title": "Uma ferramenta poderosa, não um cérebro.",
+   "body": "Usa-a para ganhar tempo, mas mantém sempre o teu espírito crítico.",
+   "cta1": "Partilha com quem ainda não percebe o que é a IA.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "O que é, afinal, uma IA? Explicado sem jargão, em 1 minuto.",
+  "1: Um aluno que leu quase tudo. A IA aprendeu com enormes quantidades de texto.",
+  "2: Adivinha a palavra seguinte. Calcula a continuação mais provável, palavra a palavra.",
+  "3: Não pensa como nós. Reconhece padrões e pode errar com confiança.",
+  "4: Para que serve: escrever, resumir, explicar, dar ideias, traduzir.",
+  "Em resumo: uma ferramenta poderosa, não um cérebro. Mantém o espírito crítico."
+ ],
+ "caption": "Toda a gente fala de IA, mas o que é, afinal?\n\nEm poucas palavras: um programa que aprendeu com milhões de textos e que, quando lhe escreves, calcula a resposta mais provável, palavra a palavra.\n\nNão pensa, não sente e pode enganar-se. Mas, bem usada, poupa-te muito tempo.\n\nQue dúvida tens sobre IA? Pergunta nos comentários e respondo num próximo post.\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal"
+}

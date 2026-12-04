@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no dia a dia",
+   "title": "Cuidado com o que contas à IA.",
+   "sub": "5 coisas que [nunca] deves partilhar."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Palavras-passe e códigos",
+   "body": "Nenhum assistente de IA precisa deles. Nunca."
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Dados bancários",
+   "body": "IBAN, números de cartão, códigos de acesso ao banco."
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Documentos de identificação",
+   "body": "Cartão de Cidadão, NIF, passaporte, número da Segurança Social."
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Dados de outras pessoas",
+   "body": "Saúde, moradas ou contactos de familiares, clientes ou colegas."
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Segredos da empresa",
+   "body": "Contratos, dados de clientes ou estratégias internas, a não ser que a tua empresa o autorize."
+  },
+  {
+   "kind": "end",
+   "kicker": "Regra simples",
+   "title": "Se não o dirias a um desconhecido, não o escrevas.",
+   "body": "Vê as definições de privacidade da tua IA: algumas usam as conversas para treino e deixam-te desativar isso.",
+   "cta1": "Guarda este post e partilha com quem usa IA todos os dias.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "Cuidado com o que contas à IA: 5 coisas que nunca deves partilhar.",
+  "1: Palavras-passe e códigos.",
+  "2: Dados bancários.",
+  "3: Documentos de identificação.",
+  "4: Dados de outras pessoas.",
+  "5: Segredos da empresa.",
+  "Regra simples: se não o dirias a um desconhecido, não o escrevas."
+ ],
+ "caption": "A IA é útil, mas não é um cofre.\n\nNunca partilhes: palavras-passe, dados bancários, documentos de identificação, dados de outras pessoas e informação confidencial da empresa.\n\nRegra simples: se não o dirias a um desconhecido, não o escrevas.\n\nE vai às definições de privacidade da tua IA: muitas deixam-te impedir que as conversas sejam usadas para treino.\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #privacidade #seguranca"
+}

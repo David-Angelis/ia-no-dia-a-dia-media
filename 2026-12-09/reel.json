@@ -1,0 +1,40 @@
+{
+ "scenes": [
+  {
+   "kind": "hook",
+   "a": "O teu filho liga a pedir dinheiro com urgência…",
+   "b": "…mas e se não for ele?"
+  },
+  {
+   "kind": "label",
+   "label": "Isto já acontece",
+   "title": "Voz clonada por IA.",
+   "body": "Bastam alguns segundos de áudio, por exemplo de um vídeo nas redes, para imitar uma voz."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Desliga e liga tu.",
+   "card": "Liga de volta para o número que já conheces dessa pessoa."
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Combina uma palavra-código.",
+   "card": "Uma palavra secreta da família, que só vocês sabem."
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Desconfia da urgência.",
+   "card": "Pressa, segredo e pagamentos imediatos são sinais clássicos de burla."
+  },
+  {
+   "kind": "end",
+   "title": "Na dúvida, não transfiras. Confirma primeiro.",
+   "cta": "Partilha com a tua família"
+  }
+ ],
+ "music": 2,
+ "caption": "Uma chamada com a voz de alguém que amas, a pedir dinheiro com urgência. Com a IA, esta burla está a tornar-se mais fácil.\n\n3 reflexos que te protegem:\n1. Desliga e liga tu para o número que conheces\n2. Combina uma palavra-código com a família\n3. Desconfia sempre da pressa e do segredo\n\nPartilha com os teus pais e avós: são os alvos preferidos.\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #burla #seguranca"
+}

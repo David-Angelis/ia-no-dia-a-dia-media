@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "kind": "hook",
+   "a": "Um relatório de 40 páginas…",
+   "b": "…e só tens 5 minutos?"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Dá-lhe o documento.",
+   "card": "Na maioria dos assistentes podes anexar um PDF ou colar o texto."
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Diz o que precisas.",
+   "card": "«Resume em 5 pontos o que é importante para quem decide.»"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Faz perguntas.",
+   "card": "«O que diz sobre prazos?» E pede sempre a página de onde vem a resposta."
+  },
+  {
+   "kind": "end",
+   "title": "Poupa tempo, mas confirma o essencial no original.",
+   "cta": "Segue @ia.no.dia.a.dia: uma dica de IA por dia"
+  }
+ ],
+ "music": 0,
+ "caption": "Documentos longos e pouco tempo? A IA resume-os por ti.\n\n1. Anexa o PDF ou cola o texto\n2. Diz exatamente o que precisas de saber\n3. Faz perguntas e pede a página de onde vem cada resposta\n\nE confirma sempre o essencial no documento original: um resumo pode deixar escapar detalhes.\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #produtividade"
+}
