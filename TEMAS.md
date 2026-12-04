@@ -8,6 +8,20 @@
 | 2026-12-10 | 5 coisas que nunca deves partilhar com uma IA | Organizar a semana com a IA |
 | 2026-12-11 | 5 formas de a IA te poupar horas no trabalho | Resumir um documento longo em 30 segundos |
 
+## Publicados manualmente (pasta manual/)
+
+| Data | Publicação |
+|---|---|
+| 2026-12 | Carrossel de apresentação da conta (fixado no perfil) |
+| 2026-12 | Alerta burla · IA: vídeos falsos de famosos a recomendar investimentos |
+
+## Alertas burla publicados
+
+| Data | Burla | Fontes |
+|---|---|---|
+| 2026-12-09 | Voz clonada por IA (Reel) | Conteúdo geral de prevenção |
+| 2026-12 | Vídeos falsos de famosos a recomendar investimentos (carrossel) | [CMVM, setembro de 2026 (RTP)](https://www.rtp.pt/noticias/economia/cmvm-alerta-para-aumento-de-fraudes-em-supostos-investimentos-no-mercado-de-capitais_n1762728), [24notícias](https://24noticias.sapo.pt/atualidade/artigos/cmvm-alerta-para-aumento-de-fraudes-associadas-a-falsos-investimentos), [Observador](https://observador.pt/especiais/e-burla-jornalista-da-cnn-usada-em-esquema-que-promove-jogo-financiado-por-ronaldo-videos-estao-cada-vez-mais-perfeitos-e-humanizados/) |
+
 ## Ideias ainda por usar
 
 - Pais: IA nos trabalhos de casa, sim ou não?
