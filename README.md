@@ -1,6 +1,6 @@
 # ia-no-dia-a-dia-media
 
-Media publicos da conta Instagram **@ia.no.dia.a.dia** (IA para o grande publico, em portugues europeu).
+Media publicos (estilo C: azul #2F5BFF, lima #D7FF3A, fonte Sora em tools/fonts) da conta Instagram **@ia.no.dia.a.dia** (IA para o grande publico, em portugues europeu).
 O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubusercontent.com`.
 
 ## Organizacao
