@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "kind": "hook",
+   "a": "Tens de escrever um email difícil…",
+   "b": "…e não sabes por onde começar?"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Explica a situação.",
+   "card": "«Tenho de dizer ao meu chefe que o projeto vai atrasar uma semana.»"
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Define o tom.",
+   "card": "«Profissional, honesto, sem drama. Propõe uma solução.»"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Revê antes de enviar.",
+   "card": "Ajusta às tuas palavras e confirma os factos. O email é teu, não da IA."
+  },
+  {
+   "kind": "end",
+   "title": "A IA escreve o rascunho. Tu decides.",
+   "cta": "Segue @ia.no.dia.a.dia: uma dica de IA por dia"
+  }
+ ],
+ "music": 1,
+ "caption": "Aquele email que andas a adiar há dias? A IA ajuda-te a escrevê-lo em 1 minuto.\n\n1. Explica a situação\n2. Define o tom que queres\n3. Revê e ajusta antes de enviar\n\nO rascunho é da IA, a decisão é tua.\n\nQue email difícil tens de escrever esta semana?\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #produtividade"
+}

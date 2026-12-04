@@ -1,0 +1,73 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no dia a dia",
+   "title": "Estás a falar mal com a IA.",
+   "sub": "5 dicas simples para conseguires [respostas muito melhores]."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Sê preciso",
+   "body": "Quanto mais vago o pedido, mais genérica a resposta.",
+   "bad": "«Escreve um email.»",
+   "good": "«Escreve um email curto e educado ao meu senhorio a avisar de uma fuga de água na casa de banho.»"
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Dá contexto",
+   "body": "Diz para quem é, porquê e quais são as tuas limitações.",
+   "bad": "«Faz-me um menu.»",
+   "good": "«Faz-me um menu para 4 pessoas, uma delas vegetariana, pronto em 30 minutos.»"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Escolhe o formato",
+   "body": "Lista, tabela, 3 linhas no máximo, tom descontraído ou profissional: pede-o.",
+   "bad": "«Resume este documento.»",
+   "good": "«Resume este documento em 5 pontos, uma frase cada, para quem está a começar.»"
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Mostra um exemplo",
+   "body": "Um exemplo vale mais do que uma longa explicação.",
+   "bad": "«Arranja um nome para a minha padaria.»",
+   "good": "«Sugere 5 nomes para a minha padaria, neste estilo: Pão Daqui, Miolo & Companhia.»"
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Continua a conversa",
+   "body": "A primeira resposta é só um rascunho. Afina-a numa frase:",
+   "chips": [
+    "«Mais curto»",
+    "«Mais simples»",
+    "«Explica como a uma criança de 10 anos»",
+    "«Dá-me mais 3 ideias»",
+    "«Põe isso numa tabela»"
+   ]
+  },
+  {
+   "kind": "end",
+   "kicker": "E acima de tudo",
+   "title": "Verifica sempre o essencial.",
+   "body": "A IA pode enganar-se com muita confiança. Números, datas, saúde, dinheiro: confirma na fonte.",
+   "cta1": "Guarda este post para a tua próxima conversa com uma IA.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "Estás a falar mal com a IA. 5 dicas simples para conseguires respostas muito melhores.",
+  "Dica 1: Sê preciso. Em vez de 'Escreve um email', pede um email curto e educado ao senhorio sobre uma fuga de água.",
+  "Dica 2: Dá contexto. Em vez de 'Faz-me um menu', pede um menu para 4 pessoas, uma vegetariana, pronto em 30 minutos.",
+  "Dica 3: Escolhe o formato. Pede, por exemplo, um resumo em 5 pontos, uma frase cada.",
+  "Dica 4: Mostra um exemplo do estilo que queres, como nomes de padaria: Pão Daqui, Miolo e Companhia.",
+  "Dica 5: Continua a conversa. Pede: mais curto, mais simples, explica como a uma criança de 10 anos, dá-me mais 3 ideias.",
+  "Verifica sempre o essencial: a IA pode enganar-se com muita confiança. Guarda este post e segue @ia.no.dia.a.dia."
+ ],
+ "caption": "A IA não lê pensamentos. Quanto mais claro for o pedido, melhor é a resposta.\n\nOs 5 truques:\n1. Sê preciso\n2. Dá contexto\n3. Escolhe o formato\n4. Mostra um exemplo\n5. Continua a conversa\n\nE verifica sempre a informação importante: a IA pode enganar-se.\n\nQual destes já usas? Diz nos comentários.\nGuarda este post para mais tarde.\n\n#inteligenciaartificial #IA #dicasIA #ChatGPT #Claude #produtividade #tecnologia #portugal"
+}

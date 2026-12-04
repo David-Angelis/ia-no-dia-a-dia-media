@@ -1,0 +1,40 @@
+{
+ "scenes": [
+  {
+   "kind": "hook",
+   "a": "A IA respondeu-te com muita confiança…",
+   "b": "…mas estava errada?"
+  },
+  {
+   "kind": "label",
+   "label": "Tem um nome",
+   "title": "Uma «alucinação».",
+   "body": "Às vezes, a IA inventa factos que parecem verdadeiros."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Pede-lhe as fontes.",
+   "card": "Depois abre os links: uma fonte citada pode nem existir."
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Verifica números, datas e nomes.",
+   "card": "Num site oficial ou num meio de comunicação fiável, não só na resposta."
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Saúde, dinheiro, direito?",
+   "card": "A IA ajuda a preparar as tuas perguntas. Um profissional confirma."
+  },
+  {
+   "kind": "end",
+   "title": "A IA é um assistente, não um oráculo.",
+   "cta": "Segue @ia.no.dia.a.dia: uma dica de IA por dia"
+  }
+ ],
+ "music": 0,
+ "caption": "A IA pode enganar-se, e com muita confiança. Chama-se «alucinação».\n\n3 reflexos para não caíres:\n1. Pede-lhe as fontes (e abre-as)\n2. Verifica números, datas e nomes num site oficial\n3. Saúde, dinheiro ou direito? Confirma com um profissional\n\nA IA é um assistente, não um oráculo.\n\nJá te aconteceu? Conta nos comentários.\nSegue @ia.no.dia.a.dia para uma dica de IA por dia.\n\n#inteligenciaartificial #IA #dicasIA #ChatGPT #literaciadigital #tecnologia #portugal"
+}

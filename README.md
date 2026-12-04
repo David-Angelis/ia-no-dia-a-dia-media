@@ -1,1 +1,22 @@
 # ia-no-dia-a-dia-media
+
+Media publicos (estilo C: azul #2F5BFF, lima #D7FF3A, fonte Sora em tools/fonts) da conta Instagram **@ia.no.dia.a.dia** (IA para o grande publico, em portugues europeu).
+O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubusercontent.com`.
+
+## Organizacao
+
+- `AAAA-MM-DD/` : um dia de publicacao
+  - `carrossel.json` + `carrossel-1.png ... carrossel-N.png` : publicacao das 12h30 (carrossel 4:5)
+  - `reel.json` + `reel.mp4` : Reel das 19h00 (9:16, com musica original gerada)
+- `tools/` : geradores
+  - `python3 tools/carrossel.py AAAA-MM-DD/carrossel.json`
+  - `python3 tools/reel.py AAAA-MM-DD/reel.json` (`stills` como 2.o argumento para pre-visualizar)
+- `TEMAS.md` : historico dos temas publicados, para nao repetir
+
+## Fluxo
+
+1. Uma branch `conteudo/<datas>` com os novos dias, aberta como pull request.
+2. As publicacoes do Buffer apontam para os ficheiros pelo SHA do commit, por isso continuam validas
+   depois do merge. Fazer o merge com **merge commit** (nao squash) e nao apagar o historico.
+
+Nao colocar aqui nada que nao seja para publicar: o repositorio e publico.

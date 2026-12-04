@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "kind": "hook",
+   "a": "Semana caótica?",
+   "b": "Deixa a IA ajudar-te a organizar."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Despeja tudo.",
+   "card": "Escreve as tarefas, compromissos e prazos, sem ordem nenhuma."
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Pede um plano.",
+   "card": "«Organiza isto por dia, com o mais urgente primeiro.»"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Ajusta à tua vida.",
+   "card": "«Tenho reuniões às terças de manhã e quero as sextas mais leves.»"
+  },
+  {
+   "kind": "end",
+   "title": "Tu decides. A IA arruma.",
+   "cta": "Segue @ia.no.dia.a.dia: uma dica de IA por dia"
+  }
+ ],
+ "music": 3,
+ "caption": "Cabeça cheia e semana sem fim? Experimenta isto:\n\n1. Escreve tudo o que tens para fazer, sem ordem\n2. Pede à IA para organizar por dia e por urgência\n3. Dá-lhe as tuas restrições e ajusta\n\nEm 2 minutos tens um plano realista.\n\nVais experimentar no domingo à noite?\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #produtividade #organizacao"
+}
