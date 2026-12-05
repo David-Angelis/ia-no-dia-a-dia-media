@@ -11,6 +11,9 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
 - `tools/` : geradores
   - `python3 tools/carrossel.py AAAA-MM-DD/carrossel.json`
   - `python3 tools/reel.py AAAA-MM-DD/reel.json` (`stills` como 2.o argumento para pre-visualizar)
+- `youtube/` : serie semanal «Historia da IA» (ver `youtube/SERIE.md`): episodio 16:9 + miniatura + teaser com voz
+  - `python3 tools/youtube.py youtube/epNN-tema/episodio.json`
+  - voz off PT-PT: `tools/voz.py` (requer `pip install piper-tts`; modelo em `tools/voice/`, voz "tugao", dados CC0)
 - `TEMAS.md` : historico dos temas publicados, para nao repetir
 
 ## Fluxo
