@@ -11,7 +11,7 @@ Regras: factos históricos verificáveis (datas, nomes, obras), sem citações i
 
 | Ep. | Tema | Estado | Data de publicação |
 |---|---|---|---|
-| 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Pronto (`ep01-turing`) | 2026-12-13 |
+| 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Programado no Buffer (`ep01-turing`) | 2026-12-13 18:00 |
 | 2 | 1956: o verão de Dartmouth em que a IA ganhou nome | Por produzir | 2026-12-20 |
 | 3 | 1966: ELIZA, o primeiro chatbot | Por produzir | 2026-12-27 |
 | 4 | Os invernos da IA: promessas a mais, dinheiro a menos | Por produzir | |
