@@ -1,288 +1,288 @@
 1
-00:00:00,000 --> 00:00:03,994
+00:00:00,000 --> 00:00:04,019
 Olá, e bem-vindo à História da IA, a série do IA no Dia a Dia.
 
 2
-00:00:03,994 --> 00:00:10,114
+00:00:04,019 --> 00:00:10,177
 Todas as semanas contamos um capítulo da história da inteligência artificial, de forma simples.
 
 3
-00:00:10,114 --> 00:00:14,044
+00:00:10,177 --> 00:00:14,132
 Hoje começamos pelo princípio: com uma matemática visionária,
 
 4
-00:00:14,044 --> 00:00:18,103
+00:00:14,132 --> 00:00:18,216
 um génio britânico e uma pergunta que ainda hoje nos acompanha.
 
 5
-00:00:18,103 --> 00:00:19,714
+00:00:18,216 --> 00:00:19,836
 Podem as máquinas pensar?
 
 6
-00:00:20,614 --> 00:00:23,183
+00:00:20,736 --> 00:00:23,349
 A história começa antes dos computadores.
 
 7
-00:00:23,183 --> 00:00:27,944
+00:00:23,349 --> 00:00:28,193
 Em 1843, a matemática Ada Lovelace escreveu notas sobre a Máquina Analítica,
 
 8
-00:00:27,944 --> 00:00:31,264
+00:00:28,193 --> 00:00:31,571
 um computador mecânico imaginado por Charles Babbage,
 
 9
-00:00:31,264 --> 00:00:33,332
+00:00:31,571 --> 00:00:33,674
 que nunca chegou a ser terminado.
 
 10
-00:00:33,332 --> 00:00:38,218
+00:00:33,674 --> 00:00:38,645
 Ada percebeu algo extraordinário: uma máquina assim podia trabalhar não só com
 
 11
-00:00:38,218 --> 00:00:41,789
+00:00:38,645 --> 00:00:42,277
 números, mas com símbolos, como letras ou notas musicais.
 
 12
-00:00:41,789 --> 00:00:47,114
+00:00:42,277 --> 00:00:47,694
 Ainda assim, achava que uma máquina nunca poderia criar nada de verdadeiramente novo.
 
 13
-00:00:47,114 --> 00:00:49,244
+00:00:47,694 --> 00:00:49,861
 Só faria aquilo que lhe mandassem.
 
 14
-00:00:50,144 --> 00:00:54,353
+00:00:50,761 --> 00:00:54,969
 Quase setenta anos depois, em 1912, nasce em Londres Alan Turing.
 
 15
-00:00:54,353 --> 00:00:59,339
+00:00:54,969 --> 00:00:59,953
 Desde criança mostrava uma enorme curiosidade pela matemática e pela ciência,
 
 16
-00:00:59,339 --> 00:01:03,224
+00:00:59,953 --> 00:01:03,838
 muitas vezes mais do que pelas outras disciplinas da escola.
 
 17
-00:01:03,224 --> 00:01:05,620
+00:01:03,838 --> 00:01:06,233
 Estudou na Universidade de Cambridge,
 
 18
-00:01:05,620 --> 00:01:10,994
+00:01:06,233 --> 00:01:11,606
 e interessou-se por uma pergunta muito concreta: o que significa, afinal, calcular?
 
 19
-00:01:10,994 --> 00:01:14,037
+00:01:11,606 --> 00:01:14,649
 E até onde pode ir o raciocínio de uma máquina?
 
 20
-00:01:14,937 --> 00:01:17,723
+00:01:15,549 --> 00:01:18,301
 Em 1936, com apenas vinte e quatro anos,
 
 21
-00:01:17,723 --> 00:01:20,578
+00:01:18,301 --> 00:01:21,123
 Turing publicou um artigo que mudou tudo.
 
 22
-00:01:20,578 --> 00:01:25,940
+00:01:21,123 --> 00:01:26,421
 Imaginou uma máquina muito simples: uma fita infinita, dividida em quadrados,
 
 23
-00:01:25,940 --> 00:01:29,631
+00:01:26,421 --> 00:01:30,068
 onde a máquina lê e escreve símbolos, um de cada vez,
 
 24
-00:01:29,631 --> 00:01:31,720
+00:01:30,068 --> 00:01:32,133
 seguindo uma tabela de regras.
 
 25
-00:01:31,720 --> 00:01:36,803
+00:01:32,133 --> 00:01:37,156
 Parece pouco, mas Turing mostrou que uma máquina destas consegue executar
 
 26
-00:01:36,803 --> 00:01:40,842
+00:01:37,156 --> 00:01:41,148
 qualquer cálculo, desde que lhe deem as instruções certas.
 
 27
-00:01:40,842 --> 00:01:46,135
+00:01:41,148 --> 00:01:46,377
 E mais: uma única máquina, a máquina universal, pode imitar todas as outras,
 
 28
-00:01:46,135 --> 00:01:48,154
+00:01:46,377 --> 00:01:48,373
 bastando mudar as instruções.
 
 29
-00:01:48,154 --> 00:01:50,452
+00:01:48,373 --> 00:01:50,644
 Hoje chamamos a isto um programa.
 
 30
-00:01:50,452 --> 00:01:54,979
+00:01:50,644 --> 00:01:55,117
 No fundo, é a ideia por trás de todos os computadores que usamos,
 
 31
-00:01:54,979 --> 00:01:57,625
+00:01:55,117 --> 00:01:57,732
 incluindo o telemóvel que tens na mão.
 
 32
-00:01:58,525 --> 00:02:03,835
+00:01:58,632 --> 00:02:03,929
 Durante a Segunda Guerra Mundial, Turing trabalhou em segredo em Bletchley Park, no Reino Unido.
 
 33
-00:02:03,835 --> 00:02:07,873
+00:02:03,929 --> 00:02:07,957
 A missão era decifrar as mensagens encriptadas pela máquina alemã Enigma,
 
 34
-00:02:07,873 --> 00:02:10,030
+00:02:07,957 --> 00:02:10,109
 cujas definições mudavam todos os dias.
 
 35
-00:02:10,030 --> 00:02:14,344
+00:02:10,109 --> 00:02:14,413
 Turing participou na conceção de máquinas eletromecânicas, as chamadas bombes,
 
 36
-00:02:14,344 --> 00:02:17,608
+00:02:14,413 --> 00:02:17,668
 que testavam rapidamente milhares de combinações possíveis.
 
 37
-00:02:17,608 --> 00:02:21,812
+00:02:17,668 --> 00:02:21,862
 Foi uma prova poderosa de que as máquinas podiam ajudar a resolver problemas
 
 38
-00:02:21,812 --> 00:02:24,577
+00:02:21,862 --> 00:02:24,621
 que pareciam impossíveis para os humanos sozinhos.
 
 39
-00:02:25,477 --> 00:02:29,770
+00:02:25,521 --> 00:02:29,877
 Em 1950, Turing publicou o artigo Computing Machinery and Intelligence,
 
 40
-00:02:29,770 --> 00:02:33,701
+00:02:29,877 --> 00:02:33,864
 que começa precisamente com a pergunta: podem as máquinas pensar?
 
 41
-00:02:33,701 --> 00:02:36,362
+00:02:33,864 --> 00:02:36,564
 Como é muito difícil definir o que é pensar,
 
 42
-00:02:36,362 --> 00:02:40,534
+00:02:36,564 --> 00:02:40,797
 Turing trocou a pergunta por um teste, a que chamou jogo da imitação.
 
 43
-00:02:40,534 --> 00:02:45,734
+00:02:40,797 --> 00:02:46,074
 Uma pessoa conversa por escrito com um humano e com uma máquina, sem os ver nem ouvir.
 
 44
-00:02:45,734 --> 00:02:49,605
+00:02:46,074 --> 00:02:50,000
 Se não conseguir perceber qual é qual, a máquina passa no teste.
 
 45
-00:02:49,605 --> 00:02:52,628
+00:02:50,000 --> 00:02:53,068
 Turing chegou a prever que, por volta do ano 2000,
 
 46
-00:02:52,628 --> 00:02:55,954
+00:02:53,068 --> 00:02:56,442
 as máquinas jogariam tão bem que um interrogador comum,
 
 47
-00:02:55,954 --> 00:02:58,131
+00:02:56,442 --> 00:02:58,651
 depois de cinco minutos de conversa,
 
 48
-00:02:58,131 --> 00:03:01,759
+00:02:58,651 --> 00:03:02,332
 não teria mais de setenta por cento de hipóteses de acertar.
 
 49
-00:03:01,759 --> 00:03:04,903
+00:03:02,332 --> 00:03:05,522
 Hoje conhecemos este desafio como o teste de Turing.
 
 50
-00:03:05,803 --> 00:03:09,004
+00:03:06,422 --> 00:03:09,580
 No mesmo artigo, Turing respondeu a várias objeções,
 
 51
-00:03:09,004 --> 00:03:15,344
+00:03:09,580 --> 00:03:15,835
 incluindo a de Ada Lovelace: a ideia de que uma máquina só faz o que lhe mandam. Turing não concordava.
 
 52
-00:03:15,344 --> 00:03:20,207
+00:03:15,835 --> 00:03:20,632
 Propôs até uma ideia surpreendente para a época: em vez de tentar programar uma
 
 53
-00:03:20,207 --> 00:03:26,240
+00:03:20,632 --> 00:03:26,583
 mente adulta, porque não criar uma máquina parecida com a mente de uma criança, e depois educá-la?
 
 54
-00:03:26,240 --> 00:03:28,148
+00:03:26,583 --> 00:03:28,466
 Ou seja, máquinas que aprendem.
 
 55
-00:03:28,148 --> 00:03:32,949
+00:03:28,466 --> 00:03:33,203
 É exatamente essa a ideia por trás da inteligência artificial que usamos hoje.
 
 56
-00:03:33,849 --> 00:03:36,652
+00:03:34,103 --> 00:03:36,876
 A vida de Turing acabou de forma trágica.
 
 57
-00:03:36,652 --> 00:03:42,120
+00:03:36,876 --> 00:03:42,287
 Em 1952 foi condenado por ser homossexual, o que era então crime no Reino Unido.
 
 58
-00:03:42,120 --> 00:03:45,265
+00:03:42,287 --> 00:03:45,398
 Morreu em 1954, com apenas quarenta e um anos.
 
 59
-00:03:45,265 --> 00:03:49,093
+00:03:45,398 --> 00:03:49,186
 O governo britânico pediu desculpa publicamente em 2009,
 
 60
-00:03:49,093 --> 00:03:52,032
+00:03:49,186 --> 00:03:52,094
 e Turing recebeu um perdão oficial em 2013.
 
 61
-00:03:52,032 --> 00:03:55,518
+00:03:52,094 --> 00:03:55,543
 Hoje, o seu rosto está na nota de cinquenta libras.
 
 62
-00:03:55,518 --> 00:03:59,619
+00:03:55,543 --> 00:03:59,601
 Não chegou a ver nascer a expressão inteligência artificial,
 
 63
-00:03:59,619 --> 00:04:02,148
+00:03:59,601 --> 00:04:02,104
 criada dois anos depois da sua morte.
 
 64
-00:04:02,148 --> 00:04:04,473
+00:04:02,104 --> 00:04:04,404
 Mas a sua pergunta continua atual.
 
 65
-00:04:04,473 --> 00:04:09,326
+00:04:04,404 --> 00:04:09,206
 Quando conversas com um assistente de IA, as respostas parecem humanas.
 
 66
-00:04:09,326 --> 00:04:11,718
+00:04:09,206 --> 00:04:11,573
 Isso significa que a máquina pensa?
 
 67
-00:04:11,718 --> 00:04:13,769
+00:04:11,573 --> 00:04:13,602
 Ou apenas que imita muito bem?
 
 68
-00:04:13,769 --> 00:04:16,230
+00:04:13,602 --> 00:04:16,037
 Deixa a tua opinião nos comentários.
 
 69
-00:04:17,130 --> 00:04:19,874
+00:04:16,937 --> 00:04:19,730
 No próximo episódio, vamos ao verão de 1956,
 
 70
-00:04:19,874 --> 00:04:24,426
+00:04:19,730 --> 00:04:24,365
 quando um grupo de cientistas se reuniu em Dartmouth, nos Estados Unidos,
 
 71
-00:04:24,426 --> 00:04:26,733
+00:04:24,365 --> 00:04:26,714
 e deu nome à inteligência artificial.
 
 72
-00:04:26,733 --> 00:04:32,907
+00:04:26,714 --> 00:04:32,999
 Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!
 

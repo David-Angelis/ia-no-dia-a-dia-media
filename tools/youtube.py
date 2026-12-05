@@ -18,7 +18,7 @@ Formato do JSON:
 }
 """
 import json, os, re, subprocess, sys, wave
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import music, voz
 
@@ -53,10 +53,24 @@ def chunks(text, maxc=80):
         else: merged.append(c)
     return merged
 
+def ImageChops_mask(img):
+    """Mascara dos pixeis que nao sao a cor de fundo (para pousar o conteudo sobre o fundo animado)."""
+    diff = ImageChops.difference(img, Image.new("RGB", (W, H), BG)).convert("L")
+    return diff.point(lambda v: 255 if v > 0 else 0)
+
 ease = lambda x: 1 - (1 - max(0.0, min(1.0, x))) ** 3
 
-def frame(spec, sc, t, dur, sub, tg, total):
+import math
+BUBBLES = [(260, 820, 170, 0.07, 0.0), (1700, 900, 220, 0.05, 1.3), (1600, 260, 110, 0.09, 2.1), (900, 980, 90, 0.11, 0.7), (120, 300, 80, 0.08, 3.0)]
+def background(tg):
     img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
+    for x, y, r, sp, ph in BUBBLES:
+        cx = x + 40 * math.sin(tg * sp + ph); cy = y + 30 * math.cos(tg * sp * 0.8 + ph)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(60, 102, 255))
+    return img
+
+def frame(spec, sc, t, dur, sub, tg, total, bg=True):
+    img = background(tg) if bg else Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
     d.text((120, 80), HANDLE, font=F(600, 30), fill=MUTED)
     d.text((W - 120, 80), f"{spec['serie']} · Ep. {spec['numero']}", font=F(600, 30), fill=MUTED, anchor="ra")
     d.rounded_rectangle((120, 140, W - 120, 148), 4, fill=DIM)
@@ -150,16 +164,20 @@ def main(path, mode="render"):
         tmp, fin = f"{work}/s{i}.part.mp4", f"{work}/s{i}.mp4"
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                               "-i", "-", "-vf", ("" if i == 0 else "fade=t=in:st=0:d=0.3:color=0x2F5BFF,") + "format=yuv420p",
-                              "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp],
+                              "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-tune", "animation", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp],
                              stdin=subprocess.PIPE)
-        n = int(round(durs[i] * FPS)); last_key = None; last_img = None
+        n = int(round(durs[i] * FPS)); last_key = None; layer = None
+        pts_n = len(sc.get("points", []))
+        starts = [1.2 + k * max(1.5, (durs[i] - 3) / max(1, pts_n)) for k in range(pts_n)]
         for f in range(n):
             t = f / FPS; sub = next((c for a, b, c in sc["_subs"] if a <= t < b), "")
-            # redesenha so quando algo muda (animacoes nos primeiros segundos de cada elemento)
-            key = (sub, round(min(t, 99), 1) if t < 1.8 or any(abs(t - (1.2 + k * max(1.5, (durs[i] - 3) / max(1, len(sc.get('points', [])))))) < 0.6 for k in range(len(sc.get("points", [])))) else None, int((off + t) * 2))
+            anim = t < 1.8 or any(abs(t - s0 - 0.25) < 0.3 for s0 in starts)
+            key = (sub, round(t, 3) if anim else None, int((off + t) * 2))
             if key != last_key:
-                last_img = frame(spec, sc, t, durs[i], sub, off + t, total).tobytes(); last_key = key
-            p.stdin.write(last_img)
+                full = frame(spec, sc, t, durs[i], sub, off + t, total, bg=False)
+                layer = full; last_key = key; cmask = ImageChops_mask(full)  # conteudo sobre o fundo animado
+            img = background(off + t); img.paste(layer, (0, 0), cmask)
+            p.stdin.write(img.tobytes())
         p.stdin.close()
         if p.wait() != 0: sys.exit(f"falhou cena {i}")
         os.replace(tmp, fin); parts.append(fin); off += durs[i]
