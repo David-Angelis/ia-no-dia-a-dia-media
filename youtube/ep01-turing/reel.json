@@ -1,0 +1,41 @@
+{
+ "scenes": [
+  {
+   "kind": "hook",
+   "a": "Podem as máquinas pensar?",
+   "b": "Um génio fez esta pergunta em 1950.",
+   "say": "Podem as máquinas pensar? Em 1950, um génio britânico fez esta pergunta. E ainda hoje não há uma resposta simples."
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "1936: a máquina universal.",
+   "card": "A ideia por trás de todos os computadores, incluindo o teu telemóvel.",
+   "say": "Em 1936, Alan Turing imaginou uma máquina capaz de executar qualquer cálculo. É a ideia por trás de todos os computadores."
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "1950: o jogo da imitação.",
+   "card": "Se não distingues a máquina de um humano, ela passa no teste.",
+   "say": "Em 1950, propôs um teste: se não consegues distinguir a máquina de um humano numa conversa, ela passa."
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Máquinas que aprendem.",
+   "card": "Turing imaginou educar uma máquina como se educa uma criança.",
+   "say": "E teve uma ideia à frente do seu tempo: máquinas que aprendem, como uma criança."
+  },
+  {
+   "kind": "end",
+   "title": "História da IA, episódio 1, já no YouTube.",
+   "cta": "Link na bio · @ia.no.dia.a.dia",
+   "say": "O episódio completo já está no nosso canal de YouTube. Link na bio."
+  }
+ ],
+ "music": 2,
+ "velocidade": 1.1,
+ "caption": "Podem as máquinas pensar? 🤖\n\nEm 1950, Alan Turing fez a pergunta que ainda hoje nos acompanha. No primeiro episódio da nova série História da IA contamos tudo: da máquina universal ao famoso teste de Turing.\n\n🎬 Episódio completo no YouTube (link na bio).\n\nAchas que as máquinas pensam, ou só imitam muito bem?\n\nVoz sintética em português de Portugal.\n\n#inteligenciaartificial #IA #historiadaia #alanturing #literaciadigital #portugal",
+ "header": "História da IA · Ep. 1"
+}

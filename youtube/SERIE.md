@@ -1,0 +1,25 @@
+# Série YouTube «História da IA»
+
+Um episódio por semana, ao **domingo às 18h00** (Lisboa), 4 a 6 minutos, formato 16:9, voz off PT-PT (`tools/voz.py`).
+No mesmo domingo, o Reel das 19h00 no Instagram é o **teaser com voz** do episódio (`reel.json` com campos `say`, `header`).
+
+Gerar: `python3 tools/youtube.py youtube/epNN-tema/episodio.json` (episodio.mp4, miniatura.png, legendas.srt)
+e `python3 tools/reel.py youtube/epNN-tema/reel.json` (renomear reel.mp4 para teaser.mp4).
+
+Regras: factos históricos verificáveis (datas, nomes, obras), sem citações inventadas; descrição YouTube com
+«Voz sintética» e «Conteúdo criado com a ajuda de IA»; cada episódio termina com o anúncio do seguinte.
+
+| Ep. | Tema | Estado | Data de publicação |
+|---|---|---|---|
+| 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Pronto (`ep01-turing`) | 2026-12-13 |
+| 2 | 1956: o verão de Dartmouth em que a IA ganhou nome | Por produzir | 2026-12-20 |
+| 3 | 1966: ELIZA, o primeiro chatbot | Por produzir | 2026-12-27 |
+| 4 | Os invernos da IA: promessas a mais, dinheiro a menos | Por produzir | |
+| 5 | Anos 80: os sistemas especialistas | Por produzir | |
+| 6 | 1997: Deep Blue vence Kasparov | Por produzir | |
+| 7 | Anos 2000: a internet e a aprendizagem automática | Por produzir | |
+| 8 | 2012: ImageNet e a revolução do deep learning | Por produzir | |
+| 9 | 2016: AlphaGo e o jogo de Go | Por produzir | |
+| 10 | 2017: os Transformers e «Attention Is All You Need» | Por produzir | |
+| 11 | 2022: ChatGPT e a IA generativa chegam a toda a gente | Por produzir | |
+| 12 | A IA hoje, e o que vem a seguir | Por produzir | |

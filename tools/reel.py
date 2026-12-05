@@ -11,7 +11,10 @@ Formato do JSON:
     {"kind": "tip",   "num": "01", "title": "...", "card": "..."},          5 s
     {"kind": "end",   "title": "...", "cta": "..."}                         4 s
   ],
+  "header": "..."    (opcional, texto no topo a direita; por defeito "Bons reflexos com IA")
   "music": 0,        variante 0..3
+  "say" (opcional, em cada cena): texto lido pela voz off PT-PT (tools/voz.py); a cena dura o tempo necessario.
+  "velocidade": 1.1  (opcional, voz: >1 mais devagar)
   "caption": "legenda do Reel"
 }
 Usar espaco inseparavel ( ) antes de ? ! : em frances; em portugues nao e preciso.
@@ -20,6 +23,10 @@ import json, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import music
+try:
+    import voz
+except Exception:
+    voz = None
 
 W, H, FPS = 1080, 1920, 30
 BG = (47, 91, 255); CARD = (74, 112, 255); ACC = (215, 255, 58); DARK = (16, 32, 79); TXT = (255, 255, 255); MUTED = (227, 233, 255); DIM = (111, 142, 255)
@@ -85,20 +92,30 @@ def draw(els, t, tg, total):
 
 def main(path, mode="render"):
     spec = json.load(open(path)); d = os.path.dirname(os.path.abspath(path))
-    scenes = [(DUR[s["kind"]], elements(s)) for s in spec["scenes"]]; total = sum(s[0] for s in scenes)
+    global HEADER; HEADER = spec.get("header", HEADER)
+    work = "/tmp/reel_work"; os.makedirs(work, exist_ok=True)
+    voiced = any(s.get("say") for s in spec["scenes"])
+    durs = []
+    for i, s in enumerate(spec["scenes"]):
+        dd = DUR[s["kind"]]
+        if s.get("say"):
+            L = voz.falar(s["say"], f"{work}/say{i}.wav", spec.get("velocidade", 1.1))
+            dd = max(dd, L + 0.7)
+        durs.append(dd)
+    scenes = [(durs[i], elements(s)) for i, s in enumerate(spec["scenes"])]; total = sum(s[0] for s in scenes)
     if mode == "stills":
         os.makedirs("/tmp/reel_stills", exist_ok=True); off = 0
         for i, (dur, els) in enumerate(scenes):
             draw(els, dur - 0.1, off + dur - 0.1, total).save(f"/tmp/reel_stills/{i}.png"); off += dur
         return
-    work = "/tmp/reel_work"; os.makedirs(work, exist_ok=True); off = 0; parts = []
+    off = 0; parts = []
     for i, (dur, els) in enumerate(scenes):
         tmp, fin = f"{work}/s{i}.part.mp4", f"{work}/s{i}.mp4"
         fade = "" if i == 0 else "fade=t=in:st=0:d=0.25:color=0x2F5BFF,"
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                               "-i", "-", "-vf", fade + "format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
                               "-pix_fmt", "yuv420p", "-r", str(FPS), "-f", "mp4", tmp], stdin=subprocess.PIPE)
-        for f in range(int(dur * FPS)):
+        for f in range(int(round(dur * FPS))):
             p.stdin.write(draw(els, f / FPS, off + f / FPS, total).tobytes())
         p.stdin.close()
         if p.wait() != 0: sys.exit(f"falhou cena {i}")
@@ -106,9 +123,22 @@ def main(path, mode="render"):
     open(f"{work}/list.txt", "w").write("".join(f"file '{x}'\n" for x in parts))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{work}/list.txt", "-c", "copy", f"{work}/v.mp4"], check=True)
     music.make(total, f"{work}/m.wav", spec.get("music", 0))
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/v.mp4", "-i", f"{work}/m.wav", "-map", "0:v", "-map", "1:a",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-16:TP=-1.5", "-shortest",
-                    "-movflags", "+faststart", os.path.join(d, "reel.mp4")], check=True)
+    if voiced:
+        vl = []
+        for i, s in enumerate(spec["scenes"]):
+            src = ["-i", f"{work}/say{i}.wav"] if s.get("say") else ["-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono"]
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *src, "-af", f"apad=whole_dur={durs[i]:.3f}", "-t", f"{durs[i]:.3f}",
+                            "-ar", "44100", "-ac", "2", f"{work}/vp{i}.wav"], check=True); vl.append(f"{work}/vp{i}.wav")
+        open(f"{work}/alist.txt", "w").write("".join(f"file '{x}'\n" for x in vl))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{work}/alist.txt", "-c", "copy", f"{work}/voz.wav"], check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/v.mp4", "-i", f"{work}/voz.wav", "-i", f"{work}/m.wav",
+                        "-filter_complex", "[2:a]volume=0.15[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+                        os.path.join(d, "reel.mp4")], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/v.mp4", "-i", f"{work}/m.wav", "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-16:TP=-1.5", "-shortest",
+                        "-movflags", "+faststart", os.path.join(d, "reel.mp4")], check=True)
     print(f"reel.mp4 ({total}s) em {d}")
 
 if __name__ == "__main__":
