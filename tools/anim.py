@@ -31,11 +31,13 @@ FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
 f = lambda w, s: ImageFont.truetype(os.path.join(FONTS, f"Sora-{w}.ttf"), s)
 VOZES = {
     "tabi": "rubberband=pitch=1.05,aecho=0.8:0.5:7:0.25",
-    "rosa": "rubberband=pitch=1.42,equalizer=f=2800:t=q:w=1:g=2",
-    "burlao": "rubberband=pitch=1.12,highpass=f=320,lowpass=f=3400,acompressor=threshold=0.1:ratio=4",
+    "rosa": "rubberband=pitch=1.25:pitchq=quality:transients=smooth:detector=soft:window=standard,equalizer=f=3000:t=q:w=1:g=3",
+    "burlao": "highpass=f=250,lowpass=f=4500",  # voz natural, efeito telefone leve
     "tiago": "rubberband=pitch=1.2",
     "ana": "rubberband=pitch=1.38",
 }
+# velocidade propria (>1 mais devagar); as outras usam a "velocidade" do JSON
+VEL = {"rosa": 1.38, "burlao": 1.22}
 WORK = "/tmp/anim_work"
 
 
@@ -157,7 +159,7 @@ def main(path, modo="render"):
             t += 0.5  # tempo para a personagem nova entrar antes de falar
         for k in estado:
             if k in fl: estado[k] = fl[k]
-        a = gerar_voz(fl["quem"], fl["texto"], vel)
+        a = gerar_voz(fl["quem"], fl["texto"], VEL.get(fl["quem"], vel))
         dur = len(a) / 44100
         falas.append(dict(estado, quem=fl["quem"], texto=voz.legenda(fl["texto"]), ini=t, dur=dur, audio=a, env=envelope(a),
                           chamada=fl.get("chamada", False)))
