@@ -14,8 +14,8 @@ velocidade = length_scale do Piper (>1 fala mais devagar).
 
 Marcacao no texto:
 - [[trecho]]               lido mais devagar (LENTO x velocidade) e com pausas mais longas;
-- [[en:texto]]             lido com pronuncia inglesa (fonemas do espeak «en-us»), com a MESMA voz,
-                           palavra a palavra e bem devagar (LENTO_EN);
+- [[en:texto]]             lido com pronuncia inglesa (fonemas do espeak «en-us»), com a MESMA voz, um pouco
+                           mais devagar (LENTO_EN); [[en1.6:palavra]] fixa outra velocidade so para esse trecho;
 - [[falado|legenda]]       lido devagar como «falado», mostrado nas legendas como «legenda»
                            (ex.: [[mil novecentos e cinquenta e quatro|1954]]).
 Use legenda(texto) para obter o texto limpo das legendas.
@@ -31,8 +31,7 @@ PAUSA_VIRGULA = 0.22
 PAUSA_FRASE = 0.5
 CANDIDATOS = 3
 LENTO = 1.3
-LENTO_EN = 1.7      # ingles: palavra a palavra, bem devagar
-PAUSA_PALAVRA_EN = 0.18
+LENTO_EN = 1.4      # ingles: um pouco mais devagar que o portugues
 MAX_ORACAO = 85  # caracteres; acima disto corta numa conjuncao
 MASTER = ("aresample=44100:resampler=soxr,highpass=f=90,equalizer=f=250:t=q:w=1.2:g=-3,"
           "equalizer=f=3200:t=q:w=1.5:g=3,equalizer=f=9000:t=q:w=1:g=1.5,deesser=i=0.4,"
@@ -88,7 +87,7 @@ _MARCA = re.compile(r"\[\[(.+?)\]\]", re.S)
 
 def legenda(texto):
     """Texto para as legendas: tira a marcacao [[...]] e usa a parte depois de | quando existe."""
-    return _MARCA.sub(lambda m: re.sub(r"^en:", "", m.group(1).split("|")[-1]), texto)
+    return _MARCA.sub(lambda m: re.sub(r"^en(\d+(?:\.\d+)?)?:", "", m.group(1).split("|")[-1]), texto)
 
 def _segmentos(texto):
     """[(texto, lento)] a partir da marcacao [[...]]."""
@@ -101,8 +100,8 @@ def _segmentos(texto):
     for t, l in out:
         if not t.strip(" ,"): continue
         t = t.strip(" ")
-        en = l and t.startswith("en:")
-        res.append((t[3:] if en else t, l, "en" if en else "pt"))
+        m = re.match(r"en(\d+(?:\.\d+)?)?:", t) if l else None
+        res.append((t[m.end():], l, "en" + (m.group(1) or "")) if m else (t, l, "pt"))
     return res
 
 def _partes(texto):
@@ -114,12 +113,13 @@ def _partes(texto):
         ps = _partes_simples(seg)
         if ps and n < len(segs) - 1 and ps[-1][1] == 0.0:
             ps[-1] = (ps[-1][0], PAUSA_FRASE if re.search(r"[.!?…:]$", ps[-1][0]) else PAUSA_VIRGULA)
-        if lingua == "en":  # nome/titulo em ingles: palavra a palavra, com pequenas pausas
-            pal = seg.rstrip(",. ").split()
-            fim = ps[-1][1] if ps else 0.0
-            ps = [(w, PAUSA_PALAVRA_EN / 1.4 if k < len(pal) - 1 else fim) for k, w in enumerate(pal)]
-        for t, pausa in ps:
-            res.append((t, pausa * (1.4 if lento else 1.0), lento, lingua))
+        if lingua.startswith("en"):  # nome/titulo em ingles: um so trecho, lido de seguida
+            ps = [(seg.rstrip(",. "), ps[-1][1] if ps else 0.0)]
+        junto = lingua.startswith("en") and n < len(segs) - 1 and segs[n + 1][2].startswith("en")
+        for k, (t, pausa) in enumerate(ps):
+            if junto and k == len(ps) - 1: pausa = 0.07  # dois trechos ingleses seguidos: quase sem pausa
+            else: pausa = pausa * (1.4 if lento else 1.0)
+            res.append((t, pausa, lento, lingua))
     return res
 
 def _partes_simples(texto):
@@ -165,9 +165,9 @@ def falar(texto, saida_wav, velocidade=1.25):
     for trecho, pausa, lento, lingua in _partes(texto):
         cands = []
         for c in range(CANDIDATOS):
-            fator = LENTO_EN if lingua == "en" else (LENTO if lento else 1.0)
+            fator = (float(lingua[2:]) if len(lingua) > 2 else LENTO_EN) if lingua.startswith("en") else (LENTO if lento else 1.0)
             cfg = SynthesisConfig(length_scale=velocidade * fator, noise_scale=0.35 + 0.05 * c, noise_w_scale=0.5)
-            if lingua == "en":
+            if lingua.startswith("en"):
                 v.config.espeak_voice = "en-us"
                 try:
                     cands.append(_sintetizar(v, trecho, cfg))
