@@ -11,6 +11,12 @@ Para uma diccao clara e estavel:
 - nomes estrangeiros lidos com uma grafia fonetica (PRONUNCIA), so para a voz; as legendas ficam corretas;
 - masterizacao final (MASTER).
 velocidade = length_scale do Piper (>1 fala mais devagar).
+
+Marcacao no texto:
+- [[trecho]]               lido mais devagar (LENTO x velocidade) e com pausas mais longas;
+- [[falado|legenda]]       lido devagar como «falado», mostrado nas legendas como «legenda»
+                           (ex.: [[mil novecentos e cinquenta e quatro|1954]]).
+Use legenda(texto) para obter o texto limpo das legendas.
 """
 import os, re, subprocess, tempfile, wave, warnings
 import numpy as np
@@ -22,6 +28,7 @@ _VOICE = None
 PAUSA_VIRGULA = 0.22
 PAUSA_FRASE = 0.5
 CANDIDATOS = 3
+LENTO = 1.3
 MAX_ORACAO = 85  # caracteres; acima disto corta numa conjuncao
 MASTER = ("aresample=44100:resampler=soxr,highpass=f=90,equalizer=f=250:t=q:w=1.2:g=-3,"
           "equalizer=f=3200:t=q:w=1.5:g=3,equalizer=f=9000:t=q:w=1:g=1.5,deesser=i=0.4,"
@@ -30,7 +37,7 @@ MASTER = ("aresample=44100:resampler=soxr,highpass=f=90,equalizer=f=250:t=q:w=1.
 # grafia fonetica para nomes e termos estrangeiros (apenas para a voz).
 # Nao acrescentar nomes que a voz ja le bem (ex.: "Turing" fica como esta).
 PRONUNCIA = {
-    "Computing Machinery and Intelligence": "Compiúting Machíneri ande Intélijence",
+    "Computing Machinery and Intelligence": "Compiúting, Machíneri, ande, Intélijence",
     "Bletchley Park": "Blétchli Parque",
     "bombes": "bombs",
     "Ada Lovelace": "Ada Lâvleice",
@@ -74,7 +81,35 @@ def _cortar(oracao):
         return [oracao]
     return _cortar(oracao[:m.start()].strip()) + _cortar(oracao[m.start():].strip())
 
+_MARCA = re.compile(r"\[\[(.+?)\]\]", re.S)
+
+def legenda(texto):
+    """Texto para as legendas: tira a marcacao [[...]] e usa a parte depois de | quando existe."""
+    return _MARCA.sub(lambda m: m.group(1).split("|")[-1], texto)
+
+def _segmentos(texto):
+    """[(texto, lento)] a partir da marcacao [[...]]."""
+    out, pos = [], 0
+    for m in _MARCA.finditer(texto):
+        if m.start() > pos: out.append((texto[pos:m.start()], False))
+        out.append((m.group(1).split("|")[0], True)); pos = m.end()
+    if pos < len(texto): out.append((texto[pos:], False))
+    return [(t.strip(" "), l) for t, l in out if t.strip(" ,")]
+
 def _partes(texto):
+    """[(trecho, pausa_depois, lento)]"""
+    res = []
+    segs = _segmentos(texto)
+    for n, (seg, lento) in enumerate(segs):
+        seg = seg.lstrip(", ").strip()
+        ps = _partes_simples(seg)
+        if ps and n < len(segs) - 1 and ps[-1][1] == 0.0:
+            ps[-1] = (ps[-1][0], PAUSA_FRASE if re.search(r"[.!?…:]$", ps[-1][0]) else PAUSA_VIRGULA)
+        for t, pausa in ps:
+            res.append((t, pausa * (1.4 if lento else 1.0), lento))
+    return res
+
+def _partes_simples(texto):
     """[(trecho, pausa_depois)]"""
     out = []
     frases = [f for f in re.split(r"(?<=[.!?…:])\s+", texto.strip()) if f]
@@ -114,10 +149,10 @@ def falar(texto, saida_wav, velocidade=1.25):
     v = _voice()
     sr = v.config.sample_rate
     pcm = bytearray()
-    for trecho, pausa in _partes(texto):
+    for trecho, pausa, lento in _partes(texto):
         cands = []
         for c in range(CANDIDATOS):
-            cfg = SynthesisConfig(length_scale=velocidade, noise_scale=0.35 + 0.05 * c, noise_w_scale=0.5)
+            cfg = SynthesisConfig(length_scale=velocidade * (LENTO if lento else 1.0), noise_scale=0.35 + 0.05 * c, noise_w_scale=0.5)
             cands.append(_sintetizar(v, _fonetica(trecho), cfg))
         durs = sorted(len(x) for x in cands)
         med = durs[len(durs) // 2]

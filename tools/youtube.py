@@ -144,7 +144,7 @@ def main(path, mode="render"):
         else:
             L = voz.falar(sc["narration"], wavp, spec.get("velocidade", 1.05))
         dur = L + PAD; durs.append(dur)
-        cs = chunks(sc["narration"]); tot = sum(len(c) for c in cs); acc = 0.0; sl = []
+        cs = chunks(voz.legenda(sc["narration"])); tot = sum(len(c) for c in cs); acc = 0.0; sl = []
         for c in cs:
             a = acc / tot * L; acc += len(c); b = acc / tot * L
             sl.append((a, b, c)); subs_all.append((t0 + a, t0 + b, c))
