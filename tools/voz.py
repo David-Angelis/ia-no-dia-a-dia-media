@@ -79,7 +79,13 @@ def _partes(texto):
     out = []
     frases = [f for f in re.split(r"(?<=[.!?…:])\s+", texto.strip()) if f]
     for i, fr in enumerate(frases):
-        oracoes = [o for o in re.split(r"(?<=[,;])\s+", fr) if o]
+        oracoes = []
+        for o in [o for o in re.split(r"(?<=[,;])\s+", fr) if o]:
+            # oracoes muito curtas («afinal,», «hoje,») isoladas soam mal: juntar a vizinha
+            if oracoes and (len(o) < 14 or len(oracoes[-1]) < 14):
+                oracoes[-1] += " " + o
+            else:
+                oracoes.append(o)
         for j, o in enumerate(oracoes):
             pedacos = _cortar(o)
             for k, p in enumerate(pedacos):
