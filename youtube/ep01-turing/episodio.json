@@ -49,7 +49,7 @@
     "Uma única máquina pode imitar todas as outras",
     "Hoje chamamos-lhe um programa"
    ],
-   "narration": "Em 1936, com apenas vinte e quatro anos, Turing publicou um artigo que mudou tudo. Imaginou uma máquina muito simples: uma fita infinita, dividida em quadrados, onde a máquina lê e escreve símbolos, um de cada vez, seguindo uma tabela de regras. Parece pouco, mas Turing mostrou que uma máquina destas consegue executar qualquer cálculo, desde que lhe deem as instruções certas. E mais: uma única máquina, a máquina universal, pode imitar todas as outras, bastando mudar as instruções. Hoje chamamos a isto um programa. No fundo, é a ideia por trás de todos os computadores que usamos, incluindo o telemóvel que tens na mão."
+   "narration": "Em 1936, com apenas vinte e quatro anos, Turing publicou um artigo que mudou tudo. Imaginou uma máquina muito simples: [[uma fita infinita, dividida em quadrados]], onde a máquina lê e escreve símbolos, um de cada vez, seguindo uma tabela de regras. Parece pouco, mas Turing mostrou que uma máquina destas consegue executar qualquer cálculo, desde que lhe deem as instruções certas. E mais: uma única máquina, a máquina universal, pode imitar todas as outras, bastando mudar as instruções. Hoje chamamos a isto um programa. No fundo, é a ideia por trás de todos os computadores que usamos, incluindo o telemóvel que tens na mão."
   },
   {
    "kicker": "Segunda Guerra Mundial",
@@ -60,18 +60,19 @@
     "As bombes testavam milhares de combinações",
     "Máquinas a resolver o que parecia impossível"
    ],
-   "narration": "Durante a Segunda Guerra Mundial, Turing trabalhou em segredo em Bletchley Park, no Reino Unido. A missão era decifrar as mensagens encriptadas pela máquina alemã Enigma, cujas definições mudavam todos os dias. Turing participou na conceção de máquinas eletromecânicas, as chamadas bombes, que testavam rapidamente milhares de combinações possíveis. Foi uma prova poderosa de que as máquinas podiam ajudar a resolver problemas que pareciam impossíveis para os humanos sozinhos."
+   "narration": "Durante a Segunda Guerra Mundial, [[Turing trabalhou em segredo em Bletchley Park]], no Reino Unido. A missão era decifrar as mensagens encriptadas pela máquina alemã Enigma, cujas definições mudavam todos os dias. Turing participou na conceção de máquinas eletromecânicas, [[as chamadas bombes]], que testavam rapidamente milhares de combinações possíveis. Foi uma prova poderosa de que as máquinas podiam ajudar a resolver problemas que pareciam impossíveis para os humanos sozinhos."
   },
   {
    "kicker": "A grande pergunta",
    "title": "O jogo da imitação",
    "big": "1950",
    "points": [
+    "Artigo de 1950: «Computing Machinery and Intelligence»",
     "Conversa por escrito com um humano e uma máquina",
     "Se não os distinguir, a máquina passa no teste",
     "Previsão: por volta do ano 2000"
    ],
-   "narration": "Em 1950, Turing publicou o artigo Computing Machinery and Intelligence, que começa precisamente com a pergunta: podem as máquinas pensar? Como é muito difícil definir o que é pensar, Turing trocou a pergunta por um teste, a que chamou jogo da imitação. Uma pessoa conversa por escrito com um humano e com uma máquina, sem os ver nem ouvir. Se não conseguir perceber qual é qual, a máquina passa no teste. Turing chegou a prever que, por volta do ano 2000, as máquinas jogariam tão bem que um interrogador comum, depois de cinco minutos de conversa, não teria mais de setenta por cento de hipóteses de acertar. Hoje conhecemos este desafio como o teste de Turing."
+   "narration": "Em 1950, Turing publicou um artigo científico que começa precisamente com a pergunta: podem as máquinas pensar? Como é muito difícil definir o que é pensar, Turing trocou a pergunta por um teste, a que chamou jogo da imitação. Uma pessoa conversa por escrito com um humano e com uma máquina, sem os ver nem ouvir. Se não conseguir perceber qual é qual, a máquina passa no teste. Turing chegou a prever que, [[por volta do ano 2000, as máquinas jogariam tão bem que um interrogador comum, depois de cinco minutos de conversa, não teria mais de setenta por cento de hipóteses de acertar.]] Hoje conhecemos este desafio como o teste de Turing."
   },
   {
    "kicker": "Resposta a Ada",
@@ -81,7 +82,7 @@
     "Turing: e se a máquina aprendesse, como uma criança?",
     "A base da IA atual"
    ],
-   "narration": "No mesmo artigo, Turing respondeu a várias objeções, incluindo a de Ada Lovelace: a ideia de que uma máquina só faz o que lhe mandam. Turing não concordava. Propôs até uma ideia surpreendente para a época: em vez de tentar programar uma mente adulta, porque não criar uma máquina parecida com a mente de uma criança, e depois educá-la? Ou seja, máquinas que aprendem. É exatamente essa a ideia por trás da inteligência artificial que usamos hoje."
+   "narration": "No mesmo artigo, [[Turing respondeu a várias objeções]], incluindo a de Ada Lovelace: a ideia de que uma máquina só faz o que lhe mandam. Turing não concordava. Propôs até uma ideia surpreendente para a época: em vez de tentar programar uma mente adulta, porque não criar uma máquina parecida com a mente de uma criança, e depois educá-la? Ou seja, máquinas que aprendem. É exatamente essa a ideia por trás da inteligência artificial que usamos hoje."
   },
   {
    "kicker": "E hoje?",
@@ -92,7 +93,7 @@
     "Perdão oficial em 2013",
     "A pergunta dele continua atual"
    ],
-   "narration": "A vida de Turing acabou de forma trágica. Em 1952 foi condenado por ser homossexual, o que era então crime no Reino Unido. Morreu em 1954, com apenas quarenta e um anos. O governo britânico pediu desculpa publicamente em 2009, e Turing recebeu um perdão oficial em 2013. Hoje, o seu rosto está na nota de cinquenta libras. Não chegou a ver nascer a expressão inteligência artificial, criada dois anos depois da sua morte. Mas a sua pergunta continua atual. Quando conversas com um assistente de IA, as respostas parecem humanas. Isso significa que a máquina pensa? Ou apenas que imita muito bem? Deixa a tua opinião nos comentários."
+   "narration": "A vida de Turing acabou de forma trágica. Em 1952 foi condenado por ser homossexual, o que era então crime no Reino Unido. [[Morreu em mil novecentos e cinquenta e quatro, com apenas quarenta e um anos.|Morreu em 1954, com apenas quarenta e um anos.]] O governo britânico pediu desculpa publicamente em 2009, e Turing recebeu um perdão oficial em 2013. Hoje, o seu rosto está na nota de cinquenta libras. Não chegou a ver nascer a expressão inteligência artificial, criada dois anos depois da sua morte. Mas a sua pergunta continua atual. Quando conversas com um assistente de IA, as respostas parecem humanas. Isso significa que a máquina pensa? Ou apenas que imita muito bem? Deixa a tua opinião nos comentários."
   },
   {
    "kicker": "Próximo episódio",
@@ -104,7 +105,7 @@
    "narration": "No próximo episódio, vamos ao verão de 1956, quando um grupo de cientistas se reuniu em Dartmouth, nos Estados Unidos, e deu nome à inteligência artificial. Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!"
   }
  ],
- "description": "Podem as máquinas pensar? No primeiro episódio da série História da IA, recuamos a Ada Lovelace (1843) e a Alan Turing: a máquina universal (1936), o código Enigma e o famoso jogo da imitação (1950), que hoje chamamos teste de Turing.\n\nCapítulos:\n00:00 Introdução\n00:20 Ada Lovelace e a Máquina Analítica (1843)\n00:50 Quem foi Alan Turing\n01:14 A máquina universal (1936)\n01:58 O código Enigma\n02:25 O jogo da imitação (1950)\n03:05 Máquinas que aprendem\n03:33 Um fim trágico, uma pergunta atual\n04:17 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",
+ "description": "Podem as máquinas pensar? No primeiro episódio da série História da IA, recuamos a Ada Lovelace (1843) e a Alan Turing: a máquina universal (1936), o código Enigma e o famoso jogo da imitação (1950), que hoje chamamos teste de Turing.\n\nCapítulos:\n00:00 Introdução\n00:20 Ada Lovelace e a Máquina Analítica (1843)\n00:49 Quem foi Alan Turing\n01:12 A máquina universal (1936)\n01:56 O código Enigma\n02:23 O jogo da imitação (1950)\n03:03 Máquinas que aprendem\n03:31 Um fim trágico, uma pergunta atual\n04:14 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",
  "tags": [
   "inteligência artificial",
   "história da IA",

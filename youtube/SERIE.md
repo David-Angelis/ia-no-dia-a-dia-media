@@ -6,6 +6,8 @@ No mesmo domingo, o Reel das 19h00 no Instagram é o **teaser com voz** do epis�
 Gerar: `python3 tools/youtube.py youtube/epNN-tema/episodio.json` (episodio.mp4, miniatura.png, legendas.srt)
 e `python3 tools/reel.py youtube/epNN-tema/reel.json` (renomear reel.mp4 para teaser.mp4).
 
+Voz: marcar com `[[...]]` os trechos a ler devagar (nomes estrangeiros, títulos de obras, números, frases longas com dados) e usar `[[falado|legenda]]` para anos difíceis (ex.: `[[mil novecentos e cinquenta e quatro|1954]]`). Ver `tools/voz.py`.
+
 Regras: factos históricos verificáveis (datas, nomes, obras), sem citações inventadas; descrição YouTube com
 «Voz sintética» e «Conteúdo criado com a ajuda de IA»; cada episódio termina com o anúncio do seguinte.
 
