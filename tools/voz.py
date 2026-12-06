@@ -14,6 +14,7 @@ velocidade = length_scale do Piper (>1 fala mais devagar).
 
 Marcacao no texto:
 - [[trecho]]               lido mais devagar (LENTO x velocidade) e com pausas mais longas;
+- [[en:texto]]             lido em ingles (voz en_GB northern_english_male, dados CC BY-SA 4.0), devagar;
 - [[falado|legenda]]       lido devagar como «falado», mostrado nas legendas como «legenda»
                            (ex.: [[mil novecentos e cinquenta e quatro|1954]]).
 Use legenda(texto) para obter o texto limpo das legendas.
@@ -25,6 +26,7 @@ from piper import PiperVoice, SynthesisConfig
 
 _D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice")
 _VOICE = None
+_VOICE_EN = None
 PAUSA_VIRGULA = 0.22
 PAUSA_FRASE = 0.5
 CANDIDATOS = 3
@@ -37,7 +39,6 @@ MASTER = ("aresample=44100:resampler=soxr,highpass=f=90,equalizer=f=250:t=q:w=1.
 # grafia fonetica para nomes e termos estrangeiros (apenas para a voz).
 # Nao acrescentar nomes que a voz ja le bem (ex.: "Turing" fica como esta).
 PRONUNCIA = {
-    "Computing Machinery and Intelligence": "Compiúting, Machíneri, ande, Intélijence",
     "Bletchley Park": "Blétchli Parque",
     "bombes": "bombs",
     "Ada Lovelace": "Ada Lâvleice",
@@ -63,6 +64,13 @@ def _voice():
                                  config_path=os.path.join(_D, "pt_PT-tugao-medium.onnx.json"))
     return _VOICE
 
+def _voice_en():
+    global _VOICE_EN
+    if _VOICE_EN is None:
+        _VOICE_EN = PiperVoice.load(os.path.join(_D, "en_GB-northern_english_male-medium.onnx"),
+                                    config_path=os.path.join(_D, "en_GB-northern_english_male-medium.onnx.json"))
+    return _VOICE_EN
+
 def _fonetica(texto):
     for k in sorted(PRONUNCIA, key=len, reverse=True):
         texto = re.sub(rf"\b{re.escape(k)}\b", PRONUNCIA[k], texto)
@@ -85,7 +93,7 @@ _MARCA = re.compile(r"\[\[(.+?)\]\]", re.S)
 
 def legenda(texto):
     """Texto para as legendas: tira a marcacao [[...]] e usa a parte depois de | quando existe."""
-    return _MARCA.sub(lambda m: m.group(1).split("|")[-1], texto)
+    return _MARCA.sub(lambda m: re.sub(r"^en:", "", m.group(1).split("|")[-1]), texto)
 
 def _segmentos(texto):
     """[(texto, lento)] a partir da marcacao [[...]]."""
@@ -94,19 +102,27 @@ def _segmentos(texto):
         if m.start() > pos: out.append((texto[pos:m.start()], False))
         out.append((m.group(1).split("|")[0], True)); pos = m.end()
     if pos < len(texto): out.append((texto[pos:], False))
-    return [(t.strip(" "), l) for t, l in out if t.strip(" ,")]
+    res = []
+    for t, l in out:
+        if not t.strip(" ,"): continue
+        t = t.strip(" ")
+        en = l and t.startswith("en:")
+        res.append((t[3:] if en else t, l, "en" if en else "pt"))
+    return res
 
 def _partes(texto):
-    """[(trecho, pausa_depois, lento)]"""
+    """[(trecho, pausa_depois, lento, lingua)]"""
     res = []
     segs = _segmentos(texto)
-    for n, (seg, lento) in enumerate(segs):
+    for n, (seg, lento, lingua) in enumerate(segs):
         seg = seg.lstrip(", ").strip()
         ps = _partes_simples(seg)
         if ps and n < len(segs) - 1 and ps[-1][1] == 0.0:
             ps[-1] = (ps[-1][0], PAUSA_FRASE if re.search(r"[.!?…:]$", ps[-1][0]) else PAUSA_VIRGULA)
+        if lingua == "en":  # um nome/titulo em ingles: um so trecho
+            ps = [(seg.rstrip(",. "), ps[-1][1] if ps else 0.0)]
         for t, pausa in ps:
-            res.append((t, pausa * (1.4 if lento else 1.0), lento))
+            res.append((t, pausa * (1.4 if lento else 1.0), lento, lingua))
     return res
 
 def _partes_simples(texto):
@@ -149,11 +165,14 @@ def falar(texto, saida_wav, velocidade=1.25):
     v = _voice()
     sr = v.config.sample_rate
     pcm = bytearray()
-    for trecho, pausa, lento in _partes(texto):
+    for trecho, pausa, lento, lingua in _partes(texto):
         cands = []
         for c in range(CANDIDATOS):
             cfg = SynthesisConfig(length_scale=velocidade * (LENTO if lento else 1.0), noise_scale=0.35 + 0.05 * c, noise_w_scale=0.5)
-            cands.append(_sintetizar(v, _fonetica(trecho), cfg))
+            if lingua == "en":
+                cands.append(_sintetizar(_voice_en(), trecho, cfg))
+            else:
+                cands.append(_sintetizar(v, _fonetica(trecho), cfg))
         durs = sorted(len(x) for x in cands)
         med = durs[len(durs) // 2]
         # entre as versoes de duracao proxima da mediana, fica a de volume mais regular
