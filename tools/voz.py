@@ -27,13 +27,12 @@ MASTER = ("aresample=44100:resampler=soxr,highpass=f=90,equalizer=f=250:t=q:w=1.
           "equalizer=f=3200:t=q:w=1.5:g=3,equalizer=f=9000:t=q:w=1:g=1.5,deesser=i=0.4,"
           "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,aecho=0.8:0.6:18:0.06,"
           "loudnorm=I=-16:TP=-1.5")
-# grafia fonetica para nomes e termos estrangeiros (apenas para a voz)
+# grafia fonetica para nomes e termos estrangeiros (apenas para a voz).
+# Nao acrescentar nomes que a voz ja le bem (ex.: "Turing" fica como esta).
 PRONUNCIA = {
     "Computing Machinery and Intelligence": "Compiúting Machíneri ande Intélijence",
     "Bletchley Park": "Blétchli Parque",
     "bombes": "bombs",
-    "Alan Turing": "Álan Tiúring",
-    "Turing": "Tiúring",
     "Ada Lovelace": "Ada Lâvleice",
     "Lovelace": "Lâvleice",
     "Charles Babbage": "Charles Bábedje",
