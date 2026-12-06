@@ -14,7 +14,8 @@ velocidade = length_scale do Piper (>1 fala mais devagar).
 
 Marcacao no texto:
 - [[trecho]]               lido mais devagar (LENTO x velocidade) e com pausas mais longas;
-- [[en:texto]]             lido com pronuncia inglesa (fonemas do espeak «en-us»), com a MESMA voz, devagar;
+- [[en:texto]]             lido com pronuncia inglesa (fonemas do espeak «en-us»), com a MESMA voz,
+                           palavra a palavra e bem devagar (LENTO_EN);
 - [[falado|legenda]]       lido devagar como «falado», mostrado nas legendas como «legenda»
                            (ex.: [[mil novecentos e cinquenta e quatro|1954]]).
 Use legenda(texto) para obter o texto limpo das legendas.
@@ -30,6 +31,8 @@ PAUSA_VIRGULA = 0.22
 PAUSA_FRASE = 0.5
 CANDIDATOS = 3
 LENTO = 1.3
+LENTO_EN = 1.7      # ingles: palavra a palavra, bem devagar
+PAUSA_PALAVRA_EN = 0.18
 MAX_ORACAO = 85  # caracteres; acima disto corta numa conjuncao
 MASTER = ("aresample=44100:resampler=soxr,highpass=f=90,equalizer=f=250:t=q:w=1.2:g=-3,"
           "equalizer=f=3200:t=q:w=1.5:g=3,equalizer=f=9000:t=q:w=1:g=1.5,deesser=i=0.4,"
@@ -111,8 +114,10 @@ def _partes(texto):
         ps = _partes_simples(seg)
         if ps and n < len(segs) - 1 and ps[-1][1] == 0.0:
             ps[-1] = (ps[-1][0], PAUSA_FRASE if re.search(r"[.!?…:]$", ps[-1][0]) else PAUSA_VIRGULA)
-        if lingua == "en":  # um nome/titulo em ingles: um so trecho
-            ps = [(seg.rstrip(",. "), ps[-1][1] if ps else 0.0)]
+        if lingua == "en":  # nome/titulo em ingles: palavra a palavra, com pequenas pausas
+            pal = seg.rstrip(",. ").split()
+            fim = ps[-1][1] if ps else 0.0
+            ps = [(w, PAUSA_PALAVRA_EN / 1.4 if k < len(pal) - 1 else fim) for k, w in enumerate(pal)]
         for t, pausa in ps:
             res.append((t, pausa * (1.4 if lento else 1.0), lento, lingua))
     return res
@@ -160,7 +165,8 @@ def falar(texto, saida_wav, velocidade=1.25):
     for trecho, pausa, lento, lingua in _partes(texto):
         cands = []
         for c in range(CANDIDATOS):
-            cfg = SynthesisConfig(length_scale=velocidade * (LENTO if lento else 1.0), noise_scale=0.35 + 0.05 * c, noise_w_scale=0.5)
+            fator = LENTO_EN if lingua == "en" else (LENTO if lento else 1.0)
+            cfg = SynthesisConfig(length_scale=velocidade * fator, noise_scale=0.35 + 0.05 * c, noise_w_scale=0.5)
             if lingua == "en":
                 v.config.espeak_voice = "en-us"
                 try:
