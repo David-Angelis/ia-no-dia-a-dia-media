@@ -14,7 +14,7 @@ velocidade = length_scale do Piper (>1 fala mais devagar).
 
 Marcacao no texto:
 - [[trecho]]               lido mais devagar (LENTO x velocidade) e com pausas mais longas;
-- [[en:texto]]             lido em ingles (voz en_GB northern_english_male, dados CC BY-SA 4.0), devagar;
+- [[en:texto]]             lido com pronuncia inglesa (fonemas do espeak «en-us»), com a MESMA voz, devagar;
 - [[falado|legenda]]       lido devagar como «falado», mostrado nas legendas como «legenda»
                            (ex.: [[mil novecentos e cinquenta e quatro|1954]]).
 Use legenda(texto) para obter o texto limpo das legendas.
@@ -26,7 +26,6 @@ from piper import PiperVoice, SynthesisConfig
 
 _D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice")
 _VOICE = None
-_VOICE_EN = None
 PAUSA_VIRGULA = 0.22
 PAUSA_FRASE = 0.5
 CANDIDATOS = 3
@@ -63,13 +62,6 @@ def _voice():
         _VOICE = PiperVoice.load(os.path.join(_D, "pt_PT-tugao-medium.onnx"),
                                  config_path=os.path.join(_D, "pt_PT-tugao-medium.onnx.json"))
     return _VOICE
-
-def _voice_en():
-    global _VOICE_EN
-    if _VOICE_EN is None:
-        _VOICE_EN = PiperVoice.load(os.path.join(_D, "en_GB-northern_english_male-medium.onnx"),
-                                    config_path=os.path.join(_D, "en_GB-northern_english_male-medium.onnx.json"))
-    return _VOICE_EN
 
 def _fonetica(texto):
     for k in sorted(PRONUNCIA, key=len, reverse=True):
@@ -170,7 +162,11 @@ def falar(texto, saida_wav, velocidade=1.25):
         for c in range(CANDIDATOS):
             cfg = SynthesisConfig(length_scale=velocidade * (LENTO if lento else 1.0), noise_scale=0.35 + 0.05 * c, noise_w_scale=0.5)
             if lingua == "en":
-                cands.append(_sintetizar(_voice_en(), trecho, cfg))
+                v.config.espeak_voice = "en-us"
+                try:
+                    cands.append(_sintetizar(v, trecho, cfg))
+                finally:
+                    v.config.espeak_voice = "pt"
             else:
                 cands.append(_sintetizar(v, _fonetica(trecho), cfg))
         durs = sorted(len(x) for x in cands)
