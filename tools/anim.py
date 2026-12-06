@@ -8,11 +8,13 @@ Formato:
   "music": 2, "velocidade": 1.15,
   "falas": [
     {"quem": "burlao", "esq": "rosa", "dir": "burlao", "titulo": "...", "texto": "...",
-     "telefone": ["rosa", "burlao"], "ecra": "onda", "chamada": true}
+     "telefone": ["rosa", "burlao"], "ecra": "onda", "chamada": "CHAMADA · «NETO»"}
   ],
-  "fim": {"titulo": "...", "cta": "..."}
+  "fim": {"titulo": "...", "cta": "...", "fonte": "opcional, ex.: PJ, novembro 2026"}
 }
 "esq"/"dir"/"titulo"/"telefone"/"ecra" passam para as falas seguintes ate mudarem.
+"chamada": true ou o texto da etiqueta por cima do balao (pessoa ao telefone / mensagem).
+"ecra" (Tabi): grafico, onda, telefone, check, alerta. Personagens: tabi, rosa, tiago, ana, burlao.
 "texto" usa a marcacao de tools/voz.py ([[falado|legenda]], [[lento]]).
 Vozes: todas vem da voz tugao, com filtro proprio por personagem (VOZES).
 """
@@ -242,7 +244,7 @@ def main(path, modo="render"):
             lado = "esq" if fl["esq"] == fl["quem"] else "dir"
             estilo = "tabi" if fl["quem"] == "tabi" else "chamada" if fl["chamada"] else "pessoa"
             alt = personagens.TAMANHO[fl["quem"]][1] * ESCALA
-            desenhar_balao(im, fl["texto"], X[lado], estilo, tt - (fl["ini"] - 0.15), "CHAMADA · «NETO»" if fl["chamada"] else None,
+            desenhar_balao(im, fl["texto"], X[lado], estilo, tt - (fl["ini"] - 0.15), (fl["chamada"] if isinstance(fl["chamada"], str) else "CHAMADA") if fl["chamada"] else None,
                            by1=int(BASE_Y - alt - 10))
         return im
 
@@ -259,6 +261,10 @@ def main(path, modo="render"):
         cf = f(600, 42); cw = d.textlength(spec["fim"]["cta"], font=cf) + 80
         d.rounded_rectangle([(W - cw) / 2, 820, (W + cw) / 2, 910], 45, fill=L)
         d.text(((W - cw) / 2 + 40, 840), spec["fim"]["cta"], font=cf, fill=D)
+        if spec["fim"].get("fonte"):
+            ff = f(400, 30)
+            for i, l in enumerate(wrap(d, "Fonte: " + spec["fim"]["fonte"], ff, 900)):
+                d.text(((W - d.textlength(l, font=ff)) / 2, 950 + i * 42), l, font=ff, fill="#FFFFFF")
         return im
 
     nq = int(total * FPS)
