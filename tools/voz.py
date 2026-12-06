@@ -3,12 +3,17 @@
 Requer: pip install piper-tts
 falar(texto, saida_wav, velocidade=1.25) -> duracao em segundos
 
-Para uma diccao mais clara, o texto e dividido em frases e oracoes (virgulas); cada parte e sintetizada
-separadamente, com uma articulacao mais estavel (noise_scale/noise_w mais baixos), e unida com pausas:
-PAUSA_VIRGULA depois de uma virgula, PAUSA_FRASE depois de um ponto.
+Para uma diccao clara e estavel:
+- o texto e dividido em frases e oracoes curtas (virgulas, e conjuncoes nas oracoes longas);
+- cada oracao e sintetizada 3 vezes e fica a versao «mediana» (descarta as que derrapam:
+  demasiado longas, demasiado curtas ou com volume irregular);
+- articulacao mais estavel (noise_scale / noise_w baixos);
+- nomes estrangeiros lidos com uma grafia fonetica (PRONUNCIA), so para a voz; as legendas ficam corretas;
+- masterizacao final (MASTER).
 velocidade = length_scale do Piper (>1 fala mais devagar).
 """
 import os, re, subprocess, tempfile, wave, warnings
+import numpy as np
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 from piper import PiperVoice, SynthesisConfig
 
@@ -16,10 +21,34 @@ _D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice")
 _VOICE = None
 PAUSA_VIRGULA = 0.22
 PAUSA_FRASE = 0.5
+CANDIDATOS = 3
+MAX_ORACAO = 85  # caracteres; acima disto corta numa conjuncao
 MASTER = ("aresample=44100:resampler=soxr,highpass=f=90,equalizer=f=250:t=q:w=1.2:g=-3,"
           "equalizer=f=3200:t=q:w=1.5:g=3,equalizer=f=9000:t=q:w=1:g=1.5,deesser=i=0.4,"
           "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,aecho=0.8:0.6:18:0.06,"
           "loudnorm=I=-16:TP=-1.5")
+# grafia fonetica para nomes e termos estrangeiros (apenas para a voz)
+PRONUNCIA = {
+    "Computing Machinery and Intelligence": "Compiúting Machíneri ande Intélijence",
+    "Bletchley Park": "Blétchli Parque",
+    "bombes": "bombs",
+    "Alan Turing": "Álan Tiúring",
+    "Turing": "Tiúring",
+    "Ada Lovelace": "Ada Lâvleice",
+    "Lovelace": "Lâvleice",
+    "Charles Babbage": "Charles Bábedje",
+    "Babbage": "Bábedje",
+    "Dartmouth": "Dártmâth",
+    "ChatGPT": "Tchat G P T",
+    "Deep Blue": "Dip Blu",
+    "AlphaGo": "Álfa Gô",
+    "ImageNet": "Ímage Nét",
+    "Transformers": "Transfórmers",
+    "deepfake": "dípfeique",
+    "deepfakes": "dípfeiques",
+    "online": "onláine",
+    "email": "imeil",
+}
 
 def _voice():
     global _VOICE
@@ -28,25 +57,68 @@ def _voice():
                                  config_path=os.path.join(_D, "pt_PT-tugao-medium.onnx.json"))
     return _VOICE
 
+def _fonetica(texto):
+    for k in sorted(PRONUNCIA, key=len, reverse=True):
+        texto = re.sub(rf"\b{re.escape(k)}\b", PRONUNCIA[k], texto)
+    return texto
+
+def _cortar(oracao):
+    """Corta oracoes longas antes de 'e', 'que', 'mas', 'onde', 'porque', 'como', 'para', 'quando'."""
+    if len(oracao) <= MAX_ORACAO:
+        return [oracao]
+    m = None
+    for mm in re.finditer(r"\s(?=(e|que|mas|onde|porque|como|para|quando)\s)", oracao):
+        if 25 <= mm.start() <= len(oracao) - 20:
+            if m is None or abs(mm.start() - len(oracao) / 2) < abs(m.start() - len(oracao) / 2):
+                m = mm
+    if m is None:
+        return [oracao]
+    return _cortar(oracao[:m.start()].strip()) + _cortar(oracao[m.start():].strip())
+
 def _partes(texto):
     """[(trecho, pausa_depois)]"""
     out = []
     frases = [f for f in re.split(r"(?<=[.!?…:])\s+", texto.strip()) if f]
     for i, fr in enumerate(frases):
-        oracoes = [o for o in re.split(r"(?<=,)\s+", fr) if o]
+        oracoes = [o for o in re.split(r"(?<=[,;])\s+", fr) if o]
         for j, o in enumerate(oracoes):
-            ultima = j == len(oracoes) - 1
-            out.append((o, PAUSA_FRASE if ultima and i < len(frases) - 1 else (0.0 if ultima else PAUSA_VIRGULA)))
+            pedacos = _cortar(o)
+            for k, p in enumerate(pedacos):
+                if k < len(pedacos) - 1: pausa = 0.08
+                elif j < len(oracoes) - 1: pausa = PAUSA_VIRGULA
+                elif i < len(frases) - 1: pausa = PAUSA_FRASE
+                else: pausa = 0.0
+                out.append((p, pausa))
     return out
+
+def _sintetizar(v, trecho, cfg):
+    pcm = bytearray()
+    for chunk in v.synthesize(trecho, syn_config=cfg):
+        pcm += chunk.audio_int16_bytes
+    return bytes(pcm)
+
+def _irregularidade(pcm, sr):
+    """Variacao de volume entre janelas de 50 ms (as derrapagens costumam ter picos ou buracos)."""
+    a = np.frombuffer(pcm, dtype=np.int16).astype(np.float32)
+    n = int(sr * 0.05)
+    if len(a) < n * 4: return 0.0
+    rms = np.sqrt(np.mean(a[: len(a) // n * n].reshape(-1, n) ** 2, axis=1)) + 1
+    return float(np.std(np.diff(np.log(rms))))
 
 def falar(texto, saida_wav, velocidade=1.25):
     v = _voice()
-    cfg = SynthesisConfig(length_scale=velocidade, noise_scale=0.5, noise_w_scale=0.6)
     sr = v.config.sample_rate
     pcm = bytearray()
     for trecho, pausa in _partes(texto):
-        for chunk in v.synthesize(trecho, syn_config=cfg):
-            pcm += chunk.audio_int16_bytes
+        cands = []
+        for c in range(CANDIDATOS):
+            cfg = SynthesisConfig(length_scale=velocidade, noise_scale=0.35 + 0.05 * c, noise_w_scale=0.5)
+            cands.append(_sintetizar(v, _fonetica(trecho), cfg))
+        durs = sorted(len(x) for x in cands)
+        med = durs[len(durs) // 2]
+        # entre as versoes de duracao proxima da mediana, fica a de volume mais regular
+        bons = [x for x in cands if abs(len(x) - med) <= 0.12 * med] or cands
+        pcm += min(bons, key=lambda x: _irregularidade(x, sr))
         pcm += b"\x00\x00" * int(sr * pausa)
     bruto = tempfile.mktemp(suffix=".wav")
     with wave.open(bruto, "wb") as w:
