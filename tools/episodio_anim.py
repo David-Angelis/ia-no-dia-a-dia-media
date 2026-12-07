@@ -19,7 +19,8 @@ Formato:
 }
 "quem": null -> sem voz, dura "dur" segundos (ex.: abertura so com o terminal a escrever).
 "painel" fica ate ser trocado. Tipos: terminal, titulo (kicker, titulo, sub), texto (titulo, sub), ano (valor, sub),
-  computador, teatro (titulo, sub), sofa, livro (titulo, sub), chat, arquivo (titulo).
+  computador, teatro (titulo, sub), sofa, livro (titulo, sub), chat, arquivo (titulo),
+  pessoas (lista [[nome, sub], ...], passo = segundos entre cartoes; silhuetas genericas, nunca retratos).
 "terminal": linhas [["pessoa"|"eliza"|"<nome>", "texto"]] escritas ao longo da fala; acumulam enquanto o painel nao muda.
 "capitulo": inicia um capitulo na descricao. Vozes e personagens: tools/anim.py e tools/personagens.py.
 """
@@ -172,6 +173,22 @@ def painel(im, p, t, tt, term):
             d.rounded_rectangle([x0, y, x0 + w_, y + 64], 22, fill=(225, 230, 245) if dele == 0 else B)
             y += 86
         if p.get("titulo"): d.text((PX0 + 40, PY0 + 40), p["titulo"], font=f(800, 34), fill=D)
+    elif tipo == "pessoas":  # cartoes com silhuetas genericas que aparecem um a um
+        p_base(d, (226, 233, 255))
+        ps = p["lista"]; n = len(ps); cw = (PX1 - PX0 - 60 - (n - 1) * 20) / n
+        passo = p.get("passo", 3.0)
+        for k, (nome, sub) in enumerate(ps):
+            q = ease((t - k * passo) / 0.4)
+            if q <= 0: continue
+            x0 = PX0 + 30 + k * (cw + 20); y0 = PY0 + 40 + (1 - q) * 40
+            d.rounded_rectangle([x0, y0, x0 + cw, PY1 - 40], 24, fill=WH, outline=D, width=5)
+            cx = x0 + cw / 2
+            d.ellipse([cx - 55, y0 + 50, cx + 55, y0 + 160], fill=(150, 165, 205))
+            d.chord([cx - 95, y0 + 175, cx + 95, y0 + 365], 180, 360, fill=(150, 165, 205))
+            d.rectangle([x0 + 5, y0 + 270, x0 + cw - 5, y0 + 275], fill=WH)
+            for i, l in enumerate(wrap(d, nome, f(800, 30), cw - 30)):
+                d.text((cx, y0 + 315 + i * 36), l, font=f(800, 30), fill=D, anchor="mm")
+            d.text((cx, PY1 - 80), sub, font=f(600, 26), fill=B, anchor="mm")
     elif tipo == "arquivo":
         p_base(d, (226, 233, 255))
         cx = (PX0 + PX1) / 2; y = PY1 - 60
