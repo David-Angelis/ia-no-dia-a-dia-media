@@ -1,0 +1,160 @@
+1
+00:00:10,500 --> 00:00:16,080
+Inteligência artificial? Em 1955? Isso não é coisa de agora?
+
+2
+00:00:16,930 --> 00:00:21,901
+É o que muita gente pensa. Mas o nome nasceu nesta proposta, há setenta anos.
+
+3
+00:00:22,251 --> 00:00:23,570
+E quem é que se lembrou disso?
+
+4
+00:00:23,919 --> 00:00:33,592
+Quatro cientistas, com uma ideia ousada. Hoje vamos descobrir porque é que acharam que bastava um verão para criar máquinas inteligentes. E quanto tempo demorou, afinal.
+
+5
+00:00:33,942 --> 00:00:35,760
+Aposto que demorou mais do que um verão.
+
+6
+00:00:36,110 --> 00:00:38,717
+Mas que computadores havia em 1955?
+
+7
+00:00:39,067 --> 00:00:47,346
+Poucos, enormes e caríssimos. Ocupavam salas inteiras e serviam sobretudo para fazer contas, em ciência, em engenharia ou para fins militares.
+
+8
+00:00:47,696 --> 00:00:49,769
+Então ninguém pensava em pô-los a pensar.
+
+9
+00:00:50,119 --> 00:00:54,452
+Quase ninguém. Mas alguns jovens investigadores tinham uma ideia bem diferente.
+
+10
+00:00:54,802 --> 00:00:58,983
+O primeiro era John McCarthy, um jovem professor de matemática no Dartmouth College.
+
+11
+00:00:59,333 --> 00:01:06,462
+No verão de 1955, trabalhou na IBM com Nathaniel Rochester, que tinha desenhado um dos primeiros computadores da empresa.
+
+12
+00:01:06,812 --> 00:01:13,291
+Depois, juntaram-se a eles Marvin Minsky, de Harvard, e Claude Shannon, o pai da teoria da informação.
+
+13
+00:01:13,641 --> 00:01:15,389
+Parece uma equipa de super-heróis.
+
+14
+00:01:15,739 --> 00:01:20,874
+Quase! E o Shannon era a estrela. O nome dele ajudou muito a convencer quem tinha o dinheiro.
+
+15
+00:01:21,224 --> 00:01:23,645
+E o que é que eles queriam fazer, ao certo?
+
+16
+00:01:23,995 --> 00:01:32,205
+A ideia era ousada: qualquer aspeto da aprendizagem, ou da inteligência, podia ser descrito com tanta precisão que uma máquina o conseguiria imitar.
+
+17
+00:01:32,555 --> 00:01:33,989
+E foi aí que inventaram o nome?
+
+18
+00:01:34,339 --> 00:01:39,044
+Exato. Foi nesta proposta que a expressão inteligência artificial apareceu pela primeira vez.
+
+19
+00:01:39,394 --> 00:01:40,747
+E quanto dinheiro pediram?
+
+20
+00:01:41,097 --> 00:01:48,274
+Pediram 13 500 dólares à Fundação Rockefeller. Receberam 7 500.
+
+21
+00:01:48,624 --> 00:01:51,696
+Só isso? Para inventar a inteligência artificial?
+
+22
+00:01:52,046 --> 00:01:55,938
+Pois. Poucos investimentos na história tiveram consequências tão grandes.
+
+23
+00:01:56,288 --> 00:02:04,440
+O encontro começou em junho de 1956 e durou cerca de oito semanas. Os participantes iam e vinham, e muitos só ficaram alguns dias.
+
+24
+00:02:04,790 --> 00:02:06,457
+E fizeram alguma coisa de jeito?
+
+25
+00:02:06,807 --> 00:02:14,215
+Allen Newell e Herbert Simon trouxeram um programa que demonstrava sozinho teoremas de lógica. Muitos consideram-no o primeiro programa de inteligência artificial.
+
+26
+00:02:14,565 --> 00:02:19,245
+Numa das demonstrações, encontrou até um caminho mais elegante do que o dos próprios autores do livro.
+
+27
+00:02:19,595 --> 00:02:22,481
+Um programa a corrigir os professores. Gosto.
+
+28
+00:02:22,831 --> 00:02:26,483
+Então, poucos anos depois, já havia máquinas inteligentes?
+
+29
+00:02:26,833 --> 00:02:33,558
+Nem pensar. Naquele verão não houve nenhuma grande descoberta. O problema era muito mais difícil do que pensavam.
+
+30
+00:02:33,908 --> 00:02:40,817
+Em 1958, Simon e Newell chegaram a prever que, em dez anos, um computador seria campeão mundial de xadrez.
+
+31
+00:02:41,167 --> 00:02:41,940
+E foi?
+
+32
+00:02:42,290 --> 00:02:48,539
+Demorou quase quarenta anos! E esta é a resposta à pergunta do início: um verão não chegava, nem de perto.
+
+33
+00:02:48,889 --> 00:02:50,579
+Então Dartmouth foi um fracasso?
+
+34
+00:02:50,929 --> 00:03:00,005
+Pelo contrário. Deu à inteligência artificial um nome e uma comunidade. Os participantes criaram laboratórios no MIT, em Stanford e em Carnegie Mellon.
+
+35
+00:03:00,355 --> 00:03:08,192
+E os temas da proposta, como ensinar uma máquina a usar a linguagem, ou as redes de neurónios artificiais, ainda hoje estão no centro da IA.
+
+36
+00:03:08,542 --> 00:03:09,779
+Tipo o ChatGPT?
+
+37
+00:03:10,129 --> 00:03:12,767
+Exatamente. Setenta anos depois.
+
+38
+00:03:13,117 --> 00:03:14,656
+E qual é a próxima história?
+
+39
+00:03:15,006 --> 00:03:26,387
+Em 1966, um programa muito simples fez algumas pessoas acreditar que uma máquina as compreendia. Chamava-se ELIZA. Subscreve o canal para não perderes. Até para a semana!
+
+40
+00:03:26,737 --> 00:03:27,962
+Até para a semana!
+

@@ -1,0 +1,164 @@
+1
+00:00:14,000 --> 00:00:17,884
+Espera. Isto é uma conversa entre duas pessoas, certo?
+
+2
+00:00:18,734 --> 00:00:24,287
+Não. Do lado de cá está uma pessoa. Do lado de lá, está um programa com sessenta anos.
+
+3
+00:00:24,637 --> 00:00:29,126
+Sessenta anos? Antes da internet? Antes dos telemóveis?
+
+4
+00:00:29,476 --> 00:00:37,572
+Antes de tudo isso. Chamava-se ELIZA. E hoje vamos responder a uma pergunta: porque é que as pessoas contavam segredos a um programa que não percebia nada?
+
+5
+00:00:37,922 --> 00:00:39,798
+Ok, agora fiquei curioso.
+
+6
+00:00:40,148 --> 00:00:48,451
+Tudo começa com Joseph Weizenbaum. Nasceu em Berlim, em 1923, e fugiu com a família da Alemanha nazi quando ainda era criança.
+
+7
+00:00:48,801 --> 00:00:50,200
+E foi parar aos Estados Unidos?
+
+8
+00:00:50,550 --> 00:00:58,696
+Exato. Nos anos sessenta, era professor no MIT, em Boston, uma das melhores universidades do mundo em computadores.
+
+9
+00:00:59,046 --> 00:01:01,050
+E como eram os computadores nessa altura?
+
+10
+00:01:01,400 --> 00:01:10,330
+Enormes! Do tamanho de armários, com fitas magnéticas a girar. E várias pessoas usavam o mesmo computador ao mesmo tempo, cada uma no seu terminal.
+
+11
+00:01:10,680 --> 00:01:12,869
+Então como é que uma máquina dessas conversava?
+
+12
+00:01:13,219 --> 00:01:17,714
+Com um truque. Tu escrevias uma frase, e ELIZA procurava palavras-chave.
+
+13
+00:01:18,064 --> 00:01:21,073
+Depois, seguia regras escritas à mão para te devolver a frase.
+
+14
+00:01:21,423 --> 00:01:23,658
+Espera, ela só repetiu o que eu disse!
+
+15
+00:01:24,008 --> 00:01:28,330
+Exatamente. Não percebia nada. Mas parecia que estava a ouvir.
+
+16
+00:01:28,680 --> 00:01:30,126
+E se eu falar da minha mãe?
+
+17
+00:01:30,476 --> 00:01:37,575
+Palavra-chave: mãe. Resposta: fala-me mais da tua família. É só isto.
+
+18
+00:01:37,925 --> 00:01:40,858
+E porquê ELIZA? Era o nome da namorada dele?
+
+19
+00:01:41,208 --> 00:01:48,525
+Nada disso! Vem de Eliza Doolittle, uma personagem de teatro: uma vendedora de flores a quem ensinam a falar como uma senhora.
+
+20
+00:01:48,875 --> 00:01:54,937
+Weizenbaum gostou da ideia. O programa também podia aprender a falar melhor, se lhe dessem novas regras.
+
+21
+00:01:55,287 --> 00:01:56,547
+E porque é que fazia de psicólogo?
+
+22
+00:01:56,897 --> 00:02:04,412
+O guião mais famoso chamava-se DOCTOR. Imitava um terapeuta que devolve ao paciente as suas próprias palavras. Foi uma escolha esperta.
+
+23
+00:02:04,762 --> 00:02:05,802
+Esperta porquê?
+
+24
+00:02:06,152 --> 00:02:10,485
+Porque um terapeuta pode responder sempre com perguntas. Não precisa de saber nada sobre o mundo!
+
+25
+00:02:10,835 --> 00:02:12,838
+Ok, mas ninguém caía nisso, pois não?
+
+26
+00:02:13,188 --> 00:02:22,374
+Caíam. A própria secretária de Weizenbaum, que o viu construir o programa durante meses, pediu-lhe para sair da sala. Queria conversar com ELIZA em privado.
+
+27
+00:02:22,724 --> 00:02:25,935
+A sério? Mas ela sabia que era um programa!
+
+28
+00:02:26,285 --> 00:02:35,159
+Sabia. E mesmo assim sentia-se compreendida. É o efeito ELIZA: acreditamos que uma máquina nos percebe, só porque responde como uma pessoa.
+
+29
+00:02:35,509 --> 00:02:37,489
+Então é essa a resposta à pergunta do início.
+
+30
+00:02:37,839 --> 00:02:40,225
+O Weizenbaum deve ter ficado todo contente.
+
+31
+00:02:40,575 --> 00:02:51,770
+Pelo contrário. Ficou chocado. Passou o resto da vida a avisar que há decisões que nunca devemos entregar às máquinas. Até escreveu um livro sobre isso, em 1976.
+
+32
+00:02:52,120 --> 00:02:56,272
+Mas agora a IA é muito mais esperta. Isso já não se aplica, certo?
+
+33
+00:02:56,622 --> 00:03:02,418
+Os chatbots de hoje são incomparavelmente mais capazes. Mas parecer humano continua a não ser o mesmo que compreender.
+
+34
+00:03:02,768 --> 00:03:04,446
+Então, o que é que eu faço?
+
+35
+00:03:04,796 --> 00:03:10,499
+Verifica as informações importantes. E pensa duas vezes antes de contares a um chatbot coisas muito pessoais.
+
+36
+00:03:10,849 --> 00:03:13,352
+E a ELIZA original? Perdeu-se?
+
+37
+00:03:13,702 --> 00:03:21,686
+Quase! Há poucos anos, investigadores encontraram o código original nos arquivos do MIT, e puseram-na a funcionar outra vez.
+
+38
+00:03:22,036 --> 00:03:23,703
+Isso é que é voltar dos mortos.
+
+39
+00:03:24,053 --> 00:03:25,591
+E qual é a próxima história?
+
+40
+00:03:25,941 --> 00:03:33,840
+Os invernos da IA: quando as promessas falharam e o dinheiro desapareceu. Subscreve o canal para não perderes. Até para a semana!
+
+41
+00:03:34,190 --> 00:03:35,416
+Até para a semana!
+

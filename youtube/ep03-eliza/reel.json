@@ -1,0 +1,13 @@
+{
+ "scenes": [
+  {"kind": "hook", "a": "O primeiro chatbot é de 1966.", "b": "E as pessoas confiavam-lhe segredos.", "say": "O primeiro chatbot da história é de 1966. E algumas pessoas confiavam-lhe segredos."},
+  {"kind": "tip", "num": "01", "title": "Chamava-se ELIZA.", "card": "Criada no MIT por Joseph Weizenbaum.", "say": "Chamava-se ELIZA, e foi criada no MIT por Joseph Weizenbaum."},
+  {"kind": "tip", "num": "02", "title": "Não percebia nada.", "card": "Só procurava palavras-chave e devolvia-te as tuas frases.", "say": "Não percebia nada do que lia. Só procurava palavras-chave e devolvia-te as tuas próprias frases."},
+  {"kind": "tip", "num": "03", "title": "O efeito ELIZA.", "card": "Parecer humano não é o mesmo que compreender.", "say": "Mesmo assim, muita gente acreditou que ela compreendia. Uma lição que continua atual."},
+  {"kind": "end", "title": "História da IA, episódio 3, já no YouTube.", "cta": "Link na bio · @ia.no.dia.a.dia", "say": "O episódio completo já está no nosso canal de YouTube. Link na bio."}
+ ],
+ "music": 3,
+ "velocidade": 1.2,
+ "caption": "O primeiro chatbot da história é de 1966 🤖\n\nChamava-se ELIZA, não percebia nada do que lia… e mesmo assim houve quem lhe contasse segredos. No episódio 3 da série História da IA contamos a história do «efeito ELIZA», uma lição que continua atual na era do ChatGPT.\n\n🎬 Episódio completo no YouTube (link na bio).\n📩 Envia a quem fala com o ChatGPT todos os dias.\n\nVoz sintética em português de Portugal.\n\n#inteligenciaartificial #IA #historiadaia #chatbot #portugal",
+ "header": "História da IA · Ep. 3"
+}

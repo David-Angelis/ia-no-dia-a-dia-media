@@ -1,0 +1,325 @@
+{
+ "serie": "História da IA",
+ "numero": 2,
+ "titulo": "1956: o verão em que a inteligência artificial ganhou nome",
+ "header": "HISTÓRIA DA IA · EP. 2",
+ "miniatura": {
+  "linha1": "O verão em que a IA",
+  "linha2": "ganhou nome",
+  "destaque": "1956"
+ },
+ "music": 1,
+ "velocidade": 1.12,
+ "intro": "No verão de 1956, um pequeno grupo de cientistas reuniu-se no Dartmouth College, nos Estados Unidos, e deu um nome a um sonho: inteligência artificial. No segundo episódio da série História da IA, o robô Tabi conta ao Tiago quem foram John McCarthy, Marvin Minsky, Nathaniel Rochester e Claude Shannon, o que propuseram, e porque é que um verão não chegou, nem de perto.",
+ "fim": "Voz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",
+ "tags": [
+  "inteligência artificial",
+  "história da IA",
+  "Dartmouth 1956",
+  "John McCarthy",
+  "Marvin Minsky",
+  "Claude Shannon",
+  "IA em português",
+  "Portugal"
+ ],
+ "falas": [
+  {
+   "quem": null,
+   "dur": 3.6,
+   "capitulo": "Uma proposta de 1955",
+   "rotulo": "Estados Unidos · 1955",
+   "painel": {
+    "tipo": "terminal",
+    "topo": "PROPOSTA · 31 DE AGOSTO DE 1955"
+   },
+   "terminal": [
+    [
+     "pessoa",
+     "Propomos um estudo de dois meses, com dez pessoas,"
+    ]
+   ]
+  },
+  {
+   "quem": null,
+   "dur": 2.8,
+   "terminal": [
+    [
+     "pessoa",
+     "no verão de 1956, em Dartmouth,"
+    ]
+   ]
+  },
+  {
+   "quem": null,
+   "dur": 3.0,
+   "terminal": [
+    [
+     "eliza",
+     "SOBRE INTELIGÊNCIA ARTIFICIAL."
+    ]
+   ]
+  },
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "texto": "Inteligência artificial? Em 1955? Isso não é coisa de agora?"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "texto": "É o que muita gente pensa. Mas o nome nasceu nesta proposta, há setenta anos."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E quem é que se lembrou disso?"
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "A pergunta deste episódio",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "HISTÓRIA DA IA · EPISÓDIO 2",
+    "titulo": "1956",
+    "sub": "o verão em que a IA ganhou nome"
+   },
+   "texto": "Quatro cientistas, com uma ideia ousada. Hoje vamos descobrir porque é que acharam que bastava um verão para criar máquinas inteligentes. E quanto tempo demorou, afinal."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Aposto que demorou mais do que um verão."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Os computadores dos anos 50",
+   "texto": "Mas que computadores havia em 1955?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "computador",
+    "topo": "Um computador dos anos 50"
+   },
+   "texto": "Poucos, enormes e caríssimos. Ocupavam salas inteiras e serviam sobretudo para fazer contas, em ciência, em engenharia ou para fins militares."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Então ninguém pensava em pô-los a pensar."
+  },
+  {
+   "quem": "tabi",
+   "texto": "Quase ninguém. Mas alguns jovens investigadores tinham uma ideia bem diferente."
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "Os quatro organizadores",
+   "painel": {
+    "tipo": "pessoas",
+    "passo": 4.5,
+    "lista": [
+     [
+      "John McCarthy",
+      "Dartmouth"
+     ],
+     [
+      "Nathaniel Rochester",
+      "IBM"
+     ],
+     [
+      "Marvin Minsky",
+      "Harvard"
+     ],
+     [
+      "Claude Shannon",
+      "Bell Labs"
+     ]
+    ]
+   },
+   "texto": "O primeiro era John McCarthy, um jovem professor de matemática no Dartmouth College."
+  },
+  {
+   "quem": "tabi",
+   "texto": "No verão de 1955, trabalhou na IBM com Nathaniel Rochester, que tinha desenhado um dos primeiros computadores da empresa."
+  },
+  {
+   "quem": "tabi",
+   "texto": "Depois, juntaram-se a eles Marvin Minsky, de Harvard, e Claude Shannon, o pai da teoria da informação."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Parece uma equipa de super-heróis."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "texto": "Quase! E o Shannon era a estrela. O nome dele ajudou muito a convencer quem tinha o dinheiro."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "A grande ideia",
+   "texto": "E o que é que eles queriam fazer, ao certo?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "A grande ideia",
+    "sub": "descrever a inteligência ao pormenor"
+   },
+   "texto": "A ideia era ousada: qualquer aspeto da aprendizagem, ou da inteligência, podia ser descrito com tanta precisão que uma máquina o conseguiria imitar."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E foi aí que inventaram o nome?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "texto": "Exato. Foi nesta proposta que a expressão inteligência artificial apareceu pela primeira vez."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "O orçamento",
+   "texto": "E quanto dinheiro pediram?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "ano",
+    "valor": "7 500 $",
+    "sub": "o que a Fundação Rockefeller deu"
+   },
+   "texto": "Pediram [[treze mil e quinhentos dólares|13 500 dólares]] à Fundação Rockefeller. Receberam [[sete mil e quinhentos|7 500]]."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Só isso? Para inventar a inteligência artificial?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Pois. Poucos investimentos na história tiveram consequências tão grandes."
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "Oito semanas em Dartmouth",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Verão de 1956",
+    "sub": "cerca de oito semanas em Dartmouth"
+   },
+   "texto": "O encontro começou em junho de 1956 e durou cerca de oito semanas. Os participantes iam e vinham, e muitos só ficaram alguns dias."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E fizeram alguma coisa de jeito?"
+  },
+  {
+   "quem": "tabi",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "«Logic Theorist»",
+    "sub": "Allen Newell e Herbert Simon"
+   },
+   "texto": "Allen Newell e Herbert Simon trouxeram um programa que demonstrava sozinho teoremas de lógica. Muitos consideram-no o primeiro programa de inteligência artificial."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "texto": "Numa das demonstrações, encontrou até um caminho mais elegante do que o dos próprios autores do livro."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Um programa a corrigir os professores. Gosto."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Otimismo a mais",
+   "texto": "Então, poucos anos depois, já havia máquinas inteligentes?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "alerta",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Otimismo a mais",
+    "sub": "o problema era muito mais difícil"
+   },
+   "texto": "Nem pensar. Naquele verão não houve nenhuma grande descoberta. O problema era muito mais difícil do que pensavam."
+  },
+  {
+   "quem": "tabi",
+   "painel": {
+    "tipo": "ano",
+    "valor": "1958",
+    "sub": "«Em dez anos, um computador será campeão de xadrez»"
+   },
+   "texto": "Em 1958, Simon e Newell chegaram a prever que, em dez anos, um computador seria campeão mundial de xadrez."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E foi?"
+  },
+  {
+   "quem": "tabi",
+   "painel": {
+    "tipo": "ano",
+    "valor": "1997",
+    "sub": "quando finalmente aconteceu"
+   },
+   "texto": "Demorou quase quarenta anos! E esta é a resposta à pergunta do início: um verão não chegava, nem de perto."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "O que ficou de Dartmouth",
+   "texto": "Então Dartmouth foi um fracasso?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Nasceu uma ciência",
+    "sub": "MIT · Stanford · Carnegie Mellon"
+   },
+   "texto": "Pelo contrário. Deu à inteligência artificial um nome e uma comunidade. Os participantes criaram laboratórios no MIT, em Stanford e em Carnegie Mellon."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "texto": "E os temas da proposta, como ensinar uma máquina a usar a linguagem, ou as redes de neurónios artificiais, ainda hoje estão no centro da IA."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Tipo o ChatGPT?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Exatamente. Setenta anos depois."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Próximo episódio",
+   "texto": "E qual é a próxima história?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "PRÓXIMO EPISÓDIO",
+    "titulo": "ELIZA",
+    "sub": "o primeiro chatbot da história"
+   },
+   "texto": "Em 1966, um programa muito simples fez algumas pessoas acreditar que uma máquina as compreendia. Chamava-se ELIZA. Subscreve o canal para não perderes. Até para a semana!"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Até para a semana!"
+  }
+ ],
+ "description": "No verão de 1956, um pequeno grupo de cientistas reuniu-se no Dartmouth College, nos Estados Unidos, e deu um nome a um sonho: inteligência artificial. No segundo episódio da série História da IA, o robô Tabi conta ao Tiago quem foram John McCarthy, Marvin Minsky, Nathaniel Rochester e Claude Shannon, o que propuseram, e porque é que um verão não chegou, nem de perto.\n\nCapítulos:\n00:00 Uma proposta de 1955\n00:23 A pergunta deste episódio\n00:36 Os computadores dos anos 50\n00:54 Os quatro organizadores\n01:21 A grande ideia\n01:39 O orçamento\n01:56 Oito semanas em Dartmouth\n02:22 Otimismo a mais\n02:48 O que ficou de Dartmouth\n03:13 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia."
+}

@@ -56,6 +56,35 @@ PRONUNCIA = {
     "deepfakes": "dípfeiques",
     "online": "onláine",
     "email": "imeil",
+    "John McCarthy": "Djón Macárti",
+    "McCarthy": "Macárti",
+    "Marvin Minsky": "Márvin Mínsqui",
+    "Minsky": "Mínsqui",
+    "Nathaniel Rochester": "Natánial Rótchester",
+    "Rochester": "Rótchester",
+    "Claude Shannon": "Clód Xánon",
+    "Shannon": "Xánon",
+    "Rockefeller": "Róquefeler",
+    "Allen Newell": "Álen Niúel",
+    "Herbert Simon": "Hérbert Sáimon",
+    "Simon": "Sáimon",
+    "Ray Solomonoff": "Rei Sólomonof",
+    "Oliver Selfridge": "Óliver Sélfridj",
+    "New Hampshire": "Niu Râmpxer",
+    "Joseph Weizenbaum": "Djózef Váizenbaum",
+    "Weizenbaum": "Váizenbaum",
+    "ELIZA": "Elíza",
+    "Eliza Doolittle": "Elíza Dúlitel",
+    "Bernard Shaw": "Bérnard Xó",
+    "Carl Rogers": "Carl Ródjers",
+    "Rogers": "Ródjers",
+    "DOCTOR": "Dóctor",
+    "IBM": "í bê ême",
+    "chatbot": "tchátebót",
+    "chatbots": "tchátebóts",
+    "Harvard": "Hárvard",
+    "Stanford": "Stánford",
+    "Carnegie Mellon": "Cárnegui Mélon",
 }
 
 def _voice():
@@ -158,7 +187,18 @@ def _irregularidade(pcm, sr):
     rms = np.sqrt(np.mean(a[: len(a) // n * n].reshape(-1, n) ** 2, axis=1)) + 1
     return float(np.std(np.diff(np.log(rms))))
 
+# siglas lidas a inglesa, com a mesma voz (aplicado automaticamente fora da marcacao [[...]])
+EN_AUTO = {"MIT": "[[en1.2:M I T|MIT]]"}
+
+def _en_auto(texto):
+    partes = re.split(r"(\[\[.*?\]\])", texto, flags=re.S)
+    for i in range(0, len(partes), 2):
+        for k, v in EN_AUTO.items():
+            partes[i] = re.sub(rf"\b{re.escape(k)}\b", v, partes[i])
+    return "".join(partes)
+
 def falar(texto, saida_wav, velocidade=1.25):
+    texto = _en_auto(texto)
     v = _voice()
     sr = v.config.sample_rate
     pcm = bytearray()

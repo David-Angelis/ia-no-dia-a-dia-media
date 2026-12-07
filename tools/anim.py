@@ -35,11 +35,11 @@ VOZES = {
     "tabi": "rubberband=pitch=1.05,aecho=0.8:0.5:7:0.25",
     "rosa": "rubberband=pitch=1.25:pitchq=quality:transients=smooth:detector=soft:window=standard,equalizer=f=3000:t=q:w=1:g=3",
     "burlao": "highpass=f=250,lowpass=f=4500",  # voz natural, efeito telefone leve
-    "tiago": "rubberband=pitch=1.2",
-    "ana": "rubberband=pitch=1.38",
+    "tiago": "rubberband=pitch=1.18:pitchq=quality:transients=smooth:detector=soft:window=standard,equalizer=f=3000:t=q:w=1:g=2",
+    "ana": "rubberband=pitch=1.28:pitchq=quality:transients=smooth:detector=soft:window=standard,equalizer=f=3000:t=q:w=1:g=3",
 }
 # velocidade propria (>1 mais devagar); as outras usam a "velocidade" do JSON
-VEL = {"rosa": 1.38, "burlao": 1.22}
+VEL = {"rosa": 1.38, "burlao": 1.22, "tiago": 1.22, "ana": 1.3}
 WORK = "/tmp/anim_work"
 
 

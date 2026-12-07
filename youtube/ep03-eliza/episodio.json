@@ -1,0 +1,333 @@
+{
+ "serie": "História da IA",
+ "numero": 3,
+ "titulo": "ELIZA: o primeiro chatbot da história",
+ "header": "HISTÓRIA DA IA · EP. 3",
+ "miniatura": {
+  "linha1": "ELIZA, o primeiro",
+  "linha2": "chatbot da história",
+  "destaque": "1966"
+ },
+ "music": 3,
+ "velocidade": 1.12,
+ "intro": "Em 1966, um programa muito simples fez algumas pessoas acreditar que uma máquina as compreendia. No terceiro episódio da série História da IA, o robô Tabi conta ao Tiago a história de ELIZA, o primeiro chatbot, do seu criador Joseph Weizenbaum e do «efeito ELIZA», uma lição que continua atual na era do ChatGPT.",
+ "fim": "Voz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",
+ "tags": [
+  "inteligência artificial",
+  "história da IA",
+  "ELIZA",
+  "primeiro chatbot",
+  "Joseph Weizenbaum",
+  "efeito ELIZA",
+  "IA em português",
+  "Portugal"
+ ],
+ "falas": [
+  {
+   "quem": null,
+   "dur": 3.2,
+   "capitulo": "Uma conversa de 1966",
+   "rotulo": "MIT, Boston · 1966",
+   "painel": {
+    "tipo": "terminal",
+    "topo": "TERMINAL · IBM 7094"
+   },
+   "terminal": [
+    [
+     "pessoa",
+     "Os homens são todos iguais."
+    ]
+   ]
+  },
+  {
+   "quem": null,
+   "dur": 2.6,
+   "terminal": [
+    [
+     "eliza",
+     "EM QUE SENTIDO?"
+    ]
+   ]
+  },
+  {
+   "quem": null,
+   "dur": 3.6,
+   "terminal": [
+    [
+     "pessoa",
+     "Estão sempre a chatear-nos com alguma coisa."
+    ]
+   ]
+  },
+  {
+   "quem": null,
+   "dur": 3.4,
+   "terminal": [
+    [
+     "eliza",
+     "CONSEGUES DAR UM EXEMPLO CONCRETO?"
+    ]
+   ]
+  },
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "texto": "Espera. Isto é uma conversa entre duas pessoas, certo?"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "texto": "Não. Do lado de cá está uma pessoa. Do lado de lá, está um programa com sessenta anos."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Sessenta anos? Antes da internet? Antes dos telemóveis?"
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "A pergunta deste episódio",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "HISTÓRIA DA IA · EPISÓDIO 3",
+    "titulo": "ELIZA",
+    "sub": "o primeiro chatbot da história"
+   },
+   "texto": "Antes de tudo isso. Chamava-se ELIZA. E hoje vamos responder a uma pergunta: porque é que as pessoas contavam segredos a um programa que não percebia nada?"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Ok, agora fiquei curioso."
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "Joseph Weizenbaum",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Joseph Weizenbaum",
+    "sub": "Berlim, 1923 · professor no MIT"
+   },
+   "texto": "Tudo começa com Joseph Weizenbaum. Nasceu em Berlim, em 1923, e fugiu com a família da Alemanha nazi quando ainda era criança."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E foi parar aos Estados Unidos?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Exato. Nos anos sessenta, era professor no MIT, em Boston, uma das melhores universidades do mundo em computadores."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E como eram os computadores nessa altura?"
+  },
+  {
+   "quem": "tabi",
+   "painel": {
+    "tipo": "computador",
+    "topo": "Um computador dos anos 60"
+   },
+   "texto": "Enormes! Do tamanho de armários, com fitas magnéticas a girar. E várias pessoas usavam o mesmo computador ao mesmo tempo, cada uma no seu terminal."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Como funcionava ELIZA",
+   "texto": "Então como é que uma máquina dessas conversava?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "terminal",
+    "topo": "COMO FUNCIONAVA"
+   },
+   "terminal": [
+    [
+     "pessoa",
+     "Ando muito triste."
+    ]
+   ],
+   "texto": "Com um truque. Tu escrevias uma frase, e ELIZA procurava palavras-chave."
+  },
+  {
+   "quem": "tabi",
+   "terminal": [
+    [
+     "eliza",
+     "LAMENTO SABER QUE ANDAS TRISTE."
+    ]
+   ],
+   "texto": "Depois, seguia regras escritas à mão para te devolver a frase."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Espera, ela só repetiu o que eu disse!"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Exatamente. Não percebia nada. Mas parecia que estava a ouvir."
+  },
+  {
+   "quem": "tiago",
+   "terminal": [
+    [
+     "pessoa",
+     "A minha mãe não me percebe."
+    ]
+   ],
+   "texto": "E se eu falar da minha mãe?"
+  },
+  {
+   "quem": "tabi",
+   "terminal": [
+    [
+     "eliza",
+     "FALA-ME MAIS DA TUA FAMÍLIA."
+    ]
+   ],
+   "texto": "Palavra-chave: mãe. Resposta: fala-me mais da tua família. É só isto."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Porquê o nome ELIZA",
+   "texto": "E porquê ELIZA? Era o nome da namorada dele?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "painel": {
+    "tipo": "teatro",
+    "titulo": "«Pygmalion»",
+    "sub": "George Bernard Shaw"
+   },
+   "texto": "Nada disso! Vem de Eliza Doolittle, uma personagem de teatro: uma vendedora de flores a quem ensinam a falar como uma senhora."
+  },
+  {
+   "quem": "tabi",
+   "texto": "Weizenbaum gostou da ideia. O programa também podia aprender a falar melhor, se lhe dessem novas regras."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "DOCTOR, o psicoterapeuta",
+   "texto": "E porque é que fazia de psicólogo?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "sofa",
+    "titulo": "DOCTOR",
+    "sub": "o guião que imitava um psicoterapeuta"
+   },
+   "texto": "O guião mais famoso chamava-se DOCTOR. Imitava um terapeuta que devolve ao paciente as suas próprias palavras. Foi uma escolha esperta."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Esperta porquê?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Porque um terapeuta pode responder sempre com perguntas. Não precisa de saber nada sobre o mundo!"
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "O efeito ELIZA",
+   "texto": "Ok, mas ninguém caía nisso, pois não?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "alerta",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "O efeito ELIZA",
+    "sub": "parecer humano não é compreender"
+   },
+   "texto": "Caíam. A própria secretária de Weizenbaum, que o viu construir o programa durante meses, pediu-lhe para sair da sala. Queria conversar com ELIZA em privado."
+  },
+  {
+   "quem": "tiago",
+   "texto": "A sério? Mas ela sabia que era um programa!"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Sabia. E mesmo assim sentia-se compreendida. É o efeito ELIZA: acreditamos que uma máquina nos percebe, só porque responde como uma pessoa."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Então é essa a resposta à pergunta do início."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Um criador preocupado",
+   "texto": "O Weizenbaum deve ter ficado todo contente."
+  },
+  {
+   "quem": "tabi",
+   "painel": {
+    "tipo": "livro",
+    "titulo": "1976",
+    "sub": "Um livro de aviso sobre os computadores"
+   },
+   "texto": "Pelo contrário. Ficou chocado. Passou o resto da vida a avisar que há decisões que nunca devemos entregar às máquinas. Até escreveu um livro sobre isso, em 1976."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "E hoje?",
+   "texto": "Mas agora a IA é muito mais esperta. Isso já não se aplica, certo?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "painel": {
+    "tipo": "chat",
+    "titulo": "Hoje"
+   },
+   "texto": "Os chatbots de hoje são incomparavelmente mais capazes. Mas parecer humano continua a não ser o mesmo que compreender."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Então, o que é que eu faço?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Verifica as informações importantes. E pensa duas vezes antes de contares a um chatbot coisas muito pessoais."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E a ELIZA original? Perdeu-se?"
+  },
+  {
+   "quem": "tabi",
+   "painel": {
+    "tipo": "arquivo",
+    "titulo": "Arquivos do MIT"
+   },
+   "texto": "Quase! Há poucos anos, investigadores encontraram o código original nos arquivos do MIT, e puseram-na a funcionar outra vez."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Isso é que é voltar dos mortos."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Próximo episódio",
+   "texto": "E qual é a próxima história?"
+  },
+  {
+   "quem": "tabi",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "PRÓXIMO EPISÓDIO",
+    "titulo": "Os invernos da IA",
+    "sub": "Subscreve o canal · @ia.no.dia.a.dia"
+   },
+   "texto": "Os invernos da IA: quando as promessas falharam e o dinheiro desapareceu. Subscreve o canal para não perderes. Até para a semana!"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Até para a semana!"
+  }
+ ],
+ "description": "Em 1966, um programa muito simples fez algumas pessoas acreditar que uma máquina as compreendia. No terceiro episódio da série História da IA, o robô Tabi conta ao Tiago a história de ELIZA, o primeiro chatbot, do seu criador Joseph Weizenbaum e do «efeito ELIZA», uma lição que continua atual na era do ChatGPT.\n\nCapítulos:\n00:00 Uma conversa de 1966\n00:29 A pergunta deste episódio\n00:40 Joseph Weizenbaum\n01:10 Como funcionava ELIZA\n01:37 Porquê o nome ELIZA\n01:55 DOCTOR, o psicoterapeuta\n02:10 O efeito ELIZA\n02:37 Um criador preocupado\n02:52 E hoje?\n03:24 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia."
+}
