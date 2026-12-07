@@ -1,0 +1,13 @@
+{
+ "scenes": [
+  {"kind": "hook", "a": "Quem inventou o nome «inteligência artificial»?", "b": "Foi num verão de 1956.", "say": "Sabes quem inventou o nome inteligência artificial? Tudo aconteceu num verão de 1956."},
+  {"kind": "tip", "num": "01", "title": "Uma proposta de 1955.", "card": "Quatro cientistas pediram dinheiro para estudar máquinas inteligentes.", "say": "Em 1955, quatro cientistas escreveram uma proposta para estudar máquinas inteligentes. Foi aí que o nome apareceu pela primeira vez."},
+  {"kind": "tip", "num": "02", "title": "Oito semanas em Dartmouth.", "card": "Um encontro que muitos consideram o nascimento da IA.", "say": "No verão seguinte, reuniram-se durante oito semanas em Dartmouth, nos Estados Unidos."},
+  {"kind": "tip", "num": "03", "title": "Otimismo a mais.", "card": "Achavam que um verão bastava. Enganaram-se por décadas.", "say": "Achavam que um verão chegava para grandes avanços. Enganaram-se por décadas."},
+  {"kind": "end", "title": "História da IA, episódio 2, já no YouTube.", "cta": "Link na bio · @ia.no.dia.a.dia", "say": "O episódio completo já está no nosso canal de YouTube. Link na bio."}
+ ],
+ "music": 1,
+ "velocidade": 1.2,
+ "caption": "Quem inventou o nome «inteligência artificial»? 🤖\n\nFoi em 1956, num encontro de oito semanas em Dartmouth, nos Estados Unidos. No episódio 2 da série História da IA contamos quem lá esteve, o que queriam e porque se enganaram tanto nas previsões.\n\n🎬 Episódio completo no YouTube (link na bio).\n📩 Envia a quem gosta de história e tecnologia.\n\nVoz sintética em português de Portugal.\n\n#inteligenciaartificial #IA #historiadaia #tecnologia #portugal",
+ "header": "História da IA · Ep. 2"
+}
