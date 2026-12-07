@@ -1,268 +1,268 @@
 1
-00:00:00,000 --> 00:00:02,255
+00:00:00,000 --> 00:00:02,273
 Olá, e bem-vindo à História da IA.
 
 2
-00:00:02,255 --> 00:00:05,042
+00:00:02,273 --> 00:00:05,082
 No episódio anterior, vimos como, em 1956,
 
 3
-00:00:05,042 --> 00:00:07,762
+00:00:05,082 --> 00:00:07,824
 a inteligência artificial ganhou um nome.
 
 4
-00:00:07,762 --> 00:00:11,610
+00:00:07,824 --> 00:00:11,703
 Hoje vamos conhecer ELIZA, o primeiro chatbot da história.
 
 5
-00:00:11,610 --> 00:00:15,060
+00:00:11,703 --> 00:00:15,181
 Um programa tão simples que cabia em poucas páginas,
 
 6
-00:00:15,060 --> 00:00:19,638
+00:00:15,181 --> 00:00:19,796
 mas que fez algumas pessoas acreditar que uma máquina as compreendia.
 
 7
-00:00:19,638 --> 00:00:21,695
+00:00:19,796 --> 00:00:21,869
 Sessenta anos antes do ChatGPT.
 
 8
-00:00:22,595 --> 00:00:25,356
+00:00:22,769 --> 00:00:25,543
 O criador de ELIZA chama-se Joseph Weizenbaum.
 
 9
-00:00:25,356 --> 00:00:28,116
+00:00:25,543 --> 00:00:28,317
 Nasceu em Berlim, em 1923, numa família judia,
 
 10
-00:00:28,116 --> 00:00:32,858
+00:00:28,317 --> 00:00:33,082
 que fugiu da Alemanha nazi para os Estados Unidos quando ele ainda era criança.
 
 11
-00:00:32,858 --> 00:00:36,819
+00:00:33,082 --> 00:00:37,062
 Tornou-se informático, numa altura em que a profissão mal existia,
 
 12
-00:00:36,819 --> 00:00:39,940
+00:00:37,062 --> 00:00:40,198
 e nos anos sessenta era professor no MIT, em Boston,
 
 13
-00:00:39,940 --> 00:00:44,322
+00:00:40,198 --> 00:00:44,600
 uma das universidades mais importantes do mundo na área dos computadores.
 
 14
-00:00:45,222 --> 00:00:48,215
+00:00:45,500 --> 00:00:48,474
 Weizenbaum desenvolveu ELIZA entre 1964 e 1966,
 
 15
-00:00:48,215 --> 00:00:52,226
+00:00:48,474 --> 00:00:52,460
 e publicou o trabalho num artigo científico em janeiro de 1966.
 
 16
-00:00:52,226 --> 00:00:54,009
+00:00:52,460 --> 00:00:54,231
 O funcionamento era simples.
 
 17
-00:00:54,009 --> 00:00:59,039
+00:00:54,231 --> 00:00:59,229
 A pessoa escrevia uma frase num terminal, ligado a um grande computador da IBM.
 
 18
-00:00:59,039 --> 00:01:03,879
+00:00:59,229 --> 00:01:04,037
 O programa procurava palavras-chave na frase e transformava-a numa resposta,
 
 19
-00:01:03,879 --> 00:01:05,852
+00:01:04,037 --> 00:01:05,998
 seguindo regras escritas à mão.
 
 20
-00:01:05,852 --> 00:01:08,081
+00:01:05,998 --> 00:01:08,213
 ELIZA não percebia nada do que lia.
 
 21
-00:01:08,081 --> 00:01:11,201
+00:01:08,213 --> 00:01:11,313
 Apenas devolvia as palavras de forma inteligente.
 
 22
-00:01:11,201 --> 00:01:14,385
+00:01:11,313 --> 00:01:14,476
 O computador usava um sistema de tempo partilhado,
 
 23
-00:01:14,385 --> 00:01:19,288
+00:01:14,476 --> 00:01:19,347
 um dos primeiros que permitiam a várias pessoas usar a mesma máquina ao mesmo
 
 24
-00:01:19,288 --> 00:01:21,325
+00:01:19,347 --> 00:01:21,372
 tempo, cada uma no seu terminal.
 
 25
-00:01:22,225 --> 00:01:24,020
+00:01:22,272 --> 00:01:24,080
 O nome não foi escolhido ao acaso.
 
 26
-00:01:24,020 --> 00:01:28,085
+00:01:24,080 --> 00:01:28,175
 Vem de Eliza Doolittle, a vendedora de flores de uma peça de teatro de George
 
 27
-00:01:28,085 --> 00:01:31,886
+00:01:28,175 --> 00:01:32,004
 Bernard Shaw, a quem ensinam a falar como uma senhora da alta sociedade.
 
 28
-00:01:31,886 --> 00:01:35,740
+00:01:32,004 --> 00:01:35,886
 Weizenbaum escolheu este nome para mostrar que o programa também podia ir
 
 29
-00:01:35,740 --> 00:01:39,541
+00:01:35,886 --> 00:01:39,715
 aprendendo a falar melhor, à medida que lhe acrescentassem novas regras.
 
 30
-00:01:40,441 --> 00:01:43,138
+00:01:40,615 --> 00:01:43,297
 As regras de ELIZA estavam num guião separado.
 
 31
-00:01:43,138 --> 00:01:46,656
+00:01:43,297 --> 00:01:46,795
 O mais famoso chamava-se DOCTOR e imitava um psicoterapeuta,
 
 32
-00:01:46,656 --> 00:01:48,708
+00:01:46,795 --> 00:01:48,836
 ao estilo do psicólogo Carl Rogers,
 
 33
-00:01:48,708 --> 00:01:51,640
+00:01:48,836 --> 00:01:51,751
 que devolve ao paciente as suas próprias palavras.
 
 34
-00:01:51,640 --> 00:01:57,210
+00:01:51,751 --> 00:01:57,289
 Foi uma escolha inteligente: um terapeuta pode responder com perguntas sem saber nada do mundo.
 
 35
-00:01:57,210 --> 00:01:59,262
+00:01:57,289 --> 00:01:59,330
 Se escrevias que andavas deprimido,
 
 36
-00:01:59,262 --> 00:02:02,662
+00:01:59,330 --> 00:02:02,712
 ELIZA respondia que lamentava saber que estavas deprimido.
 
 37
-00:02:02,662 --> 00:02:04,128
+00:02:02,712 --> 00:02:04,169
 Simples, mas convincente.
 
 38
-00:02:04,128 --> 00:02:09,347
+00:02:04,169 --> 00:02:09,358
 E se falavas da tua mãe, ELIZA podia pedir-te que lhe contasses mais sobre a tua família.
 
 39
-00:02:10,247 --> 00:02:12,199
+00:02:10,258 --> 00:02:12,223
 E aqui começa a parte surpreendente.
 
 40
-00:02:12,199 --> 00:02:16,593
+00:02:12,223 --> 00:02:16,645
 Muitas pessoas levaram as conversas a sério e atribuíram sentimentos ao programa.
 
 41
-00:02:16,593 --> 00:02:18,926
+00:02:16,645 --> 00:02:18,992
 Weizenbaum contou que a própria secretária,
 
 42
-00:02:18,926 --> 00:02:23,103
+00:02:18,992 --> 00:02:23,195
 que o tinha visto construir ELIZA durante meses, lhe pediu para sair da sala,
 
 43
-00:02:23,103 --> 00:02:25,272
+00:02:23,195 --> 00:02:25,379
 para poder conversar com ela em privado.
 
 44
-00:02:25,272 --> 00:02:29,558
+00:02:25,379 --> 00:02:29,691
 Hoje chamamos a isto o efeito ELIZA: a tendência para acreditar que uma máquina
 
 45
-00:02:29,558 --> 00:02:32,324
+00:02:29,691 --> 00:02:32,475
 nos compreende, só porque responde como uma pessoa.
 
 46
-00:02:33,224 --> 00:02:34,721
+00:02:33,375 --> 00:02:34,852
 Weizenbaum ficou chocado.
 
 47
-00:02:34,721 --> 00:02:38,972
+00:02:34,852 --> 00:02:39,046
 O objetivo dele era mostrar que a conversa entre pessoas e máquinas era
 
 48
-00:02:38,972 --> 00:02:41,607
+00:02:39,046 --> 00:02:41,646
 superficial, e não criar a ilusão contrária.
 
 49
-00:02:41,607 --> 00:02:46,936
+00:02:41,646 --> 00:02:46,904
 Passou o resto da vida a alertar para os riscos de confiarmos demasiado nos computadores.
 
 50
-00:02:46,936 --> 00:02:51,666
+00:02:46,904 --> 00:02:51,571
 Num livro publicado em 1976, defendeu que há decisões humanas que nunca devemos
 
 51
-00:02:51,666 --> 00:02:55,019
+00:02:51,571 --> 00:02:54,879
 entregar às máquinas, mesmo quando elas parecem capazes.
 
 52
-00:02:55,019 --> 00:02:59,509
+00:02:54,879 --> 00:02:59,310
 Para ele, um programa que imita a compreensão nunca deve ser confundido com
 
 53
-00:02:59,509 --> 00:03:01,964
+00:02:59,310 --> 00:03:01,732
 alguém que realmente se importa connosco.
 
 54
-00:03:02,864 --> 00:03:07,586
+00:03:02,632 --> 00:03:07,387
 Há poucos anos, investigadores encontraram nos arquivos do MIT uma impressão do
 
 55
-00:03:07,586 --> 00:03:10,814
+00:03:07,387 --> 00:03:10,638
 código original e puseram ELIZA a funcionar outra vez,
 
 56
-00:03:10,814 --> 00:03:12,786
+00:03:10,638 --> 00:03:12,624
 num computador da época simulado.
 
 57
-00:03:12,786 --> 00:03:16,074
+00:03:12,624 --> 00:03:15,935
 Os chatbots de hoje são incomparavelmente mais capazes.
 
 58
-00:03:16,074 --> 00:03:20,975
+00:03:15,935 --> 00:03:20,871
 Mas a lição de ELIZA continua atual: parecer humano não é o mesmo que compreender.
 
 59
-00:03:20,975 --> 00:03:23,904
+00:03:20,871 --> 00:03:23,821
 Por isso, quando falares com um assistente de IA,
 
 60
-00:03:23,904 --> 00:03:28,327
+00:03:23,821 --> 00:03:28,275
 lembra-te: verifica as informações importantes e pensa duas vezes antes de
 
 61
-00:03:28,327 --> 00:03:30,359
+00:03:28,275 --> 00:03:30,322
 partilhar assuntos muito pessoais.
 
 62
-00:03:30,359 --> 00:03:35,022
+00:03:30,322 --> 00:03:35,017
 ELIZA foi, aliás, copiada e adaptada tantas vezes que versões dela correram em
 
 63
-00:03:35,022 --> 00:03:37,293
+00:03:35,017 --> 00:03:37,305
 computadores pessoais durante décadas.
 
 64
-00:03:38,193 --> 00:03:41,979
+00:03:38,205 --> 00:03:41,993
 No próximo episódio, vamos ver o que acontece quando as promessas da
 
 65
-00:03:41,979 --> 00:03:45,653
+00:03:41,993 --> 00:03:45,670
 inteligência artificial não se cumprem: os famosos invernos da IA,
 
 66
-00:03:45,653 --> 00:03:48,270
+00:03:45,670 --> 00:03:48,289
 quando o dinheiro e o entusiasmo desapareceram.
 
 67
-00:03:48,270 --> 00:03:53,781
+00:03:48,289 --> 00:03:53,804
 Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!
 

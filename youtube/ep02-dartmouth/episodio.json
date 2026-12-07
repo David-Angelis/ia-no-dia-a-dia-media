@@ -17,7 +17,8 @@
     "No episódio 1: podem as máquinas pensar?",
     "Hoje: o dia em que o sonho ganhou um nome"
    ],
-   "narration": "Olá, e bem-vindo de volta à História da IA. No episódio anterior, vimos como Alan Turing perguntou se as máquinas podiam pensar. Hoje viajamos até ao verão de 1956, a uma pequena universidade nos Estados Unidos, onde um grupo de cientistas decidiu dar um nome a esse sonho. Um nome que hoje ouves todos os dias: inteligência artificial."
+   "narration": "Olá, e bem-vindo de volta à História da IA. No episódio anterior, vimos como Alan Turing perguntou se as máquinas podiam pensar. Hoje viajamos até ao verão de 1956, a uma pequena universidade nos Estados Unidos, onde um grupo de cientistas decidiu dar um nome a esse sonho. Um nome que hoje ouves todos os dias: inteligência artificial.",
+   "ecra": "onda"
   },
   {
    "kicker": "Anos 50",
@@ -27,7 +28,8 @@
     "Usadas sobretudo para cálculos",
     "Poucos imaginavam outra coisa"
    ],
-   "narration": "Para perceber a ousadia desta ideia, temos de imaginar os computadores dos anos cinquenta. Eram máquinas enormes, que ocupavam salas inteiras, custavam fortunas e existiam em muito poucos sítios. Eram usadas sobretudo para fazer cálculos, em ciência, em engenharia ou para fins militares. Quase ninguém imaginava que pudessem fazer mais do que isso. Mas alguns jovens investigadores tinham uma ideia bem diferente."
+   "narration": "Para perceber a ousadia desta ideia, temos de imaginar os computadores dos anos cinquenta. Eram máquinas enormes, que ocupavam salas inteiras, custavam fortunas e existiam em muito poucos sítios. Eram usadas sobretudo para fazer cálculos, em ciência, em engenharia ou para fins militares. Quase ninguém imaginava que pudessem fazer mais do que isso. Mas alguns jovens investigadores tinham uma ideia bem diferente.",
+   "ecra": "grafico"
   },
   {
    "kicker": "Os organizadores",
@@ -39,7 +41,8 @@
     "Nathaniel Rochester · IBM",
     "Claude Shannon · Bell Labs"
    ],
-   "narration": "Tudo começa com John McCarthy, um jovem professor de matemática no Dartmouth College. No verão de 1955, trabalhou na IBM com Nathaniel Rochester, o engenheiro que tinha desenhado um dos primeiros computadores da empresa. Juntos convenceram mais dois nomes: Marvin Minsky, um jovem investigador de Harvard, e Claude Shannon, dos laboratórios Bell, já famoso por ter criado a teoria da informação. Quatro cientistas, com uma ideia em comum. Shannon era a estrela do grupo, e o seu nome ajudou muito a convencer quem tinha o dinheiro."
+   "narration": "Tudo começa com John McCarthy, um jovem professor de matemática no Dartmouth College. No verão de 1955, trabalhou na IBM com Nathaniel Rochester, o engenheiro que tinha desenhado um dos primeiros computadores da empresa. Juntos convenceram mais dois nomes: Marvin Minsky, um jovem investigador de Harvard, e Claude Shannon, dos laboratórios Bell, já famoso por ter criado a teoria da informação. Quatro cientistas, com uma ideia em comum. Shannon era a estrela do grupo, e o seu nome ajudou muito a convencer quem tinha o dinheiro.",
+   "ecra": "grafico"
   },
   {
    "kicker": "31 de agosto de 1955",
@@ -49,7 +52,8 @@
     "No verão de 1956, em Dartmouth",
     "Primeira vez que aparece «inteligência artificial»"
    ],
-   "narration": "A trinta e um de agosto de 1955, os quatro escreveram uma proposta para pedir dinheiro à Fundação Rockefeller. Queriam reunir cerca de dez cientistas durante dois meses, no verão seguinte, no Dartmouth College, no estado de New Hampshire. A ideia de partida era ambiciosa: qualquer aspeto da aprendizagem, ou da inteligência, podia ser descrito com tanta precisão que uma máquina o conseguiria simular. E foi neste documento que apareceu, pela primeira vez, a expressão inteligência artificial."
+   "narration": "A trinta e um de agosto de 1955, os quatro escreveram uma proposta para pedir dinheiro à Fundação Rockefeller. Queriam reunir cerca de dez cientistas durante dois meses, no verão seguinte, no Dartmouth College, no estado de New Hampshire. A ideia de partida era ambiciosa: qualquer aspeto da aprendizagem, ou da inteligência, podia ser descrito com tanta precisão que uma máquina o conseguiria simular. E foi neste documento que apareceu, pela primeira vez, a expressão inteligência artificial.",
+   "ecra": "check"
   },
   {
    "kicker": "O orçamento",
@@ -60,7 +64,8 @@
     "Um pequeno investimento",
     "Com consequências enormes"
    ],
-   "narration": "Os organizadores pediram [[treze mil e quinhentos dólares|13 500 dólares]]. A Fundação Rockefeller tinha dúvidas, e acabou por oferecer [[sete mil e quinhentos|7 500]], pouco mais de metade. Era sobretudo para pagar salários e despesas dos participantes durante o verão. Visto de hoje, parece pouquíssimo dinheiro. Mas poucos investimentos na história da tecnologia tiveram consequências tão grandes."
+   "narration": "Os organizadores pediram [[treze mil e quinhentos dólares|13 500 dólares]]. A Fundação Rockefeller tinha dúvidas, e acabou por oferecer [[sete mil e quinhentos|7 500]], pouco mais de metade. Era sobretudo para pagar salários e despesas dos participantes durante o verão. Visto de hoje, parece pouquíssimo dinheiro. Mas poucos investimentos na história da tecnologia tiveram consequências tão grandes.",
+   "ecra": "grafico"
   },
   {
    "kicker": "Verão de 1956",
@@ -71,7 +76,8 @@
     "Os participantes iam e vinham",
     "Newell e Simon trouxeram o «Logic Theorist»"
    ],
-   "narration": "O encontro começou em junho de 1956 e durou cerca de oito semanas. Não foi uma conferência com horários fixos: os participantes iam e vinham, e muitos só ficaram alguns dias. Por lá passaram nomes como Ray Solomonoff e Oliver Selfridge. Dois investigadores, Allen Newell e Herbert Simon, trouxeram algo concreto: um programa capaz de demonstrar teoremas de lógica matemática. Muitos consideram-no o primeiro programa de inteligência artificial. Esse programa conseguiu demonstrar sozinho vários teoremas de um famoso livro de matemática. Numa das demonstrações, encontrou até um caminho mais elegante do que o dos próprios autores."
+   "narration": "O encontro começou em junho de 1956 e durou cerca de oito semanas. Não foi uma conferência com horários fixos: os participantes iam e vinham, e muitos só ficaram alguns dias. Por lá passaram nomes como Ray Solomonoff e Oliver Selfridge. Dois investigadores, Allen Newell e Herbert Simon, trouxeram algo concreto: um programa capaz de demonstrar teoremas de lógica matemática. Muitos consideram-no o primeiro programa de inteligência artificial. Esse programa conseguiu demonstrar sozinho vários teoremas de um famoso livro de matemática. Numa das demonstrações, encontrou até um caminho mais elegante do que o dos próprios autores.",
+   "ecra": "onda"
   },
   {
    "kicker": "Os grandes temas",
@@ -82,7 +88,8 @@
     "Máquinas que se melhoram a si próprias",
     "Criatividade e acaso"
    ],
-   "narration": "A proposta listava os grandes temas a estudar. Como programar um computador para usar a linguagem. Como construir redes de neurónios artificiais. Como fazer uma máquina melhorar-se a si própria. E até o papel do acaso na criatividade. Repara: setenta anos depois, estes continuam a ser os grandes temas da inteligência artificial. As redes de neurónios, por exemplo, estão hoje por trás de assistentes como o ChatGPT. Na altura, porém, os computadores eram tão lentos, e tinham tão pouca memória, que muitas destas ideias ficaram durante décadas à frente da tecnologia."
+   "narration": "A proposta listava os grandes temas a estudar. Como programar um computador para usar a linguagem. Como construir redes de neurónios artificiais. Como fazer uma máquina melhorar-se a si própria. E até o papel do acaso na criatividade. Repara: setenta anos depois, estes continuam a ser os grandes temas da inteligência artificial. As redes de neurónios, por exemplo, estão hoje por trás de assistentes como o ChatGPT. Na altura, porém, os computadores eram tão lentos, e tinham tão pouca memória, que muitas destas ideias ficaram durante décadas à frente da tecnologia.",
+   "ecra": "onda"
   },
   {
    "kicker": "O resultado",
@@ -92,7 +99,8 @@
     "Mas nasceram um nome e uma comunidade",
     "Laboratórios no MIT, em Stanford e em Carnegie Mellon"
    ],
-   "narration": "Naquele verão não houve nenhuma grande descoberta. Os organizadores acreditavam que um pequeno grupo podia avançar muito em poucos meses, e enganaram-se: o problema era muito mais difícil. Mas Dartmouth deu à inteligência artificial um nome e uma comunidade. Nos anos seguintes, os participantes criaram laboratórios no MIT, em Stanford e em Carnegie Mellon. E o otimismo continuou: em 1958, Herbert Simon e Allen Newell previram que, em dez anos, um computador seria campeão mundial de xadrez. Demorou quase quarenta. Cinquenta anos depois, o próprio McCarthy resumiu-o assim: o mais importante que saiu de Dartmouth foi a ideia de que a inteligência artificial é um ramo da ciência."
+   "narration": "Naquele verão não houve nenhuma grande descoberta. Os organizadores acreditavam que um pequeno grupo podia avançar muito em poucos meses, e enganaram-se: o problema era muito mais difícil. Mas Dartmouth deu à inteligência artificial um nome e uma comunidade. Nos anos seguintes, os participantes criaram laboratórios no MIT, em Stanford e em Carnegie Mellon. E o otimismo continuou: em 1958, Herbert Simon e Allen Newell previram que, em dez anos, um computador seria campeão mundial de xadrez. Demorou quase quarenta. Cinquenta anos depois, o próprio McCarthy resumiu-o assim: o mais importante que saiu de Dartmouth foi a ideia de que a inteligência artificial é um ramo da ciência.",
+   "ecra": "alerta"
   },
   {
    "kicker": "Próximo episódio",
@@ -101,10 +109,11 @@
     "Subscreve o canal",
     "Segue @ia.no.dia.a.dia no Instagram"
    ],
-   "narration": "No próximo episódio, vamos conhecer ELIZA, o primeiro chatbot da história. Um programa simples, criado em 1966, que fez algumas pessoas acreditar que uma máquina as compreendia. Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!"
+   "narration": "No próximo episódio, vamos conhecer ELIZA, o primeiro chatbot da história. Um programa simples, criado em 1966, que fez algumas pessoas acreditar que uma máquina as compreendia. Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!",
+   "ecra": "check"
   }
  ],
- "description": "No verão de 1956, um pequeno grupo de cientistas reuniu-se no Dartmouth College, nos Estados Unidos, e deu um nome a um sonho: inteligência artificial. No segundo episódio da série História da IA, contamos quem foram John McCarthy, Marvin Minsky, Nathaniel Rochester e Claude Shannon, o que propuseram e porque é que este encontro mudou a história da tecnologia.\n\nCapítulos:\n00:00 Introdução\n00:21 Os computadores dos anos 50\n00:46 Os quatro organizadores\n01:20 A proposta de 1955\n01:50 O orçamento\n02:14 Oito semanas em Dartmouth (1956)\n02:52 Os grandes temas\n03:27 Otimismo a mais, nasceu uma ciência\n04:10 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",
+ "description": "No verão de 1956, um pequeno grupo de cientistas reuniu-se no Dartmouth College, nos Estados Unidos, e deu um nome a um sonho: inteligência artificial. No segundo episódio da série História da IA, contamos quem foram John McCarthy, Marvin Minsky, Nathaniel Rochester e Claude Shannon, o que propuseram e porque é que este encontro mudou a história da tecnologia.\n\nCapítulos:\n00:00 Introdução\n00:21 Os computadores dos anos 50\n00:46 Os quatro organizadores\n01:20 A proposta de 1955\n01:49 O orçamento\n02:13 Oito semanas em Dartmouth (1956)\n02:51 Os grandes temas\n03:26 Otimismo a mais, nasceu uma ciência\n04:10 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",
  "tags": [
   "inteligência artificial",
   "história da IA",

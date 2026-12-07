@@ -17,7 +17,8 @@
     "Um programa dos anos 60",
     "Que fazia as pessoas sentirem-se compreendidas"
    ],
-   "narration": "Olá, e bem-vindo à História da IA. No episódio anterior, vimos como, em 1956, a inteligência artificial ganhou um nome. Hoje vamos conhecer ELIZA, o primeiro chatbot da história. Um programa tão simples que cabia em poucas páginas, mas que fez algumas pessoas acreditar que uma máquina as compreendia. Sessenta anos antes do ChatGPT."
+   "narration": "Olá, e bem-vindo à História da IA. No episódio anterior, vimos como, em 1956, a inteligência artificial ganhou um nome. Hoje vamos conhecer ELIZA, o primeiro chatbot da história. Um programa tão simples que cabia em poucas páginas, mas que fez algumas pessoas acreditar que uma máquina as compreendia. Sessenta anos antes do ChatGPT.",
+   "ecra": "onda"
   },
   {
    "kicker": "O criador",
@@ -28,7 +29,8 @@
     "Emigrou para os Estados Unidos em criança",
     "Professor no MIT"
    ],
-   "narration": "O criador de ELIZA chama-se Joseph Weizenbaum. Nasceu em Berlim, em 1923, numa família judia, que fugiu da Alemanha nazi para os Estados Unidos quando ele ainda era criança. Tornou-se informático, numa altura em que a profissão mal existia, e nos anos sessenta era professor no MIT, em Boston, uma das universidades mais importantes do mundo na área dos computadores."
+   "narration": "O criador de ELIZA chama-se Joseph Weizenbaum. Nasceu em Berlim, em 1923, numa família judia, que fugiu da Alemanha nazi para os Estados Unidos quando ele ainda era criança. Tornou-se informático, numa altura em que a profissão mal existia, e nos anos sessenta era professor no MIT, em Boston, uma das universidades mais importantes do mundo na área dos computadores.",
+   "ecra": "grafico"
   },
   {
    "kicker": "Como funcionava",
@@ -39,7 +41,8 @@
     "ELIZA procurava palavras-chave",
     "E respondia seguindo regras, sem perceber nada"
    ],
-   "narration": "Weizenbaum desenvolveu ELIZA entre 1964 e 1966, e publicou o trabalho num artigo científico em janeiro de 1966. O funcionamento era simples. A pessoa escrevia uma frase num terminal, ligado a um grande computador da IBM. O programa procurava palavras-chave na frase e transformava-a numa resposta, seguindo regras escritas à mão. ELIZA não percebia nada do que lia. Apenas devolvia as palavras de forma inteligente. O computador usava um sistema de tempo partilhado, um dos primeiros que permitiam a várias pessoas usar a mesma máquina ao mesmo tempo, cada uma no seu terminal."
+   "narration": "Weizenbaum desenvolveu ELIZA entre 1964 e 1966, e publicou o trabalho num artigo científico em janeiro de 1966. O funcionamento era simples. A pessoa escrevia uma frase num terminal, ligado a um grande computador da IBM. O programa procurava palavras-chave na frase e transformava-a numa resposta, seguindo regras escritas à mão. ELIZA não percebia nada do que lia. Apenas devolvia as palavras de forma inteligente. O computador usava um sistema de tempo partilhado, um dos primeiros que permitiam a várias pessoas usar a mesma máquina ao mesmo tempo, cada uma no seu terminal.",
+   "ecra": "telefone"
   },
   {
    "kicker": "O nome",
@@ -49,7 +52,8 @@
     "De George Bernard Shaw",
     "Uma personagem que aprende a falar"
    ],
-   "narration": "O nome não foi escolhido ao acaso. Vem de Eliza Doolittle, a vendedora de flores de uma peça de teatro de George Bernard Shaw, a quem ensinam a falar como uma senhora da alta sociedade. Weizenbaum escolheu este nome para mostrar que o programa também podia ir aprendendo a falar melhor, à medida que lhe acrescentassem novas regras."
+   "narration": "O nome não foi escolhido ao acaso. Vem de Eliza Doolittle, a vendedora de flores de uma peça de teatro de George Bernard Shaw, a quem ensinam a falar como uma senhora da alta sociedade. Weizenbaum escolheu este nome para mostrar que o programa também podia ir aprendendo a falar melhor, à medida que lhe acrescentassem novas regras.",
+   "ecra": "check"
   },
   {
    "kicker": "O guião mais famoso",
@@ -59,7 +63,8 @@
     "Devolve as tuas frases em forma de pergunta",
     "«Lamento saber que estás deprimido.»"
    ],
-   "narration": "As regras de ELIZA estavam num guião separado. O mais famoso chamava-se DOCTOR e imitava um psicoterapeuta, ao estilo do psicólogo Carl Rogers, que devolve ao paciente as suas próprias palavras. Foi uma escolha inteligente: um terapeuta pode responder com perguntas sem saber nada do mundo. Se escrevias que andavas deprimido, ELIZA respondia que lamentava saber que estavas deprimido. Simples, mas convincente. E se falavas da tua mãe, ELIZA podia pedir-te que lhe contasses mais sobre a tua família."
+   "narration": "As regras de ELIZA estavam num guião separado. O mais famoso chamava-se DOCTOR e imitava um psicoterapeuta, ao estilo do psicólogo Carl Rogers, que devolve ao paciente as suas próprias palavras. Foi uma escolha inteligente: um terapeuta pode responder com perguntas sem saber nada do mundo. Se escrevias que andavas deprimido, ELIZA respondia que lamentava saber que estavas deprimido. Simples, mas convincente. E se falavas da tua mãe, ELIZA podia pedir-te que lhe contasses mais sobre a tua família.",
+   "ecra": "onda"
   },
   {
    "kicker": "O efeito ELIZA",
@@ -69,7 +74,8 @@
     "A secretária pediu para ficar sozinha com ELIZA",
     "Hoje chamamos-lhe «efeito ELIZA»"
    ],
-   "narration": "E aqui começa a parte surpreendente. Muitas pessoas levaram as conversas a sério e atribuíram sentimentos ao programa. Weizenbaum contou que a própria secretária, que o tinha visto construir ELIZA durante meses, lhe pediu para sair da sala, para poder conversar com ela em privado. Hoje chamamos a isto o efeito ELIZA: a tendência para acreditar que uma máquina nos compreende, só porque responde como uma pessoa."
+   "narration": "E aqui começa a parte surpreendente. Muitas pessoas levaram as conversas a sério e atribuíram sentimentos ao programa. Weizenbaum contou que a própria secretária, que o tinha visto construir ELIZA durante meses, lhe pediu para sair da sala, para poder conversar com ela em privado. Hoje chamamos a isto o efeito ELIZA: a tendência para acreditar que uma máquina nos compreende, só porque responde como uma pessoa.",
+   "ecra": "alerta"
   },
   {
    "kicker": "Um criador preocupado",
@@ -79,7 +85,8 @@
     "Livro de 1976: «Computer Power and Human Reason»",
     "Há decisões que não devemos entregar às máquinas"
    ],
-   "narration": "Weizenbaum ficou chocado. O objetivo dele era mostrar que a conversa entre pessoas e máquinas era superficial, e não criar a ilusão contrária. Passou o resto da vida a alertar para os riscos de confiarmos demasiado nos computadores. Num livro publicado em 1976, defendeu que há decisões humanas que nunca devemos entregar às máquinas, mesmo quando elas parecem capazes. Para ele, um programa que imita a compreensão nunca deve ser confundido com alguém que realmente se importa connosco."
+   "narration": "Weizenbaum ficou chocado. O objetivo dele era mostrar que a conversa entre pessoas e máquinas era superficial, e não criar a ilusão contrária. Passou o resto da vida a alertar para os riscos de confiarmos demasiado nos computadores. Num livro publicado em 1976, defendeu que há decisões humanas que nunca devemos entregar às máquinas, mesmo quando elas parecem capazes. Para ele, um programa que imita a compreensão nunca deve ser confundido com alguém que realmente se importa connosco.",
+   "ecra": "alerta"
   },
   {
    "kicker": "E hoje?",
@@ -89,7 +96,8 @@
     "Os chatbots de hoje são muito mais capazes",
     "Mas parecer humano não é compreender"
    ],
-   "narration": "Há poucos anos, investigadores encontraram nos arquivos do MIT uma impressão do código original e puseram ELIZA a funcionar outra vez, num computador da época simulado. Os chatbots de hoje são incomparavelmente mais capazes. Mas a lição de ELIZA continua atual: parecer humano não é o mesmo que compreender. Por isso, quando falares com um assistente de IA, lembra-te: verifica as informações importantes e pensa duas vezes antes de partilhar assuntos muito pessoais. ELIZA foi, aliás, copiada e adaptada tantas vezes que versões dela correram em computadores pessoais durante décadas."
+   "narration": "Há poucos anos, investigadores encontraram nos arquivos do MIT uma impressão do código original e puseram ELIZA a funcionar outra vez, num computador da época simulado. Os chatbots de hoje são incomparavelmente mais capazes. Mas a lição de ELIZA continua atual: parecer humano não é o mesmo que compreender. Por isso, quando falares com um assistente de IA, lembra-te: verifica as informações importantes e pensa duas vezes antes de partilhar assuntos muito pessoais. ELIZA foi, aliás, copiada e adaptada tantas vezes que versões dela correram em computadores pessoais durante décadas.",
+   "ecra": "check"
   },
   {
    "kicker": "Próximo episódio",
@@ -98,7 +106,8 @@
     "Subscreve o canal",
     "Segue @ia.no.dia.a.dia no Instagram"
    ],
-   "narration": "No próximo episódio, vamos ver o que acontece quando as promessas da inteligência artificial não se cumprem: os famosos invernos da IA, quando o dinheiro e o entusiasmo desapareceram. Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!"
+   "narration": "No próximo episódio, vamos ver o que acontece quando as promessas da inteligência artificial não se cumprem: os famosos invernos da IA, quando o dinheiro e o entusiasmo desapareceram. Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!",
+   "ecra": "check"
   }
  ],
  "description": "Em 1966, um programa muito simples fez algumas pessoas acreditar que uma máquina as compreendia. No terceiro episódio da série História da IA, conhecemos ELIZA, o primeiro chatbot da história, o seu criador Joseph Weizenbaum, e o «efeito ELIZA», uma lição que continua atual na era do ChatGPT.\n\nCapítulos:\n00:00 Introdução\n00:22 Joseph Weizenbaum\n00:45 Como funcionava ELIZA (1966)\n01:22 Porquê o nome ELIZA\n01:40 DOCTOR, o psicoterapeuta\n02:10 O efeito ELIZA\n02:33 Um criador preocupado\n03:02 A lição de ELIZA hoje\n03:38 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",

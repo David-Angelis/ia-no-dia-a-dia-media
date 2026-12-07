@@ -1,276 +1,276 @@
 1
-00:00:00,000 --> 00:00:02,632
+00:00:00,000 --> 00:00:02,649
 Olá, e bem-vindo de volta à História da IA.
 
 2
-00:00:02,632 --> 00:00:07,776
+00:00:02,649 --> 00:00:07,825
 No episódio anterior, vimos como Alan Turing perguntou se as máquinas podiam pensar.
 
 3
-00:00:07,776 --> 00:00:09,919
+00:00:07,825 --> 00:00:09,981
 Hoje viajamos até ao verão de 1956,
 
 4
-00:00:09,919 --> 00:00:12,735
+00:00:09,981 --> 00:00:12,816
 a uma pequena universidade nos Estados Unidos,
 
 5
-00:00:12,735 --> 00:00:16,470
+00:00:12,816 --> 00:00:16,574
 onde um grupo de cientistas decidiu dar um nome a esse sonho.
 
 6
-00:00:16,470 --> 00:00:20,267
+00:00:16,574 --> 00:00:20,394
 Um nome que hoje ouves todos os dias: inteligência artificial.
 
 7
-00:00:21,167 --> 00:00:23,318
+00:00:21,294 --> 00:00:23,455
 Para perceber a ousadia desta ideia,
 
 8
-00:00:23,318 --> 00:00:26,484
+00:00:23,455 --> 00:00:26,635
 temos de imaginar os computadores dos anos cinquenta.
 
 9
-00:00:26,484 --> 00:00:29,532
+00:00:26,635 --> 00:00:29,695
 Eram máquinas enormes, que ocupavam salas inteiras,
 
 10
-00:00:29,532 --> 00:00:32,639
+00:00:29,695 --> 00:00:32,816
 custavam fortunas e existiam em muito poucos sítios.
 
 11
-00:00:32,639 --> 00:00:35,865
+00:00:32,816 --> 00:00:36,056
 Eram usadas sobretudo para fazer cálculos, em ciência,
 
 12
-00:00:35,865 --> 00:00:38,076
+00:00:36,056 --> 00:00:38,276
 em engenharia ou para fins militares.
 
 13
-00:00:38,076 --> 00:00:41,661
+00:00:38,276 --> 00:00:41,877
 Quase ninguém imaginava que pudessem fazer mais do que isso.
 
 14
-00:00:41,661 --> 00:00:45,485
+00:00:41,877 --> 00:00:45,717
 Mas alguns jovens investigadores tinham uma ideia bem diferente.
 
 15
-00:00:46,385 --> 00:00:51,705
+00:00:46,617 --> 00:00:51,915
 Tudo começa com John McCarthy, um jovem professor de matemática no Dartmouth College.
 
 16
-00:00:51,705 --> 00:00:55,398
+00:00:51,915 --> 00:00:55,591
 No verão de 1955, trabalhou na IBM com Nathaniel Rochester,
 
 17
-00:00:55,398 --> 00:01:00,029
+00:00:55,591 --> 00:01:00,203
 o engenheiro que tinha desenhado um dos primeiros computadores da empresa.
 
 18
-00:01:00,029 --> 00:01:03,159
+00:01:00,203 --> 00:01:03,319
 Juntos convenceram mais dois nomes: Marvin Minsky,
 
 19
-00:01:03,159 --> 00:01:07,790
+00:01:03,319 --> 00:01:07,931
 um jovem investigador de Harvard, e Claude Shannon, dos laboratórios Bell,
 
 20
-00:01:07,790 --> 00:01:10,794
+00:01:07,931 --> 00:01:10,923
 já famoso por ter criado a teoria da informação.
 
 21
-00:01:10,794 --> 00:01:13,423
+00:01:10,923 --> 00:01:13,540
 Quatro cientistas, com uma ideia em comum.
 
 22
-00:01:13,423 --> 00:01:15,363
+00:01:13,540 --> 00:01:15,472
 Shannon era a estrela do grupo,
 
 23
-00:01:15,363 --> 00:01:19,118
+00:01:15,472 --> 00:01:19,211
 e o seu nome ajudou muito a convencer quem tinha o dinheiro.
 
 24
-00:01:20,018 --> 00:01:21,938
+00:01:20,111 --> 00:01:22,015
 A trinta e um de agosto de 1955,
 
 25
-00:01:21,938 --> 00:01:26,557
+00:01:22,015 --> 00:01:26,596
 os quatro escreveram uma proposta para pedir dinheiro à Fundação Rockefeller.
 
 26
-00:01:26,557 --> 00:01:31,177
+00:01:26,596 --> 00:01:31,176
 Queriam reunir cerca de dez cientistas durante dois meses, no verão seguinte,
 
 27
-00:01:31,177 --> 00:01:34,116
+00:01:31,176 --> 00:01:34,091
 no Dartmouth College, no estado de New Hampshire.
 
 28
-00:01:34,116 --> 00:01:38,076
+00:01:34,091 --> 00:01:38,018
 A ideia de partida era ambiciosa: qualquer aspeto da aprendizagem,
 
 29
-00:01:38,076 --> 00:01:43,835
+00:01:38,018 --> 00:01:43,729
 ou da inteligência, podia ser descrito com tanta precisão que uma máquina o conseguiria simular.
 
 30
-00:01:43,835 --> 00:01:47,074
+00:01:43,729 --> 00:01:46,941
 E foi neste documento que apareceu, pela primeira vez,
 
 31
-00:01:47,074 --> 00:01:49,234
+00:01:46,941 --> 00:01:49,083
 a expressão inteligência artificial.
 
 32
-00:01:50,134 --> 00:01:52,888
+00:01:49,983 --> 00:01:52,730
 Os organizadores pediram 13 500 dólares.
 
 33
-00:01:52,888 --> 00:01:58,947
+00:01:52,730 --> 00:01:58,774
 A Fundação Rockefeller tinha dúvidas, e acabou por oferecer 7 500, pouco mais de metade.
 
 34
-00:01:58,947 --> 00:02:04,386
+00:01:58,774 --> 00:02:04,199
 Era sobretudo para pagar salários e despesas dos participantes durante o verão.
 
 35
-00:02:04,386 --> 00:02:07,347
+00:02:04,199 --> 00:02:07,152
 Visto de hoje, parece pouquíssimo dinheiro.
 
 36
-00:02:07,347 --> 00:02:13,199
+00:02:07,152 --> 00:02:12,990
 Mas poucos investimentos na história da tecnologia tiveram consequências tão grandes.
 
 37
-00:02:14,099 --> 00:02:18,031
+00:02:13,890 --> 00:02:17,826
 O encontro começou em junho de 1956 e durou cerca de oito semanas.
 
 38
-00:02:18,031 --> 00:02:22,440
+00:02:17,826 --> 00:02:22,238
 Não foi uma conferência com horários fixos: os participantes iam e vinham,
 
 39
-00:02:22,440 --> 00:02:24,346
+00:02:22,238 --> 00:02:24,147
 e muitos só ficaram alguns dias.
 
 40
-00:02:24,346 --> 00:02:27,980
+00:02:24,147 --> 00:02:27,784
 Por lá passaram nomes como Ray Solomonoff e Oliver Selfridge.
 
 41
-00:02:27,980 --> 00:02:30,959
+00:02:27,784 --> 00:02:30,766
 Dois investigadores, Allen Newell e Herbert Simon,
 
 42
-00:02:30,959 --> 00:02:36,142
+00:02:30,766 --> 00:02:35,954
 trouxeram algo concreto: um programa capaz de demonstrar teoremas de lógica matemática.
 
 43
-00:02:36,142 --> 00:02:40,193
+00:02:35,954 --> 00:02:40,009
 Muitos consideram-no o primeiro programa de inteligência artificial.
 
 44
-00:02:40,193 --> 00:02:45,674
+00:02:40,009 --> 00:02:45,495
 Esse programa conseguiu demonstrar sozinho vários teoremas de um famoso livro de matemática.
 
 45
-00:02:45,674 --> 00:02:51,215
+00:02:45,495 --> 00:02:51,041
 Numa das demonstrações, encontrou até um caminho mais elegante do que o dos próprios autores.
 
 46
-00:02:52,115 --> 00:02:54,953
+00:02:51,941 --> 00:02:54,740
 A proposta listava os grandes temas a estudar.
 
 47
-00:02:54,953 --> 00:02:58,099
+00:02:54,740 --> 00:02:57,845
 Como programar um computador para usar a linguagem.
 
 48
-00:02:58,099 --> 00:03:00,937
+00:02:57,845 --> 00:03:00,644
 Como construir redes de neurónios artificiais.
 
 49
-00:03:00,937 --> 00:03:03,898
+00:03:00,644 --> 00:03:03,566
 Como fazer uma máquina melhorar-se a si própria.
 
 50
-00:03:03,898 --> 00:03:06,305
+00:03:03,566 --> 00:03:05,940
 E até o papel do acaso na criatividade.
 
 51
-00:03:06,305 --> 00:03:12,166
+00:03:05,940 --> 00:03:11,722
 Repara: setenta anos depois, estes continuam a ser os grandes temas da inteligência artificial.
 
 52
-00:03:12,166 --> 00:03:14,325
+00:03:11,722 --> 00:03:13,852
 As redes de neurónios, por exemplo,
 
 53
-00:03:14,325 --> 00:03:17,410
+00:03:13,852 --> 00:03:16,896
 estão hoje por trás de assistentes como o ChatGPT.
 
 54
-00:03:17,410 --> 00:03:22,222
+00:03:16,896 --> 00:03:21,643
 Na altura, porém, os computadores eram tão lentos, e tinham tão pouca memória,
 
 55
-00:03:22,222 --> 00:03:26,664
+00:03:21,643 --> 00:03:26,025
 que muitas destas ideias ficaram durante décadas à frente da tecnologia.
 
 56
-00:03:27,564 --> 00:03:30,652
+00:03:26,925 --> 00:03:30,050
 Naquele verão não houve nenhuma grande descoberta.
 
 57
-00:03:30,652 --> 00:03:35,531
+00:03:30,050 --> 00:03:34,986
 Os organizadores acreditavam que um pequeno grupo podia avançar muito em poucos
 
 58
-00:03:35,531 --> 00:03:39,051
+00:03:34,986 --> 00:03:38,547
 meses, e enganaram-se: o problema era muito mais difícil.
 
 59
-00:03:39,051 --> 00:03:43,313
+00:03:38,547 --> 00:03:42,858
 Mas Dartmouth deu à inteligência artificial um nome e uma comunidade.
 
 60
-00:03:43,313 --> 00:03:47,327
+00:03:42,858 --> 00:03:46,920
 Nos anos seguintes, os participantes criaram laboratórios no MIT,
 
 61
-00:03:47,327 --> 00:03:49,365
+00:03:46,920 --> 00:03:48,982
 em Stanford e em Carnegie Mellon.
 
 62
-00:03:49,365 --> 00:03:53,997
+00:03:48,982 --> 00:03:53,668
 E o otimismo continuou: em 1958, Herbert Simon e Allen Newell previram que,
 
 63
-00:03:53,997 --> 00:03:59,123
+00:03:53,668 --> 00:03:58,854
 em dez anos, um computador seria campeão mundial de xadrez. Demorou quase quarenta.
 
 64
-00:03:59,123 --> 00:04:03,817
+00:03:58,854 --> 00:04:03,602
 Cinquenta anos depois, o próprio McCarthy resumiu-o assim: o mais importante
 
 65
-00:04:03,817 --> 00:04:09,252
+00:04:03,602 --> 00:04:09,101
 que saiu de Dartmouth foi a ideia de que a inteligência artificial é um ramo da ciência.
 
 66
-00:04:10,152 --> 00:04:15,032
+00:04:10,001 --> 00:04:14,819
 No próximo episódio, vamos conhecer ELIZA, o primeiro chatbot da história.
 
 67
-00:04:15,032 --> 00:04:17,407
+00:04:14,819 --> 00:04:17,162
 Um programa simples, criado em 1966,
 
 68
-00:04:17,407 --> 00:04:21,694
+00:04:17,162 --> 00:04:21,394
 que fez algumas pessoas acreditar que uma máquina as compreendia.
 
 69
-00:04:21,694 --> 00:04:28,223
+00:04:21,394 --> 00:04:27,840
 Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!
 
