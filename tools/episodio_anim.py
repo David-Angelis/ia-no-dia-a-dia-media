@@ -20,7 +20,7 @@ Formato:
 "quem": null -> sem voz, dura "dur" segundos (ex.: abertura so com o terminal a escrever).
 "painel" fica ate ser trocado. Tipos: terminal, titulo (kicker, titulo, sub), texto (titulo, sub), ano (valor, sub),
   computador, teatro (titulo, sub), sofa, livro (titulo, sub), chat, arquivo (titulo),
-  pessoas (lista [[nome, sub], ...], passo = segundos entre cartoes; silhuetas genericas, nunca retratos).
+  fita (titulo, sub: maquina de Turing a funcionar), pessoas (lista [[nome, sub], ...], passo = segundos entre cartoes; silhuetas genericas, nunca retratos).
 "terminal": linhas [["pessoa"|"eliza"|"<nome>", "texto"]] escritas ao longo da fala; acumulam enquanto o painel nao muda.
 "capitulo": inicia um capitulo na descricao. Vozes e personagens: tools/anim.py e tools/personagens.py.
 """
@@ -173,6 +173,23 @@ def painel(im, p, t, tt, term):
             d.rounded_rectangle([x0, y, x0 + w_, y + 64], 22, fill=(225, 230, 245) if dele == 0 else B)
             y += 86
         if p.get("titulo"): d.text((PX0 + 40, PY0 + 40), p["titulo"], font=f(800, 34), fill=D)
+    elif tipo == "fita":  # maquina de Turing: fita de quadrados a deslizar sob a cabeca de leitura
+        p_base(d, (226, 233, 255))
+        d.text(((PX0 + PX1) / 2, PY0 + 50), p.get("titulo", "A máquina de Turing"), font=f(800, 40), fill=D, anchor="mm")
+        cy = (PY0 + PY1) / 2 + 30; q = 96; passo = int(tt * 1.5); frac = (tt * 1.5) % 1
+        desl = ease(min(1, frac / 0.4)) * q
+        rnd = random.Random(7)
+        simb = [rnd.choice("01 ") for _ in range(400)]
+        for k in range(-7, 8):
+            i = passo + k; x = (PX0 + PX1) / 2 + k * q - desl
+            if x < PX0 + 20 or x + q > PX1 - 20: continue
+            c = simb[i % 400] if (k != 0 or frac > 0.6) else ("1" if simb[i % 400] != "1" else "0")
+            d.rectangle([x - q / 2, cy - q / 2, x + q / 2, cy + q / 2], fill=WH, outline=D, width=4)
+            if c.strip(): d.text((x, cy), c, font=mono(56, True), fill=D, anchor="mm")
+        cx = (PX0 + PX1) / 2
+        d.rounded_rectangle([cx - q / 2 - 10, cy - q / 2 - 14, cx + q / 2 + 10, cy + q / 2 + 14], 14, outline=L, width=8)
+        d.polygon([(cx - 30, cy - q / 2 - 70), (cx + 30, cy - q / 2 - 70), (cx, cy - q / 2 - 22)], fill=B, outline=D)
+        d.text((cx, PY1 - 50), p.get("sub", "lê · escreve · avança, seguindo regras"), font=f(600, 30), fill=B, anchor="mm")
     elif tipo == "pessoas":  # cartoes com silhuetas genericas que aparecem um a um
         p_base(d, (226, 233, 255))
         ps = p["lista"]; n = len(ps); cw = (PX1 - PX0 - 60 - (n - 1) * 20) / n

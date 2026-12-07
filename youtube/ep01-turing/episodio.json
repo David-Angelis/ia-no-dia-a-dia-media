@@ -2,110 +2,16 @@
  "serie": "História da IA",
  "numero": 1,
  "titulo": "Podem as máquinas pensar? Alan Turing e o início da IA",
+ "header": "HISTÓRIA DA IA · EP. 1",
  "miniatura": {
   "linha1": "Podem as máquinas pensar?",
   "linha2": "Alan Turing e o início da IA",
   "destaque": "1950"
  },
  "music": 2,
- "velocidade": 1.25,
- "scenes": [
-  {
-   "kicker": "Episódio 1",
-   "title": "Podem as máquinas pensar?",
-   "points": [
-    "Uma série sobre a história da inteligência artificial",
-    "Um capítulo por semana, explicado de forma simples"
-   ],
-   "narration": "Olá, e bem-vindo à História da IA, a série do IA no Dia a Dia. Todas as semanas contamos um capítulo da história da inteligência artificial, de forma simples. Hoje começamos pelo princípio: com uma matemática visionária, um génio britânico e uma pergunta que ainda hoje nos acompanha. Podem as máquinas pensar?"
-  },
-  {
-   "kicker": "Antes de tudo",
-   "title": "Ada Lovelace e a Máquina Analítica",
-   "big": "1843",
-   "points": [
-    "Uma máquina pode trabalhar com símbolos, não só números",
-    "Mas, para ela, só faria o que lhe mandassem"
-   ],
-   "narration": "A história começa antes dos computadores. Em 1843, a matemática Ada Lovelace escreveu notas sobre a Máquina Analítica, um computador mecânico imaginado por Charles Babbage, que nunca chegou a ser terminado. Ada percebeu algo extraordinário: uma máquina assim podia trabalhar não só com números, mas com símbolos, como letras ou notas musicais. Ainda assim, achava que uma máquina nunca poderia criar nada de verdadeiramente novo. Só faria aquilo que lhe mandassem."
-  },
-  {
-   "kicker": "O protagonista",
-   "title": "Quem foi Alan Turing",
-   "big": "1912",
-   "points": [
-    "Matemático britânico, nascido em Londres",
-    "Estudou em Cambridge",
-    "O que significa, afinal, calcular?"
-   ],
-   "narration": "Quase setenta anos depois, em 1912, nasce em Londres Alan Turing. Desde criança mostrava uma enorme curiosidade pela matemática e pela ciência, muitas vezes mais do que pelas outras disciplinas da escola. Estudou na Universidade de Cambridge, e interessou-se por uma pergunta muito concreta: o que significa, afinal, calcular? E até onde pode ir o raciocínio de uma máquina?"
-  },
-  {
-   "kicker": "A ideia que mudou tudo",
-   "title": "A máquina universal",
-   "big": "1936",
-   "points": [
-    "Uma fita, símbolos e uma tabela de regras",
-    "Uma única máquina pode imitar todas as outras",
-    "Hoje chamamos-lhe um programa"
-   ],
-   "narration": "Em 1936, com apenas vinte e quatro anos, Turing publicou um artigo que mudou tudo. Imaginou uma máquina muito simples: [[uma fita infinita, dividida em quadrados]], onde a máquina lê e escreve símbolos, um de cada vez, seguindo uma tabela de regras. Parece pouco, mas Turing mostrou que uma máquina destas consegue executar qualquer cálculo, desde que lhe deem as instruções certas. E mais: uma única máquina, a máquina universal, pode imitar todas as outras, bastando mudar as instruções. Hoje chamamos a isto um programa. No fundo, é a ideia por trás de todos os computadores que usamos, incluindo o telemóvel que tens na mão."
-  },
-  {
-   "kicker": "Segunda Guerra Mundial",
-   "title": "Decifrar o código Enigma",
-   "big": "1939",
-   "points": [
-    "Bletchley Park, Reino Unido",
-    "As bombes testavam milhares de combinações",
-    "Máquinas a resolver o que parecia impossível"
-   ],
-   "narration": "Durante a Segunda Guerra Mundial, [[Turing trabalhou em segredo em Bletchley Park]], no Reino Unido. A missão era decifrar as mensagens encriptadas pela máquina alemã Enigma, cujas definições mudavam todos os dias. Turing participou na conceção de máquinas eletromecânicas, [[as chamadas bombes]], que testavam rapidamente milhares de combinações possíveis. Foi uma prova poderosa de que as máquinas podiam ajudar a resolver problemas que pareciam impossíveis para os humanos sozinhos."
-  },
-  {
-   "kicker": "A grande pergunta",
-   "title": "O jogo da imitação",
-   "big": "1950",
-   "points": [
-    "Artigo de 1950: «Computing Machinery and Intelligence»",
-    "Conversa por escrito com um humano e uma máquina",
-    "Se não os distinguir, a máquina passa no teste",
-    "Previsão: por volta do ano 2000"
-   ],
-   "narration": "Em 1950, Turing publicou um artigo científico que começa precisamente com a pergunta: podem as máquinas pensar? Como é muito difícil definir o que é pensar, Turing trocou a pergunta por um teste, a que chamou jogo da imitação. Uma pessoa conversa por escrito com um humano e com uma máquina, sem os ver nem ouvir. Se não conseguir perceber qual é qual, a máquina passa no teste. Turing chegou a prever que, [[por volta do ano 2000, as máquinas jogariam tão bem que um interrogador comum, depois de cinco minutos de conversa, não teria mais de setenta por cento de hipóteses de acertar.]] Hoje conhecemos este desafio como o teste de Turing."
-  },
-  {
-   "kicker": "Resposta a Ada",
-   "title": "Podem as máquinas surpreender-nos?",
-   "points": [
-    "Ada: a máquina só faz o que lhe mandam",
-    "Turing: e se a máquina aprendesse, como uma criança?",
-    "A base da IA atual"
-   ],
-   "narration": "No mesmo artigo, [[Turing respondeu a várias objeções]], incluindo a de Ada Lovelace: a ideia de que uma máquina só faz o que lhe mandam. Turing não concordava. Propôs até uma ideia surpreendente para a época: em vez de tentar programar uma mente adulta, porque não criar uma máquina parecida com a mente de uma criança, e depois educá-la? Ou seja, máquinas que aprendem. É exatamente essa a ideia por trás da inteligência artificial que usamos hoje."
-  },
-  {
-   "kicker": "E hoje?",
-   "title": "Um fim trágico, uma pergunta atual",
-   "big": "1954",
-   "points": [
-    "Condenado em 1952, morreu em 1954 com 41 anos",
-    "Perdão oficial em 2013",
-    "A pergunta dele continua atual"
-   ],
-   "narration": "A vida de Turing acabou de forma trágica. Em 1952 foi condenado por ser homossexual, o que era então crime no Reino Unido. [[Morreu em mil novecentos e cinquenta e quatro, com apenas quarenta e um anos.|Morreu em 1954, com apenas quarenta e um anos.]] O governo britânico pediu desculpa publicamente em 2009, e Turing recebeu um perdão oficial em 2013. Hoje, o seu rosto está na nota de cinquenta libras. Não chegou a ver nascer a expressão inteligência artificial, criada dois anos depois da sua morte. Mas a sua pergunta continua atual. Quando conversas com um assistente de IA, as respostas parecem humanas. Isso significa que a máquina pensa? Ou apenas que imita muito bem? Deixa a tua opinião nos comentários."
-  },
-  {
-   "kicker": "Próximo episódio",
-   "title": "1956: o verão em que a IA ganhou nome",
-   "points": [
-    "Subscreve o canal",
-    "Segue @ia.no.dia.a.dia no Instagram"
-   ],
-   "narration": "No próximo episódio, vamos ao verão de 1956, quando um grupo de cientistas se reuniu em Dartmouth, nos Estados Unidos, e deu nome à inteligência artificial. Subscreve o canal e segue o IA no Dia a Dia no Instagram para não perderes nada. Até para a semana!"
-  }
- ],
- "description": "Podem as máquinas pensar? No primeiro episódio da série História da IA, recuamos a Ada Lovelace (1843) e a Alan Turing: a máquina universal (1936), o código Enigma e o famoso jogo da imitação (1950), que hoje chamamos teste de Turing.\n\nCapítulos:\n00:00 Introdução\n00:20 Ada Lovelace e a Máquina Analítica (1843)\n00:49 Quem foi Alan Turing\n01:12 A máquina universal (1936)\n01:56 O código Enigma\n02:23 O jogo da imitação (1950)\n03:03 Máquinas que aprendem\n03:31 Um fim trágico, uma pergunta atual\n04:14 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",
+ "velocidade": 1.12,
+ "intro": "Podem as máquinas pensar? No primeiro episódio da série História da IA, o robô Tabi conta ao Tiago como Ada Lovelace (1843) e Alan Turing lançaram as bases da inteligência artificial: a máquina universal (1936), o código Enigma e o famoso jogo da imitação (1950), que hoje chamamos teste de Turing.",
+ "fim": "Voz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.",
  "tags": [
   "inteligência artificial",
   "história da IA",
@@ -114,5 +20,296 @@
   "Ada Lovelace",
   "IA em português",
   "Portugal"
- ]
+ ],
+ "falas": [
+  {
+   "quem": null,
+   "dur": 3.2,
+   "capitulo": "Uma pergunta de 1950",
+   "rotulo": "Reino Unido · 1950",
+   "painel": {
+    "tipo": "terminal",
+    "topo": "ARTIGO CIENTÍFICO · 1950"
+   },
+   "terminal": [
+    [
+     "pessoa",
+     "Proponho que consideremos a pergunta:"
+    ]
+   ]
+  },
+  {
+   "quem": null,
+   "dur": 3.0,
+   "terminal": [
+    [
+     "eliza",
+     "PODEM AS MÁQUINAS PENSAR?"
+    ]
+   ]
+  },
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "texto": "Podem as máquinas pensar? Essa é fácil. O ChatGPT pensa, não?"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "texto": "Calma! Esta pergunta foi feita há mais de setenta anos. E ainda hoje não tem uma resposta simples."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Espera. E tu és quem, já agora?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "texto": "Sou o Tabi, um robô que adora história. E tu vais ajudar-me a contar a história da inteligência artificial, desde o início."
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "A pergunta deste episódio",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "HISTÓRIA DA IA · EPISÓDIO 1",
+    "titulo": "Podem as máquinas pensar?",
+    "sub": "Ada Lovelace e Alan Turing"
+   },
+   "texto": "Hoje vamos descobrir quem fez esta pergunta, e que teste inventou para lhe responder."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Combinado. Começamos por onde?"
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "Ada Lovelace (1843)",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "ano",
+    "valor": "1843",
+    "sub": "Ada Lovelace e a Máquina Analítica"
+   },
+   "texto": "Começamos antes dos computadores. Em 1843, a matemática Ada Lovelace escreveu notas sobre a Máquina Analítica, imaginada por Charles Babbage."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E essa máquina funcionava?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Nunca chegou a ser terminada! Mas Ada percebeu algo genial: uma máquina assim podia trabalhar com símbolos, como letras ou notas musicais, e não só com números."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Então ela já imaginava os computadores?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "alerta",
+   "texto": "De certa forma. Mas achava que uma máquina nunca criaria nada de novo. Só faria o que lhe mandassem. Guarda esta ideia, que ela vai voltar."
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "Quem foi Alan Turing",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Alan Turing",
+    "sub": "Londres, 1912 · Cambridge"
+   },
+   "texto": "Quase setenta anos depois, em 1912, nasce em Londres Alan Turing. Estudou matemática em Cambridge."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E era bom aluno?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "texto": "Na matemática e na ciência, muito! Nas outras disciplinas, nem tanto. E tinha uma pergunta na cabeça: o que significa, afinal, calcular?"
+  },
+  {
+   "quem": "tabi",
+   "capitulo": "A máquina universal (1936)",
+   "painel": {
+    "tipo": "fita",
+    "titulo": "A máquina universal · 1936"
+   },
+   "texto": "Em 1936, com vinte e quatro anos, imaginou uma máquina muito simples: [[uma fita dividida em quadrados]], onde lê e escreve símbolos, um de cada vez, seguindo regras."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Isso parece um brinquedo."
+  },
+  {
+   "quem": "tabi",
+   "texto": "Parece! Mas Turing mostrou que uma máquina destas consegue fazer qualquer cálculo, desde que tenha as instruções certas."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "texto": "E uma só máquina pode imitar todas as outras: basta mudar as instruções. Hoje chamamos a isso um programa."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Espera. Então o meu telemóvel…"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Exato. É neto dessa ideia."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "O código Enigma",
+   "texto": "E depois disso ficou famoso?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "alerta",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Bletchley Park",
+    "sub": "Segunda Guerra Mundial · o código Enigma"
+   },
+   "texto": "Primeiro, trabalhou em segredo. Na Segunda Guerra Mundial, em Bletchley Park, ajudou a decifrar as mensagens da máquina alemã Enigma."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Como nos filmes de espiões!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "computador",
+    "topo": "As «bombes»"
+   },
+   "texto": "Quase. Participou na conceção de máquinas eletromecânicas, [[as chamadas bombes]], que testavam milhares de combinações muito depressa."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "O jogo da imitação (1950)",
+   "texto": "E a pergunta do início? Quando é que aparece?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "chat",
+    "titulo": "O jogo da imitação"
+   },
+   "texto": "Em 1950. Turing publicou um artigo científico que começa precisamente com ela: podem as máquinas pensar?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Como é muito difícil definir o que é pensar, trocou a pergunta por um teste: o jogo da imitação."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E como é que se joga?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Uma pessoa conversa por escrito com um humano e com uma máquina, sem os ver. Se não conseguir perceber qual é qual, a máquina passa no teste."
+  },
+  {
+   "quem": "tiago",
+   "texto": "O famoso teste de Turing!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "ano",
+    "valor": "2000",
+    "sub": "a previsão de Turing"
+   },
+   "texto": "Esse mesmo. E Turing previu que, [[por volta do ano 2000]], um interrogador comum, depois de cinco minutos de conversa, não teria mais de setenta por cento de hipóteses de acertar."
+  },
+  {
+   "quem": "tiago",
+   "texto": "E acertou?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Hoje há chatbots que enganam muita gente. Por isso, a pergunta dele está mais viva do que nunca."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Máquinas que aprendem",
+   "texto": "E a ideia da Ada? A tal que ia voltar?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Máquinas que aprendem",
+    "sub": "a resposta de Turing a Ada Lovelace"
+   },
+   "texto": "Boa memória! No mesmo artigo, Turing respondeu-lhe. Não concordava que uma máquina só faz o que lhe mandam."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "texto": "E propôs algo surpreendente: em vez de programar uma mente adulta, criar uma máquina parecida com a mente de uma criança, e depois educá-la."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Uma máquina que aprende… É assim que a IA funciona hoje!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "texto": "Exatamente. E aqui está a resposta: Turing inventou um teste para a pergunta, e apostou em máquinas que aprendem."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Um fim trágico",
+   "texto": "E o que lhe aconteceu depois?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "1912 – 1954",
+    "sub": "perdão oficial em 2013"
+   },
+   "texto": "A vida dele acabou de forma trágica. Em 1952, foi condenado por ser homossexual, o que era então crime no Reino Unido. [[Morreu em mil novecentos e cinquenta e quatro, com apenas quarenta e um anos.|Morreu em 1954, com apenas quarenta e um anos.]]"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Que injustiça."
+  },
+  {
+   "quem": "tabi",
+   "texto": "O governo britânico pediu desculpa em 2009, e Turing recebeu um perdão oficial em 2013. Hoje, o rosto dele está na nota de cinquenta libras."
+  },
+  {
+   "quem": "tiago",
+   "capitulo": "Próximo episódio",
+   "texto": "E o nome inteligência artificial? Foi ele que o inventou?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "PRÓXIMO EPISÓDIO",
+    "titulo": "1956",
+    "sub": "o verão em que a IA ganhou nome"
+   },
+   "texto": "Não! Nasceu dois anos depois da morte dele, num verão de 1956. É a história do próximo episódio. Subscreve o canal para não perderes. Até para a semana!"
+  },
+  {
+   "quem": "tiago",
+   "texto": "E diz-nos nos comentários: as máquinas pensam, ou só imitam muito bem?"
+  }
+ ],
+ "description": "Podem as máquinas pensar? No primeiro episódio da série História da IA, o robô Tabi conta ao Tiago como Ada Lovelace (1843) e Alan Turing lançaram as bases da inteligência artificial: a máquina universal (1936), o código Enigma e o famoso jogo da imitação (1950), que hoje chamamos teste de Turing.\n\nCapítulos:\n00:00 Uma pergunta de 1950\n00:30 A pergunta deste episódio\n00:37 Ada Lovelace (1843)\n01:10 Quem foi Alan Turing\n01:28 A máquina universal (1936)\n02:02 O código Enigma\n02:22 O jogo da imitação (1950)\n03:07 Máquinas que aprendem\n03:36 Um fim trágico\n04:01 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia."
 }

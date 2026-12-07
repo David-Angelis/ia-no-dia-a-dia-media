@@ -8,14 +8,14 @@ e `python3 tools/reel.py youtube/epNN-tema/reel.json` (renomear reel.mp4 para te
 
 Voz: marcar com `[[...]]` os trechos a ler devagar (nomes estrangeiros, títulos de obras, números, frases longas com dados) e usar `[[falado|legenda]]` para anos difíceis (ex.: `[[mil novecentos e cinquenta e quatro|1954]]`). Ver `tools/voz.py`.
 
-Formato conversa (a partir do ep. 2; obrigatório para os episódios novos): o robô Tabi conta a história ao Tiago, com painel ilustrado e balões; abre com uma cena, faz uma pergunta no início e responde-lhe no fim. Gerar com `python3 tools/episodio_anim.py youtube/epNN-tema/episodio.json` (ver formato no topo do ficheiro).
+Formato conversa (todos os episódios; obrigatório para os episódios novos): o robô Tabi conta a história ao Tiago, com painel ilustrado e balões; abre com uma cena, faz uma pergunta no início e responde-lhe no fim. Gerar com `python3 tools/episodio_anim.py youtube/epNN-tema/episodio.json` (ver formato no topo do ficheiro).
 
 Regras: factos históricos verificáveis (datas, nomes, obras), sem citações inventadas; descrição YouTube com
 «Voz sintética» e «Conteúdo criado com a ajuda de IA»; cada episódio termina com o anúncio do seguinte.
 
 | Ep. | Tema | Estado | Data de publicação |
 |---|---|---|---|
-| 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Programado no Buffer (`ep01-turing`) | 2026-12-13 18:00 |
+| 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Programado no Buffer (`ep01-turing`, formato conversa) | 2026-12-13 18:00 |
 | 2 | 1956: o verão de Dartmouth em que a IA ganhou nome | Por produzir | 2026-12-20 |
 | 3 | 1966: ELIZA, o primeiro chatbot | Por produzir | 2026-12-27 |
 | 4 | Os invernos da IA: promessas a mais, dinheiro a menos | Por produzir | |
