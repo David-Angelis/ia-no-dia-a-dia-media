@@ -160,19 +160,25 @@ def painel(im, p, t, tt, term):
         centro_textos(d, [(p.get("titulo", ""), f(800, 64), L, 80)], y0=y0 + 110)
         for k in range(4): d.line([x0 + 70, y0 + 240 + k * 28, x0 + bw - 40, y0 + 240 + k * 28], fill=(150, 175, 255), width=6)
         if p.get("sub"): d.text((cx, PY1 - 40), p["sub"], font=f(600, 32), fill=D, anchor="mm")
-    elif tipo == "chat":
+    elif tipo == "chat":  # telemovel a direita, titulo a esquerda (nunca por baixo do telemovel)
         p_base(d, (226, 233, 255))
-        cx = (PX0 + PX1) / 2
+        cx = PX1 - 230
         d.rounded_rectangle([cx - 170, PY0 + 30, cx + 170, PY1 - 20], 40, fill=D)
         d.rounded_rectangle([cx - 150, PY0 + 60, cx + 150, PY1 - 45], 24, fill=WH)
-        msgs = [(1, 170), (0, 220), (1, 140), (0, 240), (1, 190)][:5]
+        msgs = [(1, 170), (0, 220), (1, 140), (0, 240), (1, 190)]
         y = PY0 + 90
         for k, (dele, w_) in enumerate(msgs):
             if t < 0.3 + k * 0.6: break
             x0 = cx - 130 if dele == 0 else cx + 130 - w_
             d.rounded_rectangle([x0, y, x0 + w_, y + 64], 22, fill=(225, 230, 245) if dele == 0 else B)
             y += 86
-        if p.get("titulo"): d.text((PX0 + 40, PY0 + 40), p["titulo"], font=f(800, 34), fill=D)
+        if p.get("titulo"):
+            larg = cx - 170 - PX0 - 90; tf = f(800, 54)
+            ls = wrap(d, p["titulo"], tf, larg)
+            y0 = (PY0 + PY1) / 2 - len(ls) * 66 / 2
+            for i, l in enumerate(ls):
+                d.text((PX0 + 50, y0 + i * 66), l, font=tf, fill=D)
+            d.rounded_rectangle([PX0 + 50, y0 + len(ls) * 66 + 14, PX0 + 170, y0 + len(ls) * 66 + 24], 5, fill=B)
     elif tipo == "fita":  # maquina de Turing: fita de quadrados a deslizar sob a cabeca de leitura
         p_base(d, (226, 233, 255))
         d.text(((PX0 + PX1) / 2, PY0 + 50), p.get("titulo", "A máquina de Turing"), font=f(800, 40), fill=D, anchor="mm")
