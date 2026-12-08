@@ -12,14 +12,17 @@ Formato do JSON:
      "bad": "...", "good": "...",          (opcional: par Evita / Melhor)
      "try": "...",                          (opcional: caixa Experimenta)
      "chips": ["...", "..."]},              (opcional)
+    {"kind": "prompt", "num": "01", "title": "...", "prompt": "texto com [campos a preencher]", "body": "quando usar"},  (tema trabalho)
     {"kind": "end", "kicker": "...", "title": "...", "body": "...", "cta1": "...", "cta2": "..."}
   ],
+  "tema": "trabalho",                      (opcional: serie «IA no trabalho», fundo claro e slides "prompt")
   "alts": ["texto alternativo de cada slide", ...],
   "caption": "legenda do post"
 }
 """
 import asyncio, html, json, os, re, sys
 from playwright.async_api import async_playwright
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 HANDLE = "@ia.no.dia.a.dia"
 BG = "#2F5BFF"; CARD = "#4A70FF"; ACC = "#D7FF3A"; DARK = "#10204F"; TXT = "#FFFFFF"; MUTED = "#E3E9FF"; DIM = "#6F8EFF"
@@ -28,7 +31,32 @@ CSS = f"""<style>
 @font-face{{font-family:'Sora';src:url('{FONTS}Sora-400.ttf');font-weight:400}}
 @font-face{{font-family:'Sora';src:url('{FONTS}Sora-600.ttf');font-weight:600}}
 @font-face{{font-family:'Sora';src:url('{FONTS}Sora-800.ttf');font-weight:800}}
+@font-face{{font-family:'Mono';src:url('{FONTS}DejaVuSansMono.ttf')}}
 body{{margin:0}}</style>"""
+TEMA = "dia"
+
+def usar_tema(t):
+    """«trabalho»: fundo claro (papel), texto azul-escuro, cartoes de prompt escuros."""
+    global BG, CARD, TXT, MUTED, DIM, TEMA
+    TEMA = t
+    if t == "trabalho":
+        BG = "#F4F2EC"; CARD = "#FFFFFF"; TXT = DARK; MUTED = "#3A4A80"; DIM = "#CBD1E6"
+
+MALA = ('<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" '
+        'stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"></path>'
+        '<path d="M3 13h18"></path></svg>')
+COPIAR = ('<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#D7FF3A" stroke-width="2.2" stroke-linecap="round" '
+          'stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h8"></path></svg>')
+
+def prompt_box(texto):
+    t = re.sub(r"\[(.+?)\]", lambda m: f'<span style="color:{ACC}">[{m.group(1)}]</span>', e(texto))
+    return (f'<div style="background:{DARK};border-radius:32px;padding:34px 40px;display:flex;flex-direction:column;gap:22px;'
+            f'box-shadow:0 14px 0 #C9D2F2">'
+            f'<div style="display:flex;justify-content:space-between;align-items:center">'
+            f'<span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:8px;background:#FF6B6B"></span>'
+            f'<span style="width:16px;height:16px;border-radius:8px;background:#FFC93C"></span><span style="width:16px;height:16px;border-radius:8px;background:#7BE07B"></span>'
+            f'<span style="margin-left:14px;font-size:24px;font-weight:800;letter-spacing:3px;color:{ACC}">COPIA ESTE PROMPT</span></span>{COPIAR}</div>'
+            f'<div style="font-family:Mono,monospace;font-size:37px;line-height:1.45;color:#FFFFFF">{t}</div></div>')
 
 def arrow(size=44):
     return (f'<span style="width:96px;height:96px;border-radius:48px;background:{ACC};display:flex;align-items:center;justify-content:center">'
@@ -37,7 +65,8 @@ def arrow(size=44):
 
 e = html.escape
 def hl(s):
-    return re.sub(r"\[(.+?)\]", lambda m: f'<span style="color:{ACC};font-weight:600">{m.group(1)}</span>', e(s))
+    cor = "#2F5BFF" if TEMA == "trabalho" else ACC
+    return re.sub(r"\[(.+?)\]", lambda m: f'<span style="color:{cor};font-weight:600">{m.group(1)}</span>', e(s))
 
 def frame(inner, i, n, cover=False):
     pills = "".join(f'<span style="width:{56 if k == i else 18}px;height:10px;border-radius:5px;background:{ACC if k == i else DIM}"></span>'
@@ -59,8 +88,9 @@ def box(label, text, lime):
             f'<span style="font-size:34px;line-height:1.35;font-weight:{600 if lime else 400}">{e(text)}</span></div>')
 
 def pill(text):
-    return (f'<span style="align-self:flex-start;background:{ACC};color:{DARK};font-size:28px;font-weight:800;letter-spacing:2px;'
-            f'text-transform:uppercase;padding:14px 26px;border-radius:999px">{e(text)}</span>')
+    ic = MALA if TEMA == "trabalho" else ""
+    return (f'<span style="align-self:flex-start;display:flex;gap:12px;align-items:center;background:{ACC};color:{DARK};font-size:28px;font-weight:800;letter-spacing:2px;'
+            f'text-transform:uppercase;padding:14px 26px;border-radius:999px">{ic}{e(text)}</span>')
 
 def slide(s, i, n):
     k = s["kind"]
@@ -68,7 +98,19 @@ def slide(s, i, n):
         inner = (pill(s.get("kicker", "IA no dia a dia")) +
                  f'<h1 style="margin:0;font-size:{s.get("size",112)}px;line-height:1.04;font-weight:800;letter-spacing:-3px">{e(s["title"])}</h1>'
                  f'<p style="margin:0;font-size:44px;line-height:1.35;color:{MUTED}">{hl(s["sub"])}</p>')
+        if TEMA == "trabalho":
+            import personagens
+            tabi = personagens.svg("tabi", ecra="check").replace("<svg ", '<svg width="300" height="380" ', 1)
+            inner = (f'<div style="display:flex;gap:30px;align-items:flex-end"><div style="flex:1;display:flex;flex-direction:column;gap:40px">'
+                     f'{inner}</div></div><div style="display:flex;justify-content:flex-end;margin-top:-40px">{tabi}</div>')
         return wrap(frame(inner, i, n, cover=True))
+    if k == "prompt":
+        inner = (f'<div style="display:flex;gap:28px;align-items:center"><span style="width:120px;height:120px;flex:none;border-radius:60px;background:{ACC};color:{DARK};'
+                 f'display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800">{e(s["num"])}</span>'
+                 f'<h1 style="margin:0;font-size:74px;line-height:1.06;font-weight:800;letter-spacing:-2px">{e(s["title"])}</h1></div>'
+                 f'{prompt_box(s["prompt"])}'
+                 f'<p style="margin:0;font-size:40px;line-height:1.4;color:{MUTED}">{e(s.get("body", ""))}</p>')
+        return wrap(frame(inner, i, n))
     if k == "tip":
         boxes = ""
         if s.get("bad"): boxes += box("Evita", s["bad"], False) + box("Melhor", s["good"], True)
@@ -97,6 +139,7 @@ def wrap(body):
 
 async def main(path):
     spec = json.load(open(path)); d = os.path.dirname(os.path.abspath(path)); n = len(spec["slides"])
+    usar_tema(spec.get("tema", "dia"))
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={"width": 1080, "height": 1350})
         for i, s in enumerate(spec["slides"], 1):
