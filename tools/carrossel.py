@@ -153,7 +153,15 @@ import ilustracoes, personagens
 
 def tabi_svg(w, ecra="grafico"):
     h = int(w * 380 / 300)
-    return personagens.svg("tabi", ecra=ecra).replace("<svg ", f'<svg width="{w}" height="{h}" ', 1)
+    s = personagens.svg("tabi", ecra=ecra).replace("<svg ", f'<svg width="{w}" height="{h}" ', 1)
+    if TEMA == "alerta":  # contornos escuros: fundo claro por tras para o Tabi se ver
+        s = (f'<div style="width:{w + 40}px;height:{w + 40}px;border-radius:50%;background:#F3F5FF;display:flex;align-items:flex-end;'
+             f'justify-content:center;overflow:hidden">{s.replace(f"height=\"{h}\"", f"height=\"{int(h * 0.92)}\"", 1).replace(f"width=\"{w}\"", f"width=\"{int(w * 0.92)}\"", 1)}</div>')
+    return s
+
+def hl_claro(txt):
+    """Destaque [..] dentro dos cartoes claros (chat, sms): azul, legivel em fundo claro."""
+    return re.sub(r"\[(.+?)\]", lambda m: f'<b style="color:#2F5BFF">{m.group(1)}</b>', e(txt))
 
 def visual(s):
     """Cartao ilustrado no topo dos slides tip (versao 2)."""
@@ -171,7 +179,7 @@ def visual(s):
             eu = quem == "eu"
             bolhas += (f'<div style="align-self:{"flex-end" if eu else "flex-start"};max-width:78%;background:{"#2F5BFF" if eu else "#EEF1FB"};'
                        f'color:{"#FFFFFF" if eu else DARK};border-radius:30px;{"border-bottom-right-radius:8px" if eu else "border-bottom-left-radius:8px"};'
-                       f'padding:20px 28px;font-size:31px;line-height:1.35">{hl(txt)}</div>')
+                       f'padding:20px 28px;font-size:31px;line-height:1.35">{hl_claro(txt) if not eu else hl(txt)}</div>')
         return (f'<div style="{base};flex-direction:column;align-items:stretch;justify-content:center;gap:18px">{tag}'
                 f'<span style="font-size:24px;font-weight:800;letter-spacing:3px;color:#8A96C4;align-self:center">CONVERSA COM A IA</span>{bolhas}</div>')
     if s.get("sms"):
@@ -179,7 +187,7 @@ def visual(s):
         return (f'<div style="{base};background:#E9EDFB">{tag}<div style="width:430px;height:470px;margin-top:70px;background:{DARK};border-radius:56px 56px 0 0;'
                 f'padding:26px 22px 0;box-sizing:border-box"><div style="background:#FFFFFF;border-radius:36px 36px 0 0;height:100%;padding:26px 24px;'
                 f'box-sizing:border-box;display:flex;flex-direction:column;gap:16px"><span style="text-align:center;font-size:24px;font-weight:800;color:{DARK}">{e(m["de"])}</span>'
-                f'<div style="background:#EEF1FB;border-radius:26px;border-bottom-left-radius:8px;padding:18px 22px;font-size:27px;line-height:1.35;color:{DARK}">{hl(m["texto"])}</div>'
+                f'<div style="background:#EEF1FB;border-radius:26px;border-bottom-left-radius:8px;padding:18px 22px;font-size:27px;line-height:1.35;color:{DARK}">{hl_claro(m["texto"])}</div>'
                 f'</div></div></div>')
     if s.get("comparar"):
         c = s["comparar"]
