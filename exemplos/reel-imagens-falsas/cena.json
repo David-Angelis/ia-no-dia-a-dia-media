@@ -1,0 +1,20 @@
+{
+  "header": "IA NO DIA A DIA",
+  "music": 1,
+  "velocidade": 1.12,
+  "falas": [
+    {"quem": "tiago", "esq": "tiago", "telefone": ["tiago"], "titulo": "Esta foto é real?",
+     "texto": "Olha esta foto! Um tubarão a nadar numa autoestrada!"},
+    {"quem": "tabi", "dir": "tabi", "ecra": "alerta", "telefone": [],
+     "texto": "Espera! Antes de partilhares, faz o teste das três pistas."},
+    {"quem": "tabi", "ecra": "grafico", "titulo": "Pista 1: as mãos",
+     "texto": "Olha para as mãos e os dedos. A IA ainda se engana muito."},
+    {"quem": "tabi", "titulo": "Pista 2: o texto",
+     "texto": "Lê as placas e os letreiros. Letras sem sentido são mau sinal."},
+    {"quem": "tabi", "ecra": "telefone", "titulo": "Pista 3: a origem",
+     "texto": "E pesquisa a imagem no Google Lens, para ver quem a publicou primeiro."},
+    {"quem": "tiago", "titulo": "Afinal...", "texto": "Afinal é falsa! Ainda bem que não partilhei."},
+    {"quem": "tabi", "ecra": "check", "titulo": "Na dúvida, não partilhes.", "texto": "Na dúvida, não partilhes."}
+  ],
+  "fim": {"titulo": "Envia isto ao grupo da família.", "cta": "Segue @ia.no.dia.a.dia"}
+}
