@@ -24,19 +24,43 @@ def _ecra(tipo):
     return f'<path d="M118 230 L138 212 L155 224 L180 200" stroke="{L}" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
 
 
+def _ecra_redondo(tipo):
+    """Icone no ecra redondo da barriga do Tabi (centro 150,222, raio 34)."""
+    if tipo == "onda":
+        xs = [128, 136, 144, 152, 160, 168]; hs = [6, 14, 20, 12, 18, 8]
+        return "".join(f'<rect x="{x-3}" y="{222-h}" width="6" height="{2*h}" rx="3" fill="{L}"/>' for x, h in zip(xs, hs))
+    if tipo == "telefone":
+        return (f'<rect x="138" y="206" width="20" height="34" rx="4" fill="none" stroke="{L}" stroke-width="5"/>'
+                f'<path d="M163 212 Q170 222 163 232" stroke="{L}" stroke-width="4" fill="none" stroke-linecap="round"/>')
+    if tipo == "check":
+        return f'<path d="M134 224 L146 236 L168 210" stroke="{L}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    if tipo == "alerta":
+        return (f'<path d="M150 202 L170 238 L130 238Z" fill="none" stroke="{R}" stroke-width="5" stroke-linejoin="round"/>'
+                f'<rect x="147.5" y="214" width="5" height="12" rx="2.5" fill="{R}"/><circle cx="150" cy="232" r="3" fill="{R}"/>')
+    return f'<path d="M130 232 L142 218 L154 226 L170 208" stroke="{L}" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
 def tabi(boca=0, olhos=True, ecra="grafico", **_):
+    """Tabi (versao B): antena, cabeca lima, corpo redondo azul com ecra redondo, pernas."""
     if olhos:
-        o = f'<rect x="118" y="80" width="18" height="22" rx="6" fill="{D}"/><rect x="164" y="80" width="18" height="22" rx="6" fill="{D}"/>'
+        o = f'<ellipse cx="127" cy="91" rx="9" ry="12" fill="{D}"/><ellipse cx="173" cy="91" rx="9" ry="12" fill="{D}"/>'
     else:
-        o = f'<rect x="116" y="90" width="22" height="5" rx="2.5" fill="{D}"/><rect x="162" y="90" width="22" height="5" rx="2.5" fill="{D}"/>'
-    bh = [6, 12, 18][boca]
-    m = f'<rect x="{134 - 2*boca}" y="{113 - bh/2}" width="{32 + 4*boca}" height="{bh}" rx="{min(bh/2, 8)}" fill="{B}"/>'
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380"><rect x="80" y="40" width="140" height="110" rx="20" fill="{L}" stroke="{D}" stroke-width="8"/>
-<rect x="100" y="62" width="100" height="62" rx="14" fill="{W}" stroke="{D}" stroke-width="6"/>{o}{m}
-<rect x="138" y="150" width="24" height="18" fill="{D}"/><rect x="85" y="166" width="130" height="140" rx="22" fill="{B}" stroke="{D}" stroke-width="8"/>
-<rect x="108" y="190" width="84" height="56" rx="10" fill="{D}"/>{_ecra(ecra)}
-<path d="M85 200 L50 250" stroke="{D}" stroke-width="12" stroke-linecap="round"/><path d="M215 200 L250 160" stroke="{D}" stroke-width="12" stroke-linecap="round"/><circle cx="50" cy="256" r="13" fill="{L}" stroke="{D}" stroke-width="6"/><circle cx="252" cy="154" r="13" fill="{L}" stroke="{D}" stroke-width="6"/>
-<rect x="140" y="306" width="20" height="22" fill="{D}"/><circle cx="150" cy="345" r="26" fill="{D}"/><circle cx="150" cy="345" r="10" fill="{L}"/></svg>'''
+        o = f'<path d="M117 93 Q127 98 137 93 M163 93 Q173 98 183 93" stroke="{D}" stroke-width="5" fill="none" stroke-linecap="round"/>'
+    if boca == 0:
+        m = f'<path d="M136 111 Q150 120 164 111" stroke="{B}" stroke-width="6" fill="none" stroke-linecap="round"/>'
+    else:
+        ry = [0, 6, 10][boca]
+        m = f'<ellipse cx="150" cy="{113 + ry / 3}" rx="{10 + 3 * boca}" ry="{ry}" fill="{B}"/>'
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380">
+<line x1="150" y1="18" x2="150" y2="44" stroke="{D}" stroke-width="7"/><circle cx="150" cy="14" r="11" fill="{L}" stroke="{D}" stroke-width="6"/>
+<rect x="78" y="40" width="144" height="112" rx="48" fill="{L}" stroke="{D}" stroke-width="8"/>
+<rect x="100" y="64" width="100" height="62" rx="26" fill="{W}" stroke="{D}" stroke-width="6"/>{o}{m}
+<path d="M94 200 Q58 214 56 252" stroke="{D}" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M206 196 Q244 184 250 150" stroke="{D}" stroke-width="12" fill="none" stroke-linecap="round"/>
+<circle cx="56" cy="258" r="13" fill="{L}" stroke="{D}" stroke-width="6"/><circle cx="252" cy="144" r="13" fill="{L}" stroke="{D}" stroke-width="6"/>
+<rect x="116" y="282" width="22" height="50" rx="10" fill="{D}"/><rect x="162" y="282" width="22" height="50" rx="10" fill="{D}"/>
+<rect x="92" y="158" width="116" height="128" rx="56" fill="{B}" stroke="{D}" stroke-width="8"/>
+<circle cx="150" cy="222" r="34" fill="{D}"/>{_ecra_redondo(ecra)}
+<rect x="100" y="326" width="44" height="22" rx="11" fill="{L}" stroke="{D}" stroke-width="6"/><rect x="156" y="326" width="44" height="22" rx="11" fill="{L}" stroke="{D}" stroke-width="6"/></svg>'''
 
 
 def _boca_pessoa(boca):
