@@ -1,0 +1,50 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 2,
+ "velocidade": 1.12,
+ "falas": [
+  {
+   "quem": "ana",
+   "esq": "ana",
+   "titulo": "Semana caótica?",
+   "texto": "Esta semana tenho mil coisas e não sei por onde começar!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "Passo 1: despeja tudo",
+   "texto": "Escreve-me tudo: tarefas, compromissos e prazos. Sem ordem nenhuma."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "titulo": "Passo 2: pede um plano",
+   "texto": "Depois pede: organiza isto por dia, com o mais urgente primeiro."
+  },
+  {
+   "quem": "ana",
+   "texto": "E se eu tiver reuniões às terças de manhã?"
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Passo 3: ajusta à tua vida",
+   "texto": "Diz-me isso! Eu adapto o plano à tua semana."
+  },
+  {
+   "quem": "ana",
+   "titulo": "Semana arrumada!",
+   "texto": "Finalmente, uma semana arrumada!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Tu decides. A IA arruma.",
+   "texto": "Tu decides. Eu só arrumo."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a quem anda sempre a correr.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ }
+}

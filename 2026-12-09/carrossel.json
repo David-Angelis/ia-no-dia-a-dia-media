@@ -4,43 +4,57 @@
    "kind": "cover",
    "kicker": "IA no dia a dia",
    "title": "Esta imagem é real?",
-   "sub": "[6 pistas] para detetar imagens criadas por IA."
+   "sub": "[6 pistas] para detetar imagens criadas por IA.",
+   "tabi_diz": "Antes de partilhar, faz o teste!",
+   "ecra": "alerta"
   },
   {
    "kind": "tip",
    "num": "01",
    "title": "Olha para as mãos",
-   "body": "Dedos a mais, a menos ou fundidos ainda são um sinal frequente."
+   "body": "Dedos a mais, a menos ou fundidos ainda são um sinal frequente.",
+   "icone": "mao",
+   "etiqueta": "Pista 1"
   },
   {
    "kind": "tip",
    "num": "02",
    "title": "Lê o texto",
-   "body": "Letras deformadas ou palavras sem sentido em placas e rótulos denunciam muitas imagens falsas."
+   "body": "Letras deformadas ou palavras sem sentido em placas e rótulos denunciam muitas imagens falsas.",
+   "icone": "texto",
+   "etiqueta": "Pista 2"
   },
   {
    "kind": "tip",
    "num": "03",
    "title": "Observa o fundo",
-   "body": "Objetos que se derretem uns nos outros, linhas que não batem certo, rostos desfocados de forma estranha."
+   "body": "Objetos que se derretem uns nos outros, linhas que não batem certo, rostos desfocados de forma estranha.",
+   "icone": "fundo",
+   "etiqueta": "Pista 3"
   },
   {
    "kind": "tip",
    "num": "04",
    "title": "Pele perfeita demais",
-   "body": "Um aspeto liso, brilhante, quase de plástico, é típico de muitas imagens geradas."
+   "body": "Um aspeto liso, brilhante, quase de plástico, é típico de muitas imagens geradas.",
+   "icone": "pele",
+   "etiqueta": "Pista 4"
   },
   {
    "kind": "tip",
    "num": "05",
    "title": "Luz e sombras",
-   "body": "Sombras em direções diferentes ou reflexos que não correspondem à cena."
+   "body": "Sombras em direções diferentes ou reflexos que não correspondem à cena.",
+   "icone": "sombra",
+   "etiqueta": "Pista 5"
   },
   {
    "kind": "tip",
    "num": "06",
    "title": "Procura a origem",
-   "body": "Faz uma pesquisa inversa de imagem, por exemplo com o Google Lens, e vê quem a publicou primeiro."
+   "body": "Faz uma pesquisa inversa de imagem, por exemplo com o Google Lens, e vê quem a publicou primeiro.",
+   "icone": "lupa",
+   "etiqueta": "Pista 6"
   },
   {
    "kind": "end",
@@ -61,5 +75,7 @@
   "6: Procura a origem com uma pesquisa inversa de imagem.",
   "Atenção: nenhuma pista é infalível. Confirma a fonte antes de partilhar."
  ],
- "caption": "Já partilhaste uma imagem que afinal tinha sido criada por IA? Acontece a muita gente.\n\n6 pistas para desconfiar: mãos, texto, fundo, pele perfeita demais, luz e sombras, e a origem da imagem.\n\nNenhuma é infalível, por isso o melhor reflexo continua a ser: na dúvida, não partilhes antes de confirmar a fonte.\n\nQual destas pistas não conhecias?\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #desinformacao"
+ "caption": "Já partilhaste uma imagem que afinal tinha sido criada por IA? Acontece a muita gente.\n\n6 pistas para desconfiar: mãos, texto, fundo, pele perfeita demais, luz e sombras, e a origem da imagem.\n\nNenhuma é infalível, por isso o melhor reflexo continua a ser: na dúvida, não partilhes antes de confirmar a fonte.\n\nQual destas pistas não conhecias?\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #desinformacao",
+ "versao": 2,
+ "tema": "dia"
 }

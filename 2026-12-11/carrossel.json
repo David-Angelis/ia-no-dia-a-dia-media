@@ -4,42 +4,49 @@
    "kind": "cover",
    "kicker": "IA no trabalho",
    "title": "5 formas de a IA te poupar horas.",
-   "sub": "Sem precisares de ser [especialista]."
+   "sub": "Sem precisares de ser [especialista].",
+   "tabi_diz": "Deixa-me ajudar no trabalho!",
+   "ecra": "check"
   },
   {
    "kind": "tip",
    "num": "01",
    "title": "Resumir reuniões",
    "body": "Cola as tuas notas e pede o essencial.",
-   "try": "«Resume estas notas em decisões, tarefas e responsáveis.»"
+   "try": "«Resume estas notas em decisões, tarefas e responsáveis.»",
+   "icone": "relogio"
   },
   {
    "kind": "tip",
    "num": "02",
    "title": "Responder a emails",
    "body": "Pede um rascunho e adapta ao teu estilo.",
-   "try": "«Responde de forma cordial e recusa a reunião de sexta.»"
+   "try": "«Responde de forma cordial e recusa a reunião de sexta.»",
+   "icone": "email"
   },
   {
    "kind": "tip",
    "num": "03",
    "title": "Preparar apresentações",
    "body": "Pede uma estrutura a partir de um tema ou documento.",
-   "try": "«Cria a estrutura de 8 slides para apresentar os resultados do trimestre.»"
+   "try": "«Cria a estrutura de 8 slides para apresentar os resultados do trimestre.»",
+   "icone": "documento"
   },
   {
    "kind": "tip",
    "num": "04",
    "title": "Folhas de cálculo",
    "body": "Pede ajuda com fórmulas ou para explicar os teus números.",
-   "try": "«Que fórmula soma as vendas por mês nesta tabela?»"
+   "try": "«Que fórmula soma as vendas por mês nesta tabela?»",
+   "icone": "grafico"
   },
   {
    "kind": "tip",
    "num": "05",
    "title": "Traduzir e rever",
    "body": "Textos noutras línguas ou erros corrigidos num instante.",
-   "try": "«Revê este texto e corrige os erros sem mudar o tom.»"
+   "try": "«Revê este texto e corrige os erros sem mudar o tom.»",
+   "icone": "chat"
   },
   {
    "kind": "end",
@@ -59,5 +66,7 @@
   "5: Traduzir e rever textos.",
   "Atenção: respeita as regras da tua empresa sobre ferramentas de IA."
  ],
- "caption": "5 tarefas do dia a dia em que a IA te pode poupar horas:\n\n1. Resumir reuniões\n2. Responder a emails\n3. Preparar apresentações\n4. Fórmulas e folhas de cálculo\n5. Traduzir e rever textos\n\nSó uma regra: antes de colar documentos de trabalho, confirma o que a tua empresa permite.\n\nQual destas já usas? E qual vais experimentar?\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #produtividade #trabalho"
+ "caption": "5 tarefas do dia a dia em que a IA te pode poupar horas:\n\n1. Resumir reuniões\n2. Responder a emails\n3. Preparar apresentações\n4. Fórmulas e folhas de cálculo\n5. Traduzir e rever textos\n\nSó uma regra: antes de colar documentos de trabalho, confirma o que a tua empresa permite.\n\nQual destas já usas? E qual vais experimentar?\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #produtividade #trabalho",
+ "versao": 2,
+ "tema": "trabalho"
 }

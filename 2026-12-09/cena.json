@@ -1,0 +1,57 @@
+{
+  "header": "ALERTA BURLA · IA",
+  "music": 2,
+  "velocidade": 1.12,
+  "falas": [
+    {
+      "quem": "burlao",
+      "esq": "rosa",
+      "dir": "burlao",
+      "telefone": [
+        "rosa",
+        "burlao"
+      ],
+      "chamada": "CHAMADA · «NETO»",
+      "titulo": "A voz é do teu neto. Mas não é ele.",
+      "texto": "Avó, sou eu! Tive um acidente. Preciso de [[quinhentos|500]] euros, já!"
+    },
+    {
+      "quem": "rosa",
+      "texto": "Ai, meu Deus! Vou já transferir!"
+    },
+    {
+      "quem": "tabi",
+      "dir": "tabi",
+      "telefone": [
+        "rosa"
+      ],
+      "ecra": "onda",
+      "titulo": "A IA copia vozes.",
+      "texto": "Espera, Rosa! Com inteligência artificial, bastam uns segundos de áudio para copiar uma voz."
+    },
+    {
+      "quem": "rosa",
+      "texto": "Mas era mesmo a voz dele!"
+    },
+    {
+      "quem": "tabi",
+      "ecra": "telefone",
+      "telefone": [],
+      "titulo": "O reflexo certo",
+      "texto": "Desliga. E liga tu para o número que já conheces."
+    },
+    {
+      "quem": "rosa",
+      "texto": "Afinal, o Tiago está na escola!"
+    },
+    {
+      "quem": "tabi",
+      "ecra": "check",
+      "texto": "E combinem uma palavra secreta em família."
+    }
+  ],
+  "fim": {
+    "titulo": "Envia isto a quem tem avós.",
+    "cta": "Segue @ia.no.dia.a.dia"
+  }
+}

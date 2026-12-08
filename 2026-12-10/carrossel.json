@@ -4,37 +4,57 @@
    "kind": "cover",
    "kicker": "IA no dia a dia",
    "title": "Cuidado com o que contas à IA.",
-   "sub": "5 coisas que [nunca] deves partilhar."
+   "sub": "5 coisas que [nunca] deves partilhar.",
+   "tabi_diz": "Há coisas que não me deves contar!",
+   "ecra": "alerta"
   },
   {
    "kind": "tip",
    "num": "01",
    "title": "Palavras-passe e códigos",
-   "body": "Nenhum assistente de IA precisa deles. Nunca."
+   "body": "Nenhum assistente de IA precisa deles. Nunca.",
+   "chat": [
+    [
+     "eu",
+     "A minha palavra-passe do banco é…"
+    ],
+    [
+     "ia",
+     "Para! Nunca partilhes palavras-passe, nem comigo."
+    ]
+   ]
   },
   {
    "kind": "tip",
    "num": "02",
    "title": "Dados bancários",
-   "body": "IBAN, números de cartão, códigos de acesso ao banco."
+   "body": "IBAN, números de cartão, códigos de acesso ao banco.",
+   "icone": "dinheiro",
+   "etiqueta": "Nunca partilhes"
   },
   {
    "kind": "tip",
    "num": "03",
    "title": "Documentos de identificação",
-   "body": "Cartão de Cidadão, NIF, passaporte, número da Segurança Social."
+   "body": "Cartão de Cidadão, NIF, passaporte, número da Segurança Social.",
+   "icone": "documento",
+   "etiqueta": "Nunca partilhes"
   },
   {
    "kind": "tip",
    "num": "04",
    "title": "Dados de outras pessoas",
-   "body": "Saúde, moradas ou contactos de familiares, clientes ou colegas."
+   "body": "Saúde, moradas ou contactos de familiares, clientes ou colegas.",
+   "icone": "familia",
+   "etiqueta": "Nunca partilhes"
   },
   {
    "kind": "tip",
    "num": "05",
    "title": "Segredos da empresa",
-   "body": "Contratos, dados de clientes ou estratégias internas, a não ser que a tua empresa o autorize."
+   "body": "Contratos, dados de clientes ou estratégias internas, a não ser que a tua empresa o autorize.",
+   "icone": "escudo",
+   "etiqueta": "Nunca partilhes"
   },
   {
    "kind": "end",
@@ -54,5 +74,7 @@
   "5: Segredos da empresa.",
   "Regra simples: se não o dirias a um desconhecido, não o escrevas."
  ],
- "caption": "A IA é útil, mas não é um cofre.\n\nNunca partilhes: palavras-passe, dados bancários, documentos de identificação, dados de outras pessoas e informação confidencial da empresa.\n\nRegra simples: se não o dirias a um desconhecido, não o escrevas.\n\nE vai às definições de privacidade da tua IA: muitas deixam-te impedir que as conversas sejam usadas para treino.\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #privacidade #seguranca"
+ "caption": "A IA é útil, mas não é um cofre.\n\nNunca partilhes: palavras-passe, dados bancários, documentos de identificação, dados de outras pessoas e informação confidencial da empresa.\n\nRegra simples: se não o dirias a um desconhecido, não o escrevas.\n\nE vai às definições de privacidade da tua IA: muitas deixam-te impedir que as conversas sejam usadas para treino.\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #privacidade #seguranca",
+ "versao": 2,
+ "tema": "dia"
 }

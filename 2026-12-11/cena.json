@@ -1,0 +1,50 @@
+{
+ "header": "IA NO TRABALHO",
+ "music": 3,
+ "velocidade": 1.12,
+ "falas": [
+  {
+   "quem": "ana",
+   "esq": "ana",
+   "titulo": "40 páginas em 5 minutos?",
+   "texto": "Tenho de ler um relatório de quarenta páginas… e só tenho cinco minutos!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "Passo 1: dá-lhe o documento",
+   "texto": "Calma! Anexa o PDF, ou cola o texto, no teu assistente de IA."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "titulo": "Passo 2: diz o que precisas",
+   "texto": "Pede: resume em cinco pontos o que é importante para quem decide."
+  },
+  {
+   "quem": "ana",
+   "texto": "E se eu tiver uma dúvida sobre os prazos?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo 3: faz perguntas",
+   "texto": "Pergunta! E pede sempre a página de onde vem a resposta."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "alerta",
+   "titulo": "Confirma no original",
+   "texto": "Poupas tempo, mas confirma o essencial no documento original."
+  },
+  {
+   "quem": "ana",
+   "texto": "Cinco minutos chegam. Obrigada, Tabi!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a um colega afogado em relatórios.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ }
+}
