@@ -1,0 +1,90 @@
+{
+ "versao": 3,
+ "tema": "dia",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no dia a dia",
+   "title": "Antes de [confiar] na IA",
+   "sub": "5 perguntas que te protegem de respostas erradas.",
+   "ilustra": [
+    "magnifying-glass-tilted-left",
+    "robot",
+    "red-question-mark"
+   ],
+   "tabi_diz": "Eu também erro. Confirma sempre!",
+   "ecra": "alerta"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Qual é a [fonte]?",
+   "body": "Pede de onde vem a informação e abre o link. Às vezes nem existe.",
+   "chat": [
+    [
+     "eu",
+     "De onde vem esse número?"
+    ],
+    [
+     "ia",
+     "Confirma no [site oficial]: posso ter-me enganado."
+    ]
+   ]
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Está [atualizado]?",
+   "body": "Leis, preços e horários mudam. A resposta pode estar desatualizada.",
+   "emoji": "spiral-calendar",
+   "etiqueta": "Datas",
+   "legenda": "Leis, preços, horários"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Assunto [sério]?",
+   "body": "Saúde, dinheiro ou direito? Confirma sempre com um profissional.",
+   "emoji": "balance-scale",
+   "etiqueta": "Alto risco",
+   "legenda": "Pergunta a quem sabe"
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Faz [sentido]?",
+   "body": "Se parece boa demais ou estranha, desconfia e pergunta outra vez.",
+   "comparar": {
+    "mau": "Aceitar a primeira resposta.",
+    "bom": "Perguntar: «e se estiveres errada?»"
+   }
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Confirma em [2 sítios]",
+   "body": "Uma segunda fonte fiável resolve a maior parte das dúvidas.",
+   "emoji": "magnifying-glass-tilted-right",
+   "etiqueta": "Confirma",
+   "legenda": "2 fontes fiáveis"
+  },
+  {
+   "kind": "end",
+   "kicker": "Regra de ouro",
+   "title": "A IA ajuda. Tu [confirmas].",
+   "body": "Ela escreve com confiança, mesmo quando se engana. Verifica o que importa.",
+   "cta1": "Guarda este post e envia a quem acredita em tudo o que a IA diz.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "Antes de confiar na IA: 5 perguntas que te protegem de respostas erradas.",
+  "1: Qual é a fonte? Pede de onde vem a informação e abre o link.",
+  "2: Está atualizado? Leis, preços e horários mudam.",
+  "3: Assunto sério? Saúde, dinheiro ou direito: confirma com um profissional.",
+  "4: Faz sentido? Não aceites logo a primeira resposta.",
+  "5: Confirma em 2 sítios fiáveis.",
+  "Regra de ouro: a IA ajuda, tu confirmas."
+ ],
+ "caption": "Antes de confiar numa resposta da IA, faz estas 5 perguntas 🔍\n\n1. Qual é a fonte?\n2. Está atualizado?\n3. É um assunto sério (saúde, dinheiro, direito)?\n4. Faz sentido?\n5. Confirmei em 2 sítios?\n\nA IA escreve com confiança mesmo quando se engana. Por isso, verifica o que importa.\n\nJá apanhaste a IA num erro? Conta nos comentários.\n📩 Envia a quem acredita em tudo o que a IA diz.\n\n#inteligenciaartificial #IA #literaciadigital #desinformacao #portugal"
+}

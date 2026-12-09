@@ -1,0 +1,6 @@
+{
+  "name": "anim3d",
+  "private": true,
+  "description": "Dependencias do tools/anim3d.py (three.js, licenca MIT)",
+  "dependencies": { "three": "0.170.0" }
+}
