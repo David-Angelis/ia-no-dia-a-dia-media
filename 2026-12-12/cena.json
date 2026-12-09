@@ -7,14 +7,16 @@
    "quem": "tiago",
    "esq": "tiago",
    "titulo": "TPC para amanhã",
-   "texto": "Tabi, faz-me o trabalho de História. É para amanhã!"
+   "texto": "Tabi, faz-me o trabalho de História. É para amanhã!",
+   "emoji": "books"
   },
   {
    "quem": "tabi",
    "dir": "tabi",
    "ecra": "onda",
    "titulo": "Passo 1: não copies",
-   "texto": "Fazer por ti, não. Mas ajudo-te a perceber a matéria."
+   "texto": "Fazer por ti, não. Mas ajudo-te a perceber a matéria.",
+   "emoji": "no-entry"
   },
   {
    "quem": "tiago",
@@ -24,23 +26,32 @@
    "quem": "tabi",
    "ecra": "grafico",
    "titulo": "Passo 2: pede explicações",
-   "texto": "Copiar não te ensina nada. Pede-me: explica-me isto de forma simples."
+   "texto": "Copiar não te ensina nada. Pede-me: explica-me isto de forma simples.",
+   "emoji": "speech-balloon",
+   "destaque": [
+    "simples"
+   ]
   },
   {
    "quem": "tabi",
    "titulo": "Passo 3: testa-te",
-   "texto": "Depois pede-me três perguntas, para veres se percebeste mesmo."
+   "texto": "Depois pede-me três perguntas, para veres se percebeste mesmo.",
+   "emoji": "red-question-mark",
+   "destaque": [
+    "perguntas"
+   ]
   },
   {
    "quem": "tiago",
-   "titulo": "Afinal…",
-   "texto": "Afinal até percebi. Mas não contes a ninguém!"
+   "texto": "Afinal até percebi. Mas não contes a ninguém!",
+   "gesto": "festa"
   },
   {
    "quem": "tabi",
    "ecra": "check",
    "titulo": "A IA explica. Tu aprendes.",
-   "texto": "O trabalho é teu. Eu só explico."
+   "texto": "O trabalho é teu. Eu só explico.",
+   "emoji": "graduation-cap"
   }
  ],
  "fim": {
@@ -51,5 +62,6 @@
  "short": {
   "title": "IA nos trabalhos de casa: ajuda ou batota?",
   "text": "O Tabi não faz o TPC por ti, mas ensina-te a aprender com a IA, em 3 passos.\n\n#inteligenciaartificial #IA #escola"
- }
+ },
+ "cenario": "escritorio"
 }

@@ -7,30 +7,45 @@
    "quem": "rosa",
    "esq": "rosa",
    "titulo": "Fatura confusa?",
-   "texto": "Esta fatura da luz tem tantos números… não percebo nada!"
+   "texto": "Esta fatura da luz tem tantos números… não percebo nada!",
+   "emoji": "page-facing-up"
   },
   {
    "quem": "tabi",
    "dir": "tabi",
    "ecra": "onda",
    "titulo": "Passo 1: protege os dados",
-   "texto": "Antes de ma mostrares, tapa o número de contribuinte e a morada."
+   "texto": "Antes de ma mostrares, tapa o número de contribuinte e a morada.",
+   "emoji": "locked-with-key",
+   "destaque": [
+    "contribuinte",
+    "morada"
+   ]
   },
   {
    "quem": "tabi",
    "ecra": "grafico",
    "titulo": "Passo 2: pede simples",
-   "texto": "Depois pergunta: explica-me esta fatura em palavras simples."
+   "texto": "Depois pergunta: explica-me esta fatura em palavras simples.",
+   "emoji": "speech-balloon",
+   "destaque": [
+    "simples"
+   ]
   },
   {
    "quem": "rosa",
-   "texto": "Ah! Então a potência contratada é isto? Afinal é fácil!"
+   "texto": "Ah! Então a potência contratada é isto? Afinal é fácil!",
+   "gesto": "festa"
   },
   {
    "quem": "tabi",
    "ecra": "telefone",
    "titulo": "Passo 3: confirma",
-   "texto": "Se algo parecer errado, liga ao teu fornecedor. Eu posso enganar-me."
+   "texto": "Se algo parecer errado, liga ao teu fornecedor. Eu posso enganar-me.",
+   "emoji": "telephone-receiver",
+   "destaque": [
+    "fornecedor"
+   ]
   },
   {
    "quem": "rosa",
@@ -40,7 +55,8 @@
    "quem": "tabi",
    "ecra": "check",
    "titulo": "A IA explica. Tu confirmas.",
-   "texto": "Combinado, Rosa! Uma coisa de cada vez."
+   "texto": "Combinado, Rosa! Uma coisa de cada vez.",
+   "emoji": "check-mark-button"
   }
  ],
  "fim": {
@@ -51,5 +67,6 @@
  "short": {
   "title": "Fatura da luz confusa? A IA explica em palavras simples",
   "text": "A avó Rosa não percebia a fatura da luz. O Tabi mostra como pedir ajuda à IA, sem partilhar dados pessoais.\n\n#inteligenciaartificial #IA #faturas"
- }
+ },
+ "cenario": "cozinha"
 }

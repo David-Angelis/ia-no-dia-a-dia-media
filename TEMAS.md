@@ -7,9 +7,9 @@
 | 2026-12-09 | 6 pistas para detetar uma imagem feita por IA | Burla da voz clonada: como te protegeres |
 | 2026-12-10 | 5 coisas que nunca deves partilhar com uma IA | Organizar a semana com a IA |
 | 2026-12-11 | 5 formas de a IA te poupar horas no trabalho | Resumir um documento longo em 30 segundos |
-| 2026-12-12 | Jantar com o que já tens: receitas com a IA | IA nos trabalhos de casa: ajuda ou batota? (Tiago) |
+| 2026-12-12 | Jantar com o que já tens: receitas com a IA | IA nos trabalhos de casa: ajuda ou batota? (Tiago, 1.º Reel em 3D) |
 | 2026-12-13 | Natal sem stress: 5 formas de a IA ajudar nas festas | Teaser História da IA, Ep. 1 (Turing) |
-| 2026-12-14 | Antes de confiar na IA: 5 perguntas | Fatura da luz confusa? A IA explica (Rosa) |
+| 2026-12-14 | Antes de confiar na IA: 5 perguntas | Fatura da luz confusa? A IA explica (Rosa, 3D) |
 
 ## Publicados manualmente (pasta manual/)
 

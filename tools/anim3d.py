@@ -1,0 +1,160 @@
+"""Reel animado em 3D (personagens em blocos), 1080x1920, 30 fps. Le o MESMO cena.json que tools/anim.py.
+
+Uso: python3 tools/anim3d.py <pasta>/cena.json [stills]   -> <pasta>/reel.mp4 (ou /tmp/anim3d_stills/*.jpg)
+
+Requer: Node + Playwright (Chromium) e three.js: `cd tools/anim3d && npm install` (feito automaticamente se faltar).
+
+Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
+  "header", "music", "velocidade", "fim": {"titulo", "cta", "fonte"}
+  "cenario": "sala" (defeito) | "cozinha" | "escritorio"
+  falas[]: "quem", "texto", "esq", "dir", "telefone", "chamada" (como em anim.py; esq/dir/telefone passam as falas seguintes)
+           "titulo": quando uma fala TRAZ um titulo, aparece um cartao lima no topo durante essa fala (o gancho da 1.a fala
+                     e os «Passo 1: ...» do Tabi). Titulos herdados nao repetem o cartao.
+           "emoji": icone do cartao (nome de tools/emoji.py); por defeito escolhido automaticamente.
+           "gesto": "fala" | "explica" | "aponta" | "festa" | "susto" (por defeito: Tabi explica, ou aponta nos «Passo/Pista»;
+                    as outras personagens gesticulam com um braco).
+           "destaque": lista de palavras a pintar de lima na legenda (alem dos numeros e das palavras do cartao).
+Personagens: tabi, rosa, tiago, ana, burlao. Uma personagem nova num lado entra a saltar; a que sai desliza para fora.
+O 1.o quadro ja mostra o cartao da 1.a fala e a 1.a palavra (gancho). Planos de camara automaticos: um por fala (falas longas tem dois), plano geral nas «festas» e no fim.
+"""
+import functools, http.server, json, os, re, shutil, subprocess, sys, threading
+import numpy as np, wave
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import anim, emoji, music, voz
+
+FPS = 30
+AQUI = os.path.dirname(os.path.abspath(__file__))
+DIR3D = os.path.join(AQUI, "anim3d")
+WORK = "/tmp/anim3d_work"
+X = {"esq": -1.15, "dir": 1.15}
+PARAGEM = {"para", "com", "uma", "que", "não", "nao", "dos", "das", "aos", "num", "numa", "teu", "tua", "isto", "isso", "mais", "como", "pelo", "pela"}
+
+
+def preparar_node():
+    if not os.path.exists(os.path.join(DIR3D, "node_modules", "three", "build", "three.module.js")):
+        subprocess.run(["npm", "install", "--silent"], cwd=DIR3D, check=True)
+
+
+def limpar(p):
+    return re.sub(r"[^\wÀ-ÿ%€]", "", p).lower()
+
+
+def linha_temporal(spec):
+    vel = spec.get("velocidade", 1.12)
+    header = spec.get("header", "IA NO DIA A DIA")
+    burla = "BURLA" in header.upper()
+    estado = {"esq": None, "dir": None, "telefone": []}
+    segs, audios, t = [], [], 0.15
+    for i, fl in enumerate(spec["falas"]):
+        mudou = segs and any(l in fl and fl[l] != estado[l] for l in ("esq", "dir"))
+        if mudou: t += 0.55  # tempo para a personagem nova entrar
+        for k in estado:
+            if k in fl: estado[k] = fl[k]
+        q = fl["quem"]
+        a = anim.gerar_voz(q, fl["texto"], anim.VEL.get(q, vel))
+        d = len(a) / 44100
+        texto = voz.legenda(fl["texto"])
+        card = None
+        if fl.get("titulo"):
+            em = fl.get("emoji") or (("shield" if q == "tabi" else "warning") if burla else ("light-bulb" if q == "tabi" else "red-question-mark"))
+            if q == "tabi" and fl.get("ecra") == "check": em = fl.get("emoji") or "check-mark-button"
+            card = {"titulo": fl["titulo"], "emoji": emoji.svg(em, 120)}
+        gesto = fl.get("gesto") or (("aponta" if re.match(r"(Passo|Pista|Dica|Regra)", fl.get("titulo") or "") else "explica") if q == "tabi" else "fala")
+        chave = {limpar(p) for p in (fl.get("titulo") or "").split() if len(limpar(p)) >= 4 and limpar(p) not in PARAGEM}
+        chave |= {limpar(p) for p in fl.get("destaque", [])}
+        ws = texto.split()
+        tot = sum(len(w) + 2 for w in ws); acc = t + 0.05; words = []
+        for w in ws:
+            dd = (d - 0.1) * (len(w) + 2) / tot
+            lw = limpar(w)
+            words.append({"w": w, "t0": acc, "t1": acc + dd, "hl": bool(re.search(r"\d", w)) or lw in chave or lw == "ia"})
+            acc += dd
+        if i == 0 and words: words[0]["t0"] = 0  # gancho visivel logo no 1.o quadro
+        segs.append({"quem": q, "t0": t, "t1": t + d, "env": anim.envelope(a).tolist(), "words": words, "card": card,
+                     "gesto": gesto, "telefone": list(estado["telefone"]), "chamada": fl.get("chamada") if isinstance(fl.get("chamada"), str) else ("CHAMADA" if fl.get("chamada") else None),
+                     "esq": estado["esq"], "dir": estado["dir"]})
+        audios.append((t, a))
+        t += d + 0.3
+    total = t + 2.2
+    # presencas (quem esta em cada lado e quando)
+    pres = []
+    for lado in ("esq", "dir"):
+        cur = None
+        for i, s in enumerate(segs):
+            if s[lado] != (cur and cur["nome"]):
+                if cur: cur["t1"] = s["t0"] - 0.55
+                cur = {"nome": s[lado], "x": X[lado], "t0": 0 if i == 0 else s["t0"]} if s[lado] else None
+                if cur: pres.append(cur)
+        if cur: cur["t1"] = total + 5
+    # planos de camara
+    planos, conta = [], {}
+    for i, s in enumerate(segs):
+        x = X["esq"] if s["quem"] == s["esq"] else X["dir"]
+        ini = 0 if i == 0 else s["t0"] - 0.3
+        fim = segs[i + 1]["t0"] - 0.3 if i + 1 < len(segs) else s["t1"] + 0.1
+        if s["gesto"] == "festa":
+            seq = ["W"]
+        else:
+            n = conta.get(s["quem"], 0); conta[s["quem"]] = n + 1
+            alt = ("A", "O") if s["quem"] == "tabi" else ("A", "B")
+            seq = [alt[n % 2]] if fim - ini < 3.8 else [alt[n % 2], alt[(n + 1) % 2]]
+        passo = (fim - ini) / len(seq)
+        for j, tp in enumerate(seq):
+            planos.append({"t0": ini + j * passo, "t1": ini + (j + 1) * passo, "tipo": tp, "x": x})
+    planos.append({"t0": segs[-1]["t1"] + 0.1, "t1": total, "tipo": "W", "x": 0})
+    elenco = sorted({p["nome"] for p in pres})
+    tl = {"dur": total, "header": header, "cenario": spec.get("cenario", "sala"), "fim": spec["fim"], "segs": segs,
+          "presencas": pres, "planos": planos, "elenco": elenco}
+    return tl, audios
+
+
+def servidor(pasta):
+    class H(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=pasta))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv
+
+
+def main(path, modo="render"):
+    spec = json.load(open(path)); pasta = os.path.dirname(os.path.abspath(path))
+    preparar_node()
+    tl, audios = linha_temporal(spec)
+    shutil.rmtree(f"{WORK}/web", ignore_errors=True); os.makedirs(f"{WORK}/web")
+    shutil.copy(os.path.join(DIR3D, "cena.html"), f"{WORK}/web/index.html")
+    shutil.copy(os.path.join(DIR3D, "node_modules", "three", "build", "three.module.js"), f"{WORK}/web/")
+    shutil.copy(os.path.join(AQUI, "fonts", "Sora-800.ttf"), f"{WORK}/web/")
+    json.dump(tl, open(f"{WORK}/web/tl.json", "w"), ensure_ascii=False)
+    if modo == "stills":
+        ts = [max(0.05, (s["t0"] + s["t1"]) / 2) for s in tl["segs"]] + [tl["dur"] - 0.5]
+        out = "/tmp/anim3d_stills"
+    else:
+        ts = [i / FPS for i in range(int(tl["dur"] * FPS))]
+        out = f"{WORK}/fr"
+    shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
+    json.dump(ts, open(f"{WORK}/tempos.json", "w"))
+    srv = servidor(f"{WORK}/web")
+    try:
+        subprocess.run(["node", os.path.join(DIR3D, "render.js"), f"http://127.0.0.1:{srv.server_address[1]}/index.html", out, f"{WORK}/tempos.json"],
+                       check=True, cwd=DIR3D)
+    finally:
+        srv.shutdown()
+    if modo == "stills":
+        print("stills:", len(ts), "duracao", round(tl["dur"], 1), "->", out); return
+    sr = 44100; mix = np.zeros(int(tl["dur"] * sr), np.float32)
+    for t0, a in audios:
+        i = int(t0 * sr); mix[i:i + len(a)] += a[: len(mix) - i]
+    with wave.open(f"{WORK}/voz.wav", "w") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
+    music.make(tl["dur"], f"{WORK}/m.wav", spec.get("music", 0))
+    dest = os.path.join(pasta, "reel.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{out}/%05d.jpg", "-i", f"{WORK}/voz.wav", "-i", f"{WORK}/m.wav",
+                    "-filter_complex", "[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", dest], check=True)
+    print("ok", dest, round(tl["dur"], 1), "s")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "render")
