@@ -1,0 +1,90 @@
+{
+ "versao": 3,
+ "tema": "dia",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no dia a dia",
+   "title": "Jantar com o que [já tens]",
+   "sub": "A IA transforma o que há no frigorífico em receitas.",
+   "ilustra": [
+    "fork-and-knife-with-plate",
+    "sparkles",
+    "shopping-cart"
+   ],
+   "tabi_diz": "Diz-me o que tens. Eu invento o jantar!",
+   "ecra": "onda"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Faz a [lista]",
+   "body": "Escreve o que há no frigorífico e na despensa. Sem cerimónias.",
+   "chat": [
+    [
+     "eu",
+     "Tenho 3 ovos, meia courgette, arroz e queijo."
+    ],
+    [
+     "ia",
+     "Dá para um [arroz de forno com courgette]. Queres os passos?"
+    ]
+   ]
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Dá as [regras]",
+   "body": "Tempo, pessoas e utensílios: «30 minutos, 2 pessoas, só frigideira».",
+   "emoji": "stopwatch",
+   "etiqueta": "Restrições",
+   "legenda": "30 min · 2 pessoas"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Pede [3 opções]",
+   "body": "Escolhe a que te apetece e pede os passos, um de cada vez.",
+   "comparar": {
+    "mau": "«Dá-me uma receita.»",
+    "bom": "«Dá-me 3 ideias rápidas com isto.»"
+   }
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "A [lista] de compras",
+   "body": "Pede a ementa da semana e a lista do que falta, por secções.",
+   "emoji": "shopping-cart",
+   "etiqueta": "Bónus",
+   "legenda": "Ementa + lista"
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Alergias? [Confirma]",
+   "body": "A IA pode enganar-se. Verifica rótulos, validade e tempos de cozedura.",
+   "emoji": "warning",
+   "etiqueta": "Atenção",
+   "legenda": "Rótulos e validade"
+  },
+  {
+   "kind": "end",
+   "kicker": "Menos desperdício",
+   "title": "Frigorífico quase [vazio]? Há jantar.",
+   "body": "Diz o que tens, dá as regras e pede opções. A decisão final é sempre tua.",
+   "cta1": "Guarda para o próximo jantar e envia a quem cozinha lá em casa.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "Jantar com o que já tens: a IA transforma o que há no frigorífico em receitas.",
+  "1: Faz a lista do que tens no frigorífico e na despensa.",
+  "2: Dá as regras: tempo, número de pessoas e utensílios.",
+  "3: Pede 3 opções em vez de uma só receita.",
+  "4: Bónus: pede a ementa da semana e a lista de compras.",
+  "5: Alergias? Confirma rótulos, validade e tempos de cozedura.",
+  "Frigorífico quase vazio? Há jantar. Guarda e envia a quem cozinha lá em casa."
+ ],
+ "caption": "Receitas com o que tens no frigorífico: a IA ajuda-te a inventar o jantar 🍳\n\n1. Diz o que tens\n2. Dá as regras (tempo, pessoas, utensílios)\n3. Pede 3 opções\n4. Bónus: ementa da semana + lista de compras\n\nAlergias ou dúvidas? Confirma sempre rótulos, validade e tempos de cozedura: a IA pode enganar-se.\n\nQual foi a receita mais improvável que já te saiu?\n📩 Envia a quem cozinha lá em casa.\n\n#inteligenciaartificial #IA #receitas #desperdiciozero #portugal"
+}

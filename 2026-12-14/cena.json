@@ -1,0 +1,55 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 2,
+ "velocidade": 1.12,
+ "falas": [
+  {
+   "quem": "rosa",
+   "esq": "rosa",
+   "titulo": "Fatura confusa?",
+   "texto": "Esta fatura da luz tem tantos números… não percebo nada!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "Passo 1: protege os dados",
+   "texto": "Antes de ma mostrares, tapa o número de contribuinte e a morada."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "titulo": "Passo 2: pede simples",
+   "texto": "Depois pergunta: explica-me esta fatura em palavras simples."
+  },
+  {
+   "quem": "rosa",
+   "texto": "Ah! Então a potência contratada é isto? Afinal é fácil!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "telefone",
+   "titulo": "Passo 3: confirma",
+   "texto": "Se algo parecer errado, liga ao teu fornecedor. Eu posso enganar-me."
+  },
+  {
+   "quem": "rosa",
+   "texto": "Vou ligar já. E a seguir explicas-me o telemóvel novo?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "A IA explica. Tu confirmas.",
+   "texto": "Combinado, Rosa! Uma coisa de cada vez."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto aos teus pais e avós.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Fatura da luz confusa? A IA explica-ta em palavras simples 💡\n\n1. Tapa os dados pessoais (número de contribuinte, morada, código de cliente)\n2. Pede: «explica-me esta fatura em palavras simples»\n3. Se algo parecer errado, confirma com o teu fornecedor\n\nA IA pode enganar-se: a informação que conta é a do fornecedor.\n\nQue conta te dá mais dores de cabeça?\n📩 Envia aos teus pais e avós.\n\n#inteligenciaartificial #IA #faturas #literaciadigital #portugal",
+ "short": {
+  "title": "Fatura da luz confusa? A IA explica em palavras simples",
+  "text": "A avó Rosa não percebia a fatura da luz. O Tabi mostra como pedir ajuda à IA, sem partilhar dados pessoais.\n\n#inteligenciaartificial #IA #faturas"
+ }
+}
