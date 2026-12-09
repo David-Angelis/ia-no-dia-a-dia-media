@@ -3,15 +3,20 @@
   {
    "kind": "cover",
    "kicker": "IA no dia a dia",
-   "title": "Cuidado com o que contas à IA.",
+   "title": "Cuidado com o que [contas] à IA.",
    "sub": "5 coisas que [nunca] deves partilhar.",
    "tabi_diz": "Há coisas que não me deves contar!",
-   "ecra": "alerta"
+   "ecra": "alerta",
+   "ilustra": [
+    "locked-with-key",
+    "speech-balloon",
+    "warning"
+   ]
   },
   {
    "kind": "tip",
    "num": "01",
-   "title": "Palavras-passe e códigos",
+   "title": "[Palavras-passe] e códigos",
    "body": "Nenhum assistente de IA precisa deles. Nunca.",
    "chat": [
     [
@@ -27,39 +32,43 @@
   {
    "kind": "tip",
    "num": "02",
-   "title": "Dados bancários",
+   "title": "Dados [bancários]",
    "body": "IBAN, números de cartão, códigos de acesso ao banco.",
-   "icone": "dinheiro",
-   "etiqueta": "Nunca partilhes"
+   "emoji": "credit-card",
+   "etiqueta": "Nunca partilhes",
+   "legenda": "IBAN, cartões, códigos"
   },
   {
    "kind": "tip",
    "num": "03",
-   "title": "Documentos de identificação",
+   "title": "Documentos de [identificação]",
    "body": "Cartão de Cidadão, NIF, passaporte, número da Segurança Social.",
-   "icone": "documento",
-   "etiqueta": "Nunca partilhes"
+   "emoji": "identification-card",
+   "etiqueta": "Nunca partilhes",
+   "legenda": "CC, NIF, passaporte"
   },
   {
    "kind": "tip",
    "num": "04",
-   "title": "Dados de outras pessoas",
+   "title": "Dados de [outras] pessoas",
    "body": "Saúde, moradas ou contactos de familiares, clientes ou colegas.",
-   "icone": "familia",
-   "etiqueta": "Nunca partilhes"
+   "emoji": "busts-in-silhouette",
+   "etiqueta": "Nunca partilhes",
+   "legenda": "Família, clientes, colegas"
   },
   {
    "kind": "tip",
    "num": "05",
-   "title": "Segredos da empresa",
+   "title": "Segredos da [empresa]",
    "body": "Contratos, dados de clientes ou estratégias internas, a não ser que a tua empresa o autorize.",
-   "icone": "escudo",
-   "etiqueta": "Nunca partilhes"
+   "emoji": "briefcase",
+   "etiqueta": "Nunca partilhes",
+   "legenda": "Só com autorização"
   },
   {
    "kind": "end",
    "kicker": "Regra simples",
-   "title": "Se não o dirias a um desconhecido, não o escrevas.",
+   "title": "Se não o dirias a um desconhecido, [não o escrevas].",
    "body": "Vê as definições de privacidade da tua IA: algumas usam as conversas para treino e deixam-te desativar isso.",
    "cta1": "Guarda este post e partilha com quem usa IA todos os dias.",
    "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
@@ -75,6 +84,6 @@
   "Regra simples: se não o dirias a um desconhecido, não o escrevas."
  ],
  "caption": "A IA é útil, mas não é um cofre.\n\nNunca partilhes: palavras-passe, dados bancários, documentos de identificação, dados de outras pessoas e informação confidencial da empresa.\n\nRegra simples: se não o dirias a um desconhecido, não o escrevas.\n\nE vai às definições de privacidade da tua IA: muitas deixam-te impedir que as conversas sejam usadas para treino.\n\n#inteligenciaartificial #IA #dicasIA #literaciadigital #tecnologia #portugal #privacidade #seguranca",
- "versao": 2,
+ "versao": 3,
  "tema": "dia"
 }
