@@ -1,14 +1,77 @@
 {
  "tema": "trabalho",
  "slides": [
-  {"kind": "cover", "kicker": "IA no trabalho", "title": "5 prompts para despachar os emails", "sub": "Copia, cola e [adapta ao teu caso]."},
-  {"kind": "prompt", "num": "01", "title": "Responder a um email difícil", "prompt": "Ajuda-me a responder a este email de forma educada e firme. Quero recusar o pedido e propor uma alternativa: [cola o email]", "body": "Para quando não sabes como dizer «não» sem criar mal-estar."},
-  {"kind": "prompt", "num": "02", "title": "Resumir uma troca longa", "prompt": "Resume esta troca de emails em 5 pontos e diz-me o que ficou por decidir: [cola os emails]", "body": "Ideal quando voltas de férias ou entras a meio de um assunto."},
-  {"kind": "prompt", "num": "03", "title": "Lembrete sem parecer chato", "prompt": "Escreve um lembrete curto e simpático para um colega que ainda não me enviou [o relatório] pedido [na semana passada].", "body": "Firme, mas sem estragar a relação."},
-  {"kind": "prompt", "num": "04", "title": "Mudar o tom", "prompt": "Reescreve este email num tom mais profissional, sem perder a simpatia: [cola o texto]", "body": "Escreveste com pressa ou irritado? Passa-o por aqui antes de enviar."},
-  {"kind": "prompt", "num": "05", "title": "Preparar a reunião", "prompt": "Com base neste email, sugere 3 perguntas que devo fazer na reunião de amanhã: [cola o email]", "body": "Chegas à reunião com as perguntas certas."},
-  {"kind": "end", "kicker": "Atenção", "title": "Não coles dados sensíveis.", "body": "Nomes de clientes, contratos ou dados pessoais: confirma primeiro as regras da tua empresa sobre o uso de IA.", "cta1": "Guarda para usar amanhã", "cta2": "Envia a um colega que vive no email"}
+  {
+   "kind": "cover",
+   "kicker": "IA no trabalho",
+   "title": "5 prompts para despachar os [emails]",
+   "sub": "Copia, cola e [adapta ao teu caso].",
+   "ilustra": [
+    "e-mail",
+    "laptop",
+    "sparkles"
+   ],
+   "tabi_diz": "Copia, cola e pronto!",
+   "ecra": "check"
+  },
+  {
+   "kind": "prompt",
+   "num": "01",
+   "title": "Responder a um email difícil",
+   "prompt": "Ajuda-me a responder a este email de forma educada e firme. Quero recusar o pedido e propor uma alternativa: [cola o email]",
+   "body": "Para quando não sabes como dizer «não» sem criar mal-estar.",
+   "emoji": "e-mail"
+  },
+  {
+   "kind": "prompt",
+   "num": "02",
+   "title": "Resumir uma troca longa",
+   "prompt": "Resume esta troca de emails em 5 pontos e diz-me o que ficou por decidir: [cola os emails]",
+   "body": "Ideal quando voltas de férias ou entras a meio de um assunto.",
+   "emoji": "spiral-notepad"
+  },
+  {
+   "kind": "prompt",
+   "num": "03",
+   "title": "Lembrete sem parecer chato",
+   "prompt": "Escreve um lembrete curto e simpático para um colega que ainda não me enviou [o relatório] pedido [na semana passada].",
+   "body": "Firme, mas sem estragar a relação.",
+   "emoji": "alarm-clock"
+  },
+  {
+   "kind": "prompt",
+   "num": "04",
+   "title": "Mudar o tom",
+   "prompt": "Reescreve este email num tom mais profissional, sem perder a simpatia: [cola o texto]",
+   "body": "Escreveste com pressa ou irritado? Passa-o por aqui antes de enviar.",
+   "emoji": "speech-balloon"
+  },
+  {
+   "kind": "prompt",
+   "num": "05",
+   "title": "Preparar a reunião",
+   "prompt": "Com base neste email, sugere 3 perguntas que devo fazer na reunião de amanhã: [cola o email]",
+   "body": "Chegas à reunião com as perguntas certas.",
+   "emoji": "calendar"
+  },
+  {
+   "kind": "end",
+   "kicker": "Atenção",
+   "title": "Não coles dados [sensíveis].",
+   "body": "Nomes de clientes, contratos ou dados pessoais: confirma primeiro as regras da tua empresa sobre o uso de IA.",
+   "cta1": "Guarda para usar amanhã",
+   "cta2": "Envia a um colega que vive no email"
+  }
  ],
- "alts": ["IA no trabalho: 5 prompts para despachar os emails.", "Prompt 1: responder a um email difícil.", "Prompt 2: resumir uma troca longa de emails.", "Prompt 3: lembrete simpático a um colega.", "Prompt 4: mudar o tom de um email.", "Prompt 5: preparar perguntas para uma reunião.", "Atenção: não coles dados sensíveis na IA."],
- "caption": ""
+ "alts": [
+  "IA no trabalho: 5 prompts para despachar os emails.",
+  "Prompt 1: responder a um email difícil.",
+  "Prompt 2: resumir uma troca longa de emails.",
+  "Prompt 3: lembrete simpático a um colega.",
+  "Prompt 4: mudar o tom de um email.",
+  "Prompt 5: preparar perguntas para uma reunião.",
+  "Atenção: não coles dados sensíveis na IA."
+ ],
+ "caption": "",
+ "versao": 3
 }

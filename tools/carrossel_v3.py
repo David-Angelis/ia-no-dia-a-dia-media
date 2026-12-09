@@ -145,7 +145,11 @@ def prompt(s, t):
             f'<div style="background:{DARK};border-radius:40px;padding:40px 44px;box-shadow:0 30px 60px rgba(10,20,80,.3)">'
             f'<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px"><span style="font-size:24px;font-weight:800;letter-spacing:3px;color:{ACC}">COPIA ESTE PROMPT</span>{emoji.svg("clipboard", 52)}</div>'
             f'<div style="font-family:Mono,monospace;font-size:38px;line-height:1.45;color:#fff">{p}</div></div>'
-            f'<p class="muted" style="font-size:40px;line-height:1.38;margin:0">{e(s.get("body", ""))}</p></div><div class="seta">→</div>')
+            f'<p class="muted" style="font-size:40px;line-height:1.38;margin:0">{e(s.get("body", ""))}</p></div>'
+            f'<div style="position:absolute;left:72px;bottom:70px;display:flex;align-items:flex-end;gap:20px">{tabi(200, "check")}'
+            f'<div class="glass" style="padding:22px 28px;font-size:30px;font-weight:800;border-radius:32px 32px 32px 8px;margin-bottom:150px">Copia, cola e adapta!</div></div>'
+            f'<div class="sh" style="position:absolute;right:190px;bottom:150px;transform:rotate(10deg)">{emoji.svg(s.get("emoji", "memo"), 230)}</div>'
+            f'<div class="seta">→</div>')
 
 
 def end(s, t):
