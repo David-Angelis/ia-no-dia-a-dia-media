@@ -4,7 +4,9 @@ Estilo C: azul vibrante (#2F5BFF), acento verde-lima (#D7FF3A), fonte Sora (tool
 Uso: python3 tools/carrossel.py <pasta-do-dia>/carrossel.json
 Escreve <pasta-do-dia>/carrossel-1.png ... carrossel-N.png
 
-Versao 2 (ilustrada, usar sempre nos posts novos):
+Versao 3 (atual, usar sempre nos posts novos): "versao": 3 -> ver tools/carrossel_v3.py (degrades, vidro, Fluent Emoji).
+
+Versao 2 (ilustrada, antiga):
   cover: + "tabi_diz": "frase curta do robo Tabi" (opcional) -> Tabi grande na capa com balao
   tip:   + um visual no topo, a escolher:
          "icone": nome de tools/ilustracoes.py (mao, texto, fundo, pele, sombra, lupa, alerta, check, proibido,
@@ -149,7 +151,7 @@ def slide(s, i, n):
              f'<span style="font-size:32px;font-weight:600">{e(s["cta2"])}</span></div>')
     return wrap(frame(inner, i, n))
 
-import ilustracoes, personagens
+import ilustracoes, personagens, carrossel_v3
 
 def tabi_svg(w, ecra="grafico"):
     h = int(w * 380 / 300)
@@ -238,7 +240,7 @@ async def main(path):
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={"width": 1080, "height": 1350})
         for i, s in enumerate(spec["slides"], 1):
-            tmp = f"/tmp/carrossel_{i}.html"; open(tmp, "w").write(slide2(s, i, n) if VERSAO == 2 else slide(s, i, n))
+            tmp = f"/tmp/carrossel_{i}.html"; open(tmp, "w").write(carrossel_v3.pagina(s, i, n, TEMA, FONTS) if VERSAO == 3 else slide2(s, i, n) if VERSAO == 2 else slide(s, i, n))
             await pg.goto("file://" + tmp); await pg.wait_for_timeout(250)
             h = await pg.evaluate("document.body.scrollHeight")
             if h > 1352: print(f"AVISO: slide {i} transborda ({h}px)")
