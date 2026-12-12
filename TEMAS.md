@@ -25,7 +25,6 @@
 |---|---|---|
 | 2026-12-09 | Voz clonada por IA (Reel) | Conteúdo geral de prevenção |
 | 2026-12 | Vídeos falsos de famosos a recomendar investimentos (carrossel) | [CMVM, setembro de 2026 (RTP)](https://www.rtp.pt/noticias/economia/cmvm-alerta-para-aumento-de-fraudes-em-supostos-investimentos-no-mercado-de-capitais_n1762728), [24notícias](https://24noticias.sapo.pt/atualidade/artigos/cmvm-alerta-para-aumento-de-fraudes-associadas-a-falsos-investimentos), [Observador](https://observador.pt/especiais/e-burla-jornalista-da-cnn-usada-em-esquema-que-promove-jogo-financiado-por-ronaldo-videos-estao-cada-vez-mais-perfeitos-e-humanizados/) |
-
 | 2026-12-12 | Ciberataques à Justiça, EPAL e Santa Casa; IA nos ataques (SIS/Artex) e na defesa; alerta SMS estranhos (Reel extra) | [Euronews, 8 dez. 2026](https://pt.euronews.com/2026/12/08/site-do-ministerio-da-justica-portugues-alvo-de-ciberataque), [RTP, 9 dez. 2026](https://www.rtp.pt/noticias/pais/depois-da-justica-a-epal-empresa-do-grupo-aguas-de-portugal-debate-se-com-ataque-informatico_n1784206), [PressNET, 11 dez. 2026 (Santa Casa)](https://pressnet.pt/2026/12/11/santa-casa-confirma-ciberataque-ao-portal-e-a-aplicacao-dos-jogos-santa-casa/), [PressNET/CNCS, 11 dez. 2026](https://pressnet.pt/2026/12/11/cncs-analisa-alegada-venda-de-dados-de-milhoes-de-portugueses-num-forum-de-cibercrime/), [SIS via RTP, 30 nov. 2026](https://www.rtp.pt/noticias/pais/sis-alerta-para-ciberataques-atraves-de-ferramenta-de-ia-artex-em-portugal_n1782617) |
 
 ## Ideias ainda por usar
