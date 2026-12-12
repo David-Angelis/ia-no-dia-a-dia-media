@@ -46,3 +46,9 @@
 | Data | Tema |
 |---|---|
 | 2026-12-11 | 5 formas de a IA poupar horas no trabalho (visão geral) |
+
+## Seguidores Instagram (registo semanal)
+
+| Data | Seguidores |
+|---|---|
+| 2026-12-12 | 15 |
