@@ -1,0 +1,94 @@
+{
+ "header": "CIBERSEGURANÇA · IA",
+ "cenario": "sala",
+ "music": 3,
+ "velocidade": 1.12,
+ "falas": [
+  {
+   "quem": "rosa",
+   "esq": "rosa",
+   "titulo": "Ciberataques em Portugal",
+   "emoji": "warning",
+   "texto": "Tabi! Atacaram a Justiça, a [[Épal|EPAL]] e a Santa Casa numa semana!",
+   "destaque": [
+    "Justiça",
+    "EPAL",
+    "Santa"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "titulo": "A IA acelera os ataques",
+   "emoji": "robot",
+   "texto": "É verdade. Já há ferramentas de IA que procuram falhas sozinhas.",
+   "destaque": [
+    "falhas",
+    "sozinhas"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "gesto": "susto",
+   "texto": "Então a IA está do lado dos piratas?!",
+   "destaque": [
+    "piratas"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "A IA também defende",
+   "emoji": "shield",
+   "texto": "Não só! A IA também ajuda os especialistas a detetar ataques mais depressa.",
+   "destaque": [
+    "detetar",
+    "depressa"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Passo 1: desconfia dos SMS",
+   "emoji": "mobile-phone-with-arrow",
+   "texto": "Nos próximos dias, desconfia de SMS estranhos a pedir dados, códigos ou pagamentos.",
+   "destaque": [
+    "SMS",
+    "estranhos",
+    "códigos",
+    "pagamentos"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Passo 2: pergunta à IA",
+   "emoji": "magnifying-glass-tilted-left",
+   "texto": "Mensagem estranha? Pergunta à IA se parece burla. Sem dados pessoais.",
+   "destaque": [
+    "burla"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Passo 3: atualiza tudo",
+   "emoji": "mobile-phone",
+   "texto": "E atualiza o telemóvel e as aplicações. Fechas a porta aos ataques.",
+   "destaque": [
+    "atualiza"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "gesto": "festa",
+   "texto": "Vou desconfiar dos SMS! E perguntar-te antes de clicar em links!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto à tua família.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "SIS, CNCS, RTP e Euronews, dez. 2026"
+ },
+ "caption": "Ciberataques em Portugal: Justiça, EPAL e Santa Casa atacados numa semana. E agora? 🔐\n\nA IA está dos dois lados:\n⚠️ já há ferramentas de IA que procuram falhas sozinhas (alerta do SIS)\n🛡️ mas a IA também ajuda os especialistas a detetar ataques mais depressa\n\nO que podes fazer já:\n1. Nos próximos dias, desconfia de SMS, emails e chamadas estranhas a pedir dados, códigos ou pagamentos\n2. Na dúvida, pergunta à IA se a mensagem parece burla (sem colar dados pessoais) e confirma sempre pelo contacto oficial\n3. Atualiza o telemóvel e as aplicações\n\nJá recebeste alguma mensagem estranha esta semana?\n📩 Envia à tua família, sobretudo a quem recebe muitos SMS.\n\nFontes: Euronews (8 dez.), RTP (9 dez.), PressNET/CNCS (11 dez.), SIS via RTP (30 nov.).\n\n#inteligenciaartificial #IA #ciberseguranca #burla #portugal",
+ "short": {
+  "title": "Ciberataques em Portugal: a IA ataca, mas também defende",
+  "text": "Justiça, EPAL e Santa Casa atacados numa semana. O Tabi explica o papel da IA e o que fazer contra SMS estranhos.\n\n#inteligenciaartificial #ciberseguranca #IA"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 1,
+ "velocidade": 1.12,
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "titulo": "TPC para amanhã",
+   "texto": "Tabi, faz-me o trabalho de História. É para amanhã!",
+   "emoji": "books"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "Passo 1: não copies",
+   "texto": "Fazer por ti, não. Mas ajudo-te a perceber a matéria.",
+   "emoji": "no-entry"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Ah, vá lá… ninguém vai notar!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "titulo": "Passo 2: pede explicações",
+   "texto": "Copiar não te ensina nada. Pede-me: explica-me isto de forma simples.",
+   "emoji": "speech-balloon",
+   "destaque": [
+    "simples"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Passo 3: testa-te",
+   "texto": "Depois pede-me três perguntas, para veres se percebeste mesmo.",
+   "emoji": "red-question-mark",
+   "destaque": [
+    "perguntas"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "texto": "Afinal até percebi. Mas não contes a ninguém!",
+   "gesto": "festa"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "A IA explica. Tu aprendes.",
+   "texto": "O trabalho é teu. Eu só explico.",
+   "emoji": "graduation-cap"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a pais com filhos na escola.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "IA nos trabalhos de casa: ajuda ou batota? 📚\n\nO Tabi não faz o TPC pelo Tiago, mas mostra como usar a IA para aprender:\n1. Não copies a resposta\n2. Pede explicações simples\n3. Pede perguntas para te testares\n\nE lá em casa, a IA entra nos trabalhos de casa?\n📩 Envia a pais com filhos na escola.\n\n#inteligenciaartificial #IA #educacao #escola #portugal",
+ "short": {
+  "title": "IA nos trabalhos de casa: ajuda ou batota?",
+  "text": "O Tabi não faz o TPC por ti, mas ensina-te a aprender com a IA, em 3 passos.\n\n#inteligenciaartificial #IA #escola"
+ },
+ "cenario": "escritorio"
+}

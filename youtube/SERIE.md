@@ -13,7 +13,7 @@ Marcar com `[[...]]` os trechos a ler devagar (nomes estrangeiros, títulos de o
 Formato conversa (todos os episódios; obrigatório para os episódios novos): o robô Tabi conta a história ao Tiago, com painel ilustrado e balões; abre com uma cena, faz uma pergunta no início e responde-lhe no fim. Gerar com `python3 tools/episodio_anim.py youtube/epNN-tema/episodio.json` (ver formato no topo do ficheiro).
 
 Regras: factos históricos verificáveis (datas, nomes, obras), sem citações inventadas; descrição YouTube com
-«Voz sintética» e «Conteúdo criado com a ajuda de IA»; cada episódio termina com o anúncio do seguinte.
+«Voz sintética» e «Conteúdo criado com a ajuda de IA»; cada episódio termina com o anúncio do seguinte. Na última fala, o Tabi pede: «Se gostaste, deixa um gosto, subscreve o canal e ativa o sino.»
 
 | Ep. | Tema | Estado | Data de publicação |
 |---|---|---|---|

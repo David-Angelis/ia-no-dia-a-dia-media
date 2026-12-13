@@ -1,0 +1,90 @@
+{
+ "versao": 3,
+ "tema": "dia",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no dia a dia",
+   "title": "Natal sem [stress]",
+   "sub": "5 formas de a IA te ajudar a organizar as festas.",
+   "ilustra": [
+    "package",
+    "party-popper",
+    "spiral-calendar"
+   ],
+   "tabi_diz": "Eu faço a lista. Tu fazes as rabanadas!",
+   "ecra": "onda"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Ideias de [prendas]",
+   "body": "Descreve a pessoa e o orçamento. Pede ideias fora do óbvio.",
+   "chat": [
+    [
+     "eu",
+     "Prenda até 20 € para o meu sogro, que adora pesca."
+    ],
+    [
+     "ia",
+     "Aqui vão [5 ideias até 20 €], do prático ao divertido."
+    ]
+   ]
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "A [ementa] da consoada",
+   "body": "Diz quantos são e o que não pode faltar. Pede também a lista de compras.",
+   "emoji": "fork-and-knife-with-plate",
+   "etiqueta": "Consoada",
+   "legenda": "Ementa + compras"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Mensagens com [carinho]",
+   "body": "Pede um rascunho e junta uma memória vossa. Fica pessoal.",
+   "comparar": {
+    "mau": "A mesma mensagem copiada para todos.",
+    "bom": "Rascunho da IA + uma memória tua."
+   }
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "O [orçamento] das festas",
+   "body": "Pede uma tabela simples: prendas, jantares e viagens, com um limite.",
+   "emoji": "euro-banknote",
+   "etiqueta": "Contas",
+   "legenda": "Uma tabela simples"
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "A [agenda] das visitas",
+   "body": "Jantares, visitas, quem leva o quê. A IA arruma tudo num plano.",
+   "emoji": "spiral-calendar",
+   "etiqueta": "Planeamento",
+   "legenda": "Quem leva o quê"
+  },
+  {
+   "kind": "end",
+   "kicker": "Boas festas",
+   "title": "Menos stress, mais [tempo] juntos.",
+   "body": "Nas compras online, desconfia de preços bons demais e prefere lojas que conheces.",
+   "cta1": "Guarda para dezembro e envia a quem organiza o Natal lá em casa.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "Natal sem stress: 5 formas de a IA te ajudar a organizar as festas.",
+  "1: Ideias de prendas: descreve a pessoa e o orçamento.",
+  "2: A ementa da consoada e a lista de compras.",
+  "3: Mensagens de boas festas: rascunho da IA mais uma memória tua.",
+  "4: O orçamento das festas numa tabela simples.",
+  "5: A agenda das visitas e jantares: quem leva o quê.",
+  "Menos stress, mais tempo juntos. Desconfia de preços bons demais nas compras online."
+ ],
+ "caption": "Natal sem stress: 5 formas de a IA te ajudar a organizar as festas 🎁\n\n1. Ideias de prendas (com orçamento)\n2. Ementa da consoada + lista de compras\n3. Mensagens de boas festas mais pessoais\n4. Orçamento das festas numa tabela\n5. Agenda de visitas e jantares\n\nNas compras online, desconfia de preços bons demais e prefere lojas que conheces.\n\nQual destas vais experimentar primeiro?\n📩 Envia a quem organiza o Natal lá em casa.\n\n#inteligenciaartificial #IA #natal #organizacao #portugal"
+}
