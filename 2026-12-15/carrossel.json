@@ -1,0 +1,88 @@
+{
+ "versao": 3,
+ "tema": "alerta",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Alerta burla · IA",
+   "title": "Loja de Natal [falsa]?",
+   "sub": "A PSP alerta: há lojas inventadas com imagens de IA.",
+   "ilustra": ["shopping-cart", "warning", "sparkles"],
+   "tabi_diz": "Antes de pagar, confirma!",
+   "ecra": "alerta"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Como [funciona]",
+   "body": "Com IA criam fotos, anúncios e marcas credíveis. Aparecem como anúncios nas redes sociais.",
+   "sms": {"de": "Anúncio patrocinado", "texto": "Última hora! Consola a [metade do preço]. Só hoje, stock limitado!"}
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Preço [bom demais]",
+   "body": "Muito abaixo do mercado e com pressa para pagares: é o isco.",
+   "emoji": "money-bag",
+   "etiqueta": "Sinal 1",
+   "legenda": "Metade do preço? Desconfia."
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Fotos [perfeitas]",
+   "body": "Produtos impecáveis, marca que nunca ouviste e nenhuma foto real de clientes.",
+   "emoji": "framed-picture",
+   "etiqueta": "Sinal 2",
+   "legenda": "Há fotos reais de clientes?"
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Pergunta à [IA]",
+   "body": "A IA ajuda a ver sinais, mas não garante que a loja é verdadeira.",
+   "chat": [
+    ["eu", "Que sinais de burla vês neste anúncio? [cola o texto]"],
+    ["ia", "Preço muito baixo e pressa. [Confirma a loja] antes de pagar."]
+   ]
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Investiga a [loja]",
+   "body": "Pesquisa o nome com a palavra «burla», lê opiniões e confirma contactos e devoluções.",
+   "emoji": "magnifying-glass-tilted-left",
+   "etiqueta": "Confirma",
+   "legenda": "Nome da loja + «burla»"
+  },
+  {
+   "kind": "tip",
+   "num": "06",
+   "title": "O que [fazer]",
+   "body": "Guarda provas e faz queixa à PSP, mesmo que tenhas perdido pouco dinheiro.",
+   "comparar": {
+    "mau": "Pagar logo numa loja que só viste num anúncio.",
+    "bom": "Só pagar depois de confirmar que a loja existe."
+   }
+  },
+  {
+   "kind": "end",
+   "kicker": "Fontes",
+   "title": "Na dúvida, [não pagues].",
+   "body": "PSP, nov. 2026 (via SOL e ZAP): lojas falsas com imagens de IA e conselhos. ESET Portugal, nov. 2026 (via Xá das 5): a IA também pode sugerir lojas falsas.",
+   "cta1": "Guarda e envia a quem faz compras online.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "Alerta burla IA: loja de Natal falsa? A PSP alerta para lojas inventadas com imagens de inteligência artificial.",
+  "Como funciona: com IA criam fotos, anúncios e marcas credíveis. Exemplo de anúncio: consola a metade do preço, só hoje.",
+  "Sinal 1: preço bom demais e pressa para pagar.",
+  "Sinal 2: fotos perfeitas, marca desconhecida e nenhuma foto real de clientes.",
+  "Pergunta à IA que sinais de burla vê no anúncio, mas confirma tu a loja antes de pagar.",
+  "Investiga a loja: pesquisa o nome com a palavra burla, lê opiniões, confirma contactos e devoluções.",
+  "O que fazer: evita pagar logo numa loja vista num anúncio; só paga depois de confirmar. Guarda provas e faz queixa à PSP.",
+  "Fontes: PSP, novembro de 2026, via SOL e ZAP; ESET Portugal, novembro de 2026, via Xá das 5. Na dúvida, não pagues."
+ ],
+ "caption": "Loja de Natal falsa criada com IA? A PSP deixou o alerta 🎁⚠️\n\nHá lojas e marcas inventadas que usam imagens feitas com inteligência artificial e aparecem como anúncios nas redes sociais, com preços muito abaixo do normal.\n\nAntes de pagar:\n1. Desconfia de preços bons demais e de pressa\n2. Procura fotos reais de clientes e opiniões\n3. Pesquisa o nome da loja com a palavra «burla»\n4. Só paga depois de confirmar que a loja existe\n5. Se fores enganado, guarda provas e faz queixa à PSP, mesmo por pouco dinheiro\n\nA IA pode ajudar-te a ver sinais num anúncio, mas não garante que uma loja é verdadeira.\n\nJá viste algum anúncio destes? Conta nos comentários.\n📩 Envia a quem vai fazer as compras de Natal online.\n\nFontes: PSP, novembro de 2026 (via SOL e ZAP); ESET Portugal, novembro de 2026 (via Xá das 5).\n\n#inteligenciaartificial #IA #burlas #comprasonline #portugal"
+}

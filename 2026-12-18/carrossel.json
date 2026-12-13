@@ -1,0 +1,88 @@
+{
+ "versao": 3,
+ "tema": "alerta",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Alerta burla · IA",
+   "title": "Emprego de [sonho] ou burla?",
+   "sub": "Com IA, as ofertas falsas parecem reais.",
+   "ilustra": ["briefcase", "warning", "robot"],
+   "tabi_diz": "Nunca pagues para trabalhar!",
+   "ecra": "alerta"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Como [funciona]",
+   "body": "Com IA criam anúncios, perfis de recrutadores e até entrevistas falsas.",
+   "sms": {"de": "Recrutadora «Sofia»", "texto": "Olá! Vimos o teu perfil. Trabalho a partir de casa, [sem experiência], muito bem pago. Responde já!"}
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Bom [demais]",
+   "body": "Salário alto, sem experiência, para tarefas simples: é o isco clássico.",
+   "emoji": "money-bag",
+   "etiqueta": "Sinal 1",
+   "legenda": "Muito dinheiro, pouco trabalho?"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Só por [WhatsApp]",
+   "body": "Contacto só por WhatsApp, Telegram ou email pessoal, e entrevista só por chat.",
+   "emoji": "mobile-phone",
+   "etiqueta": "Sinal 2",
+   "legenda": "Nenhum canal oficial?"
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Pedem [dinheiro]",
+   "body": "Pagar inscrição, formação ou material para ter a vaga é sinal claro de fraude.",
+   "emoji": "credit-card",
+   "etiqueta": "Sinal 3",
+   "legenda": "Pagar para trabalhar? Não."
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Pergunta à [IA]",
+   "body": "Tira os teus dados antes de colar. A IA ajuda a ver sinais; quem confirma és tu.",
+   "chat": [
+    ["eu", "Que sinais de burla vês nesta oferta de emprego? [cola o texto]"],
+    ["ia", "Salário alto e contacto só por WhatsApp. [Confirma a empresa] no site oficial."]
+   ]
+  },
+  {
+   "kind": "tip",
+   "num": "06",
+   "title": "O que [fazer]",
+   "body": "Se já pagaste ou enviaste dados, fala logo com o teu banco e apresenta queixa.",
+   "comparar": {
+    "mau": "Enviar documentos e pagar a «formação» para garantir a vaga.",
+    "bom": "Confirmar a empresa pelos contactos oficiais antes de tudo."
+   }
+  },
+  {
+   "kind": "end",
+   "kicker": "Fontes",
+   "title": "Nunca [pagues] para trabalhar.",
+   "body": "GNR, nov. 2026 (via Rádio Jornal FM): sinais e conselhos. Adecco Portugal, ago. 2026 (via Human Resources): o papel da IA nas falsas ofertas.",
+   "cta1": "Guarda e envia a quem procura emprego.",
+   "cta2": "Segue @ia.no.dia.a.dia: uma dica de IA por dia."
+  }
+ ],
+ "alts": [
+  "Alerta burla IA: emprego de sonho ou burla? Com IA, as falsas ofertas de emprego parecem reais.",
+  "Como funciona: com IA criam anúncios, perfis de recrutadores e entrevistas falsas. Exemplo de mensagem de uma falsa recrutadora.",
+  "Sinal 1: salário alto, sem experiência, para tarefas simples.",
+  "Sinal 2: contacto só por WhatsApp, Telegram ou email pessoal.",
+  "Sinal 3: pedem dinheiro para inscrição, formação ou material.",
+  "Pergunta à IA que sinais de burla vê na oferta, sem dados pessoais, e confirma tu a empresa.",
+  "O que fazer: evita enviar documentos ou pagar; confirma a empresa pelos contactos oficiais. Se já pagaste, fala com o banco e apresenta queixa.",
+  "Fontes: GNR, novembro de 2026, via Rádio Jornal FM; Adecco Portugal, agosto de 2026, via Human Resources. Nunca pagues para trabalhar."
+ ],
+ "caption": "Oferta de emprego falsa feita com IA: como a reconhecer 💼⚠️\n\nCom inteligência artificial, os burlões criam anúncios, perfis de recrutadores e até entrevistas que parecem verdadeiros. A GNR alertou para o aumento das falsas ofertas de emprego por SMS, WhatsApp e redes sociais.\n\nSinais de alerta:\n1. Salário alto, sem experiência, para tarefas simples\n2. Contacto só por WhatsApp, Telegram ou email pessoal\n3. Pedem dinheiro para inscrição, formação ou material\n4. Pedem documentos ou dados bancários antes de um contrato\n\nO reflexo certo: confirma a empresa pelos contactos oficiais. E nunca pagues para trabalhar.\n\nJá recebeste uma oferta destas?\n📩 Envia a quem anda à procura de emprego ou de um trabalho para as férias.\n\nFontes: GNR, novembro de 2026 (via Rádio Jornal FM); Adecco Portugal, agosto de 2026 (via Human Resources).\n\n#inteligenciaartificial #IA #burlas #emprego #portugal"
+}
