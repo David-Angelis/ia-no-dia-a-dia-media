@@ -1,0 +1,66 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "cenario": "sala",
+ "falas": [
+  {
+   "quem": "burlao",
+   "esq": "tiago",
+   "dir": "burlao",
+   "telefone": ["tiago", "burlao"],
+   "chamada": "MENSAGEM · WHATSAPP",
+   "titulo": "Emprego fácil? Desconfia.",
+   "emoji": "briefcase",
+   "texto": "Trabalho de férias! [[Cem|100]] euros por dia, sem experiência!"
+  },
+  {
+   "quem": "burlao",
+   "texto": "Só pagas a inscrição. Despacha-te!"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Boa! Pago já e compro uma consola!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "telefone": ["tiago"],
+   "ecra": "alerta",
+   "titulo": "Pista 1: pedem dinheiro",
+   "emoji": "credit-card",
+   "texto": "Para, Tiago! Pagar para trabalhar é sinal de burla.",
+   "destaque": ["burla"]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "titulo": "Pista 2: tudo feito com IA",
+   "emoji": "robot",
+   "texto": "Com IA inventam anúncios, recrutadores e até entrevistas.",
+   "destaque": ["anúncios", "recrutadores", "entrevistas"]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "susto",
+   "texto": "Então a recrutadora nem existe?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Confirma no site oficial.",
+   "emoji": "shield",
+   "texto": "Confirma a empresa nos contactos oficiais. E nunca pagues."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a quem procura emprego.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "GNR, novembro de 2026"
+ },
+ "caption": "Oferta de emprego falsa no WhatsApp? Se pedem dinheiro, é burla 💼\n\nO Tiago quase pagava a «inscrição» de um trabalho de férias que não existia. Com IA, os burlões inventam anúncios, recrutadores e até entrevistas.\n\n✅ Pagar para trabalhar = burla\n✅ Confirma a empresa nos contactos oficiais\n✅ Nada de documentos ou dados bancários antes de um contrato\n\nJá te ofereceram um emprego bom demais?\n📩 Envia a quem anda à procura de trabalho para as férias.\n\nFonte: GNR, novembro de 2026.\n\n#inteligenciaartificial #IA #burlas #emprego #portugal",
+ "short": {
+  "title": "Oferta de emprego falsa no WhatsApp? Se pedem dinheiro, é burla",
+  "text": "Com IA, os burlões inventam anúncios e recrutadores. O Tabi mostra os sinais de uma falsa oferta de emprego. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #burlas #emprego"
+ }
+}

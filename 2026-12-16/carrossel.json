@@ -1,0 +1,91 @@
+{
+ "versao": 3,
+ "tema": "dia",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA na escola",
+   "title": "Teste amanhã? [Revê] com a IA",
+   "sub": "Prompts para estudar melhor, sem fazer batota.",
+   "ilustra": ["books", "robot", "graduation-cap"],
+   "tabi_diz": "Eu pergunto, tu respondes!",
+   "ecra": "onda"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Explica [simples]",
+   "body": "Não percebeste a matéria? Pede outra explicação, com exemplos do dia a dia.",
+   "chat": [
+    ["eu", "Explica-me a fotossíntese como se eu tivesse 12 anos."],
+    ["ia", "A planta usa a [luz do sol] para fazer o seu próprio alimento…"]
+   ]
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Faz um [quiz]",
+   "body": "Responde tu primeiro. Depois pede para corrigir e explicar os erros.",
+   "chat": [
+    ["eu", "Faz-me 5 perguntas sobre esta matéria. Uma de cada vez."],
+    ["ia", "Pergunta 1: de que precisa a planta para [fazer fotossíntese]?"]
+   ]
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Usa os teus [resumos]",
+   "body": "Cola os teus apontamentos e pede perguntas só sobre isso. Ficas na matéria certa.",
+   "emoji": "spiral-notepad",
+   "etiqueta": "Prompt",
+   "legenda": "«Faz perguntas sobre isto»"
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Cartões de [memória]",
+   "body": "Pede 10 cartões: pergunta de um lado, resposta do outro. Treina com alguém lá de casa.",
+   "emoji": "bookmark-tabs",
+   "etiqueta": "Flashcards",
+   "legenda": "10 cartões em 1 minuto"
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "[Confirma] no manual",
+   "body": "A IA também se engana. O manual e o professor têm a última palavra.",
+   "comparar": {
+    "mau": "Decorar tudo o que a IA diz.",
+    "bom": "Confirmar no manual ou com o professor."
+   }
+  },
+  {
+   "kind": "tip",
+   "num": "06",
+   "title": "Dica para os [pais]",
+   "body": "Peçam ao vosso filho para vos explicar a matéria. Se consegue explicar, aprendeu.",
+   "emoji": "busts-in-silhouette",
+   "etiqueta": "Pais",
+   "legenda": "«Explica-me o que estudaste»"
+  },
+  {
+   "kind": "end",
+   "kicker": "Regra de ouro",
+   "title": "A IA treina. Tu [aprendes].",
+   "body": "Usa-a para perceber e praticar, nunca para fazer o trabalho por ti. E sem dados pessoais nas conversas.",
+   "cta1": "Guarda para o próximo teste.",
+   "cta2": "Envia à tua turma ou a pais com filhos na escola."
+  }
+ ],
+ "alts": [
+  "IA na escola: teste amanhã? Revê com a IA, sem fazer batota.",
+  "1: Pede uma explicação simples, por exemplo: explica-me a fotossíntese como se eu tivesse 12 anos.",
+  "2: Pede um quiz de 5 perguntas, uma de cada vez, responde tu e pede correção.",
+  "3: Cola os teus resumos e pede perguntas só sobre essa matéria.",
+  "4: Pede 10 cartões de memória, pergunta de um lado e resposta do outro.",
+  "5: Confirma no manual ou com o professor; não decores tudo o que a IA diz.",
+  "6: Dica para os pais: peçam ao vosso filho para explicar a matéria.",
+  "Regra de ouro: a IA treina, tu aprendes. Sem dados pessoais nas conversas."
+ ],
+ "caption": "Como estudar para um teste com a IA (sem batota) 📚\n\n1. Pede uma explicação simples, com exemplos\n2. Pede um quiz: 5 perguntas, uma de cada vez, e responde tu\n3. Cola os teus resumos e pede perguntas só sobre eles\n4. Pede cartões de memória para treinar\n5. Confirma no manual: a IA também se engana\n\nPais: peçam aos vossos filhos para vos explicarem a matéria. Se conseguem explicar, aprenderam.\n\nA IA ajuda a aprender. O trabalho e o teste continuam a ser teus.\n\nQual é a disciplina mais difícil lá em casa?\n📩 Envia à tua turma ou a pais com filhos na escola.\n\n#inteligenciaartificial #IA #escola #estudar #portugal"
+}

@@ -1,0 +1,60 @@
+{
+ "header": "IA NA ESCOLA",
+ "music": 1,
+ "velocidade": 1.12,
+ "cenario": "sala",
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "titulo": "Teste amanhã!",
+   "emoji": "books",
+   "texto": "Teste de Ciências amanhã e não sei nada!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "Passo 1: explica simples",
+   "emoji": "speech-balloon",
+   "texto": "Calma, Tiago. Pede-me: explica-me isto como se tivesse doze anos.",
+   "destaque": ["simples", "doze"]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "titulo": "Passo 2: faz um quiz",
+   "emoji": "red-question-mark",
+   "texto": "Depois pede cinco perguntas, uma de cada vez. Respondes tu.",
+   "destaque": ["perguntas"]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "Acertei quatro em cinco! Sou um génio!"
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Passo 3: vê o manual",
+   "emoji": "open-book",
+   "texto": "Quase! A que falhaste, confirma no manual.",
+   "destaque": ["manual"]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "A IA treina. Tu aprendes.",
+   "emoji": "graduation-cap",
+   "texto": "Assim estudas a sério, sem batota."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a um colega de turma.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Teste amanhã? Como estudar com a IA sem fazer batota 📚\n\nO Tiago não sabia nada de Ciências. O Tabi mostrou-lhe como rever:\n1. Pede uma explicação simples\n2. Pede um quiz, uma pergunta de cada vez, e responde tu\n3. O que falhaste, confirma no manual\n\nA IA treina, tu aprendes.\n\nE tu, como estudas para os testes?\n📩 Envia a um colega de turma ou a pais com filhos na escola.\n\n#inteligenciaartificial #IA #escola #estudar #portugal",
+ "short": {
+  "title": "Como estudar para um teste com a IA (sem batota)?",
+  "text": "Teste amanhã? O Tabi ensina o Tiago a rever com a IA: explicação simples, quiz e confirmar no manual. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #escola #estudar"
+ }
+}

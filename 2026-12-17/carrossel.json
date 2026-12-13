@@ -1,0 +1,73 @@
+{
+ "versao": 3,
+ "tema": "trabalho",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no trabalho",
+   "title": "5 prompts para [reuniões] que rendem",
+   "sub": "Antes, durante e depois. Copia e adapta.",
+   "ilustra": ["calendar", "busts-in-silhouette", "sparkles"],
+   "tabi_diz": "Menos conversa, mais decisões!",
+   "ecra": "check"
+  },
+  {
+   "kind": "prompt",
+   "num": "01",
+   "title": "Preparar a agenda",
+   "prompt": "Cria uma agenda de [30] minutos para uma reunião sobre [tema], com objetivo e tempo para cada ponto.",
+   "body": "Quando és tu a marcar a reunião.",
+   "emoji": "calendar"
+  },
+  {
+   "kind": "prompt",
+   "num": "02",
+   "title": "Tarefas com dono",
+   "prompt": "Destas notas, faz uma tabela: tarefa, responsável e prazo. Assinala o que ficou sem dono: [cola as notas]",
+   "body": "Logo a seguir à reunião, enquanto está fresco.",
+   "emoji": "clipboard"
+  },
+  {
+   "kind": "prompt",
+   "num": "03",
+   "title": "Resumo para quem faltou",
+   "prompt": "Resume estas notas em 5 linhas para um colega que faltou à reunião: [cola as notas]",
+   "body": "Ninguém fica para trás.",
+   "emoji": "spiral-notepad"
+  },
+  {
+   "kind": "prompt",
+   "num": "04",
+   "title": "Email de seguimento",
+   "prompt": "Escreve um email curto a agradecer a reunião e a confirmar as tarefas combinadas: [cola a tabela]",
+   "body": "Envia no próprio dia: fica tudo por escrito.",
+   "emoji": "e-mail"
+  },
+  {
+   "kind": "prompt",
+   "num": "05",
+   "title": "Podia ser um email",
+   "prompt": "Escreve uma resposta simpática a propor tratar [este assunto] por email em vez de reunião.",
+   "body": "Para aquela reunião que podia ser um email.",
+   "emoji": "speech-balloon"
+  },
+  {
+   "kind": "end",
+   "kicker": "Atenção",
+   "title": "Nada de dados [confidenciais].",
+   "body": "Tira nomes de clientes, valores e dados pessoais. Confirma as regras da tua empresa sobre IA e relê antes de enviar.",
+   "cta1": "Guarda para usar amanhã",
+   "cta2": "Envia a um colega que vive em reuniões"
+  }
+ ],
+ "alts": [
+  "IA no trabalho: 5 prompts para reuniões que rendem.",
+  "Prompt 1: preparar a agenda de uma reunião com objetivo e tempos.",
+  "Prompt 2: transformar notas numa tabela de tarefas, responsáveis e prazos.",
+  "Prompt 3: resumo da reunião em 5 linhas para quem faltou.",
+  "Prompt 4: email de seguimento a confirmar as tarefas.",
+  "Prompt 5: propor tratar um assunto por email em vez de reunião.",
+  "Atenção: nada de dados confidenciais na IA; confirma as regras da empresa e relê antes de enviar."
+ ],
+ "caption": "5 prompts para reuniões que rendem (e acabam a horas) 📅\n\n1. Preparar a agenda com objetivo e tempos\n2. Transformar as notas em tarefas com responsável e prazo\n3. Resumo em 5 linhas para quem faltou\n4. Email de seguimento no próprio dia\n5. Propor que a reunião seja… um email\n\n⚠️ Antes de colar notas, tira nomes de clientes, valores e dados pessoais, e confirma as regras da tua empresa sobre IA.\n\nQual destes vais usar primeiro?\n📩 Envia à tua equipa ou a um colega que vive em reuniões.\n\n#inteligenciaartificial #IA #produtividade #reunioes #portugal"
+}

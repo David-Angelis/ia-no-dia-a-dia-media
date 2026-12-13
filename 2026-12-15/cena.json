@@ -1,0 +1,62 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "cenario": "sala",
+ "falas": [
+  {
+   "quem": "burlao",
+   "esq": "ana",
+   "dir": "burlao",
+   "telefone": ["ana", "burlao"],
+   "chamada": "ANÚNCIO · REDES SOCIAIS",
+   "titulo": "Loja de Natal falsa?",
+   "emoji": "shopping-cart",
+   "texto": "Consola a metade do preço! Só hoje!"
+  },
+  {
+   "quem": "ana",
+   "texto": "Metade do preço? Vou comprar logo três!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "telefone": ["ana"],
+   "ecra": "alerta",
+   "titulo": "Pista 1: preço bom demais",
+   "emoji": "money-bag",
+   "texto": "Espera, Ana! Preço tão baixo e pressa são o isco.",
+   "destaque": ["isco"]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "titulo": "Pista 2: fotos de IA",
+   "emoji": "framed-picture",
+   "texto": "A PSP alerta: há lojas inventadas com imagens de IA.",
+   "destaque": ["PSP", "inventadas"]
+  },
+  {
+   "quem": "ana",
+   "gesto": "susto",
+   "texto": "E eu quase dava o dinheiro a ninguém!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Confirma antes de pagar.",
+   "emoji": "shield",
+   "texto": "Pesquisa a loja e só paga depois de confirmar."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a quem compra prendas online.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "PSP, novembro de 2026"
+ },
+ "caption": "Loja online falsa feita com IA? Vê o que a Ana quase fazia 🎁\n\nA PSP alerta para lojas e marcas inventadas com imagens de inteligência artificial, anunciadas nas redes sociais com preços muito abaixo do normal.\n\n✅ Preço bom demais + pressa = desconfia\n✅ Pesquisa a loja antes de pagar\n✅ Só paga depois de confirmar que existe\n\nJá te apareceu um anúncio destes?\n📩 Envia a quem vai comprar as prendas de Natal online.\n\nFonte: PSP, novembro de 2026.\n\n#inteligenciaartificial #IA #burlas #comprasonline #portugal",
+ "short": {
+  "title": "Loja online falsa feita com IA? Confirma antes de pagar",
+  "text": "A PSP alerta para lojas inventadas com imagens de IA nas redes sociais. O Tabi mostra os sinais antes de pagares. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #burlas #comprasonline"
+ }
+}

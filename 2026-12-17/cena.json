@@ -1,0 +1,53 @@
+{
+ "header": "IA NO TRABALHO",
+ "music": 1,
+ "velocidade": 1.12,
+ "cenario": "escritorio",
+ "falas": [
+  {
+   "quem": "ana",
+   "esq": "ana",
+   "titulo": "Reunião sem fim?",
+   "emoji": "calendar",
+   "texto": "A reunião acabou e ninguém sabe o que fazer!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "alerta",
+   "titulo": "Passo 1: protege os dados",
+   "emoji": "locked-with-key",
+   "texto": "Cola-me as notas, mas tira nomes de clientes e valores.",
+   "destaque": ["clientes", "valores"]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "titulo": "Passo 2: pede a tabela",
+   "emoji": "clipboard",
+   "texto": "Pede: faz uma tabela com tarefa, responsável e prazo.",
+   "destaque": ["tarefa", "responsável", "prazo"]
+  },
+  {
+   "quem": "ana",
+   "gesto": "festa",
+   "texto": "Finalmente! Já sei quem leva os bolos."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Relê e envia hoje.",
+   "emoji": "e-mail",
+   "texto": "Relê, corrige e envia à equipa ainda hoje. Fica tudo escrito."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto à tua equipa.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Reunião acabou e ninguém sabe o que fazer? A IA organiza as tarefas em segundos 📋\n\nO prompt da Ana:\n«Destas notas, faz uma tabela: tarefa, responsável e prazo.»\n\n1. Antes de colar, tira nomes de clientes, valores e dados pessoais\n2. Pede a tabela\n3. Relê e envia à equipa no próprio dia\n\nConfirma sempre as regras da tua empresa sobre o uso de IA.\n\nQuantas reuniões tens esta semana?\n📩 Envia à tua equipa.\n\n#inteligenciaartificial #IA #produtividade #reunioes #portugal",
+ "short": {
+  "title": "Reunião sem conclusões? A IA faz a lista de tarefas",
+  "text": "A Ana cola as notas da reunião, sem dados confidenciais, e a IA faz a tabela de tarefas, responsáveis e prazos. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #produtividade #trabalho"
+ }
+}
