@@ -15,6 +15,7 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
   - `python3 tools/anim3d.py AAAA-MM-DD/cena.json` : o mesmo `cena.json` em 3D (personagens em blocos, legendas grandes palavra a palavra, cartoes «Passo»); requer Node + `npm install` em `tools/anim3d` (automatico)
 - `youtube/` : serie semanal «Historia da IA» (ver `youtube/SERIE.md`): episodio 16:9 + miniatura + teaser com voz
   - `python3 tools/youtube.py youtube/epNN-tema/episodio.json`
+  - `python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]` : episodio em 3D estilo desenho animado (formato conversa, ver `youtube/SERIE.md`)
   - voz off PT-PT: `tools/voz.py` (requer `pip install piper-tts`; modelo em `tools/voice/`, voz "tugao", dados CC0)
 - `TEMAS.md` : historico dos temas publicados, para nao repetir
 
