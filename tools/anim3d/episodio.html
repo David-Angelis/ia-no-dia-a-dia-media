@@ -135,7 +135,7 @@ function boca(head, z, y, cor, escala = 1) {
   const g = new THREE.Group(); g.position.set(0, y, z); head.add(g);
   const sorriso = mk(new THREE.TorusGeometry(.12 * escala, .028 * escala, 8, 24, Math.PI), cor, g, [0, .03, 0], { rot: [0, 0, Math.PI], linha: false });
   const aberta = mk(esfera(.12 * escala, 24), '#5A1A2A', g, [0, 0, 0], { esc: [1.1, .5, .35], linha: .02 });
-  const lingua = mk(esfera(.07 * escala, 16), '#FF7A8A', aberta, [0, -.45, .5], { esc: [1, .6, .6], linha: false });
+  const lingua = mk(esfera(.065 * escala, 16), '#FF7A8A', aberta, [0, -.065 * escala, .085 * escala], { esc: [1.1, .5, .6], linha: false });
   return { g, sorriso, aberta, set(b) { const ab = b > .08; sorriso.visible = !ab; aberta.visible = ab; aberta.scale.set(1.0 + b * .2, .25 + b * .95, .35) } };
 }
 function olhosHumanos(head, r) {
