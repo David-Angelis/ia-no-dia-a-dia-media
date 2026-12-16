@@ -1,0 +1,14 @@
+{
+ "header": "IA NA ESCOLA", "music": 1, "velocidade": 1.12, "cenario": "escritorio",
+ "falas": [
+  {"quem": "tiago", "esq": "tiago", "titulo": "Copiaste da IA?", "emoji": "face-screaming-in-fear", "gesto": "susto", "texto": "O professor descobriu que usei a IA!"},
+  {"quem": "tabi", "dir": "tabi", "ecra": "alerta", "titulo": "Pista 1: não soa a ti", "emoji": "eyes", "texto": "Pois. Estava cheio de palavras que nunca usas.", "destaque": ["nunca"]},
+  {"quem": "tabi", "ecra": "onda", "titulo": "Pista 2: fontes falsas", "emoji": "books", "texto": "E eu posso inventar fontes. Confirma sempre se existem.", "destaque": ["inventar"]},
+  {"quem": "tiago", "gesto": "susto", "texto": "Então o livro que eu citei… não existe?!"},
+  {"quem": "tabi", "ecra": "grafico", "titulo": "Passo certo: tu primeiro", "emoji": "writing-hand", "texto": "Escreve tu primeiro. Depois pede-me três coisas a melhorar.", "destaque": ["melhorar", "três"]},
+  {"quem": "tabi", "ecra": "check", "titulo": "Se o explicas, é teu.", "emoji": "graduation-cap", "texto": "Se o consegues explicar, o trabalho é mesmo teu."}
+ ],
+ "fim": {"titulo": "Envia isto à tua turma.", "cta": "Segue @ia.no.dia.a.dia"},
+ "caption": "Copiaste o trabalho da IA? O professor pode notar 👀\n\nO Tiago aprendeu da pior maneira. As pistas:\n1. O texto não soa a ti\n2. Há fontes que não existem (a IA pode inventá-las)\n\nO caminho certo: escreve tu primeiro e depois pede à IA três coisas a melhorar. Se o consegues explicar, o trabalho é teu.\n\nJá apanhaste a IA a inventar uma fonte?\n📩 Envia à tua turma ou a pais com filhos na escola.\n\n#inteligenciaartificial #IA #escola #estudar #portugal",
+ "short": {"title": "Os professores notam quando copias da IA?", "text": "O Tiago entregou um trabalho feito pela IA e o professor descobriu. O Tabi explica as pistas e como fazer bem. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #escola #estudar"}
+}

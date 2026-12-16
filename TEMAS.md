@@ -15,6 +15,9 @@
 | 2026-12-16 (qua) | IA na escola | Teste amanhã? Revê com a IA (explicação, quiz, cartões, dica para pais) | Teste de Ciências: Tiago revê com quiz (3D, 24 s) |
 | 2026-12-17 (qui) | IA no trabalho | 5 prompts para reuniões que rendem | Reunião sem conclusões: tabela de tarefas (Ana, 3D, 21 s) |
 | 2026-12-18 (sex) | Alerta burla · IA | Emprego de sonho ou burla? Falsas ofertas de emprego com IA (GNR, Adecco) | Falsa oferta de trabalho de férias no WhatsApp (Tiago + burlão, 3D, 28 s) |
+| 2026-12-19 (sáb) | IA na escola | Copiaste da IA? Nota-se: 4 pistas e como fazer bem | O professor descobriu: Tiago e as fontes inventadas (3D, 22 s) |
+| 2026-12-20 (dom) | Protege a tua família | Telemóvel novo no Natal? 6 passos antes de o dar a um filho | Teaser História da IA, Ep. 2 (Dartmouth) |
+| 2026-12-21 (seg) | Protege-te | SMS estranho? Pergunta à IA, sem dar os teus dados | SMS de encomenda retida: Rosa pergunta à IA (3D, 24 s) |
 
 ## Publicados manualmente (pasta manual/)
 
@@ -33,6 +36,14 @@
 | 2026-12-15 | Lojas online falsas criadas com imagens de IA (compras de Natal), carrossel + Reel | [PSP via SOL, 26 nov. 2026](https://sol.iol.pt/sociedade/noticias/vai-fazer-compras-online-nesta-black-friday-psp-alerta-para-lojas-falsas-criadas-com-inteligencia-artificial/20261126/6b0804100cf22114c9128edf), [PSP via ZAP, 27 nov. 2026](https://zap.aeiou.pt/black-friday-burlas-psp-778040), [ESET Portugal via Xá das 5, 25 nov. 2026](https://xadas5.pt/eset-ia-lojas-falsas-black-friday/) |
 | 2026-12-18 | Falsas ofertas de emprego feitas com IA (anúncios, recrutadores, entrevistas), carrossel + Reel | [GNR via Rádio Jornal FM, 3 nov. 2026](https://radiojornalfm.pt/gnr-alerta-para-burlas-com-falsas-ofertas-de-emprego-no-whatsapp-e-redes-sociais/), [Adecco Portugal via Human Resources, 5 ago. 2026](https://hrportugal.sapo.pt/a-ia-esta-a-tornar-as-burlas-de-recrutamento-cada-vez-mais-dificeis-de-identificar-conheca-os-os-principais-sinais-de-alerta/) |
 
+## Fontes de outros posts
+
+| Data | Fontes |
+|---|---|
+| 2026-12-19 | [OpenAI, ajuda a educadores (detetores)](https://help.openai.com/pt-pt/articles/8313351-how-can-educators-respond-to-students-presenting-ai-generated-content-as-their-own), [Pesquisa FAPESP, 25 mar. 2026 (referências inventadas)](https://revistapesquisa.fapesp.br/referencias-inventadas/) |
+| 2026-12-20 | [OpenAI (idade)](https://help.openai.com/pt-pt/articles/8313401-is-chatgpt-safe-for-all-ages), [OpenAI (controlo parental)](https://help.openai.com/pt-pt/articles/12315553-parental-controls-on-chatgpt-faq), [Google, ajuda do Gemini](https://support.google.com/gemini/answer/16109150?hl=en), [UNICEF via ONU News, 23 fev. 2026](https://news.un.org/pt/story/2026/02/1852449) |
+| 2026-12-21 | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [Leak, 12 dez. 2026](https://www.leak.pt/atencao-mensagens-encomendas-retidas-natal-esquema-limpa-contas) |
+
 ## Ideias ainda por usar
 
 - Preparar uma viagem com a IA
@@ -47,13 +58,15 @@
 - Ditar em vez de escrever: falar com a IA por voz no telemóvel
 - IA na escola: preparar uma apresentação oral sem copiar (a IA faz perguntas, tu respondes)
 - IA na escola: um exercício de Matemática explicado passo a passo (sem dar logo a resposta)
-- IA na escola: o que os professores notam quando um trabalho foi copiado da IA
 - IA na escola: verificar uma fonte para um trabalho
 - IA na escola: regras da IA nos trabalhos de casa, para combinar em família
-- Protege-te: perguntar à IA se um SMS é burla, sem colar dados pessoais
 - Protege-te: chaves de acesso (passkeys) e autenticação em 2 passos explicadas à avó
 - Protege-te: atualizações do telemóvel, porque importam
-- Protege-te: crianças, ecrãs e assistentes de IA (definições de privacidade)
+- IA na escola: resumir um livro sem fazer batota (ler primeiro, discutir depois)
+- IA na escola: recuperar a matéria nas férias, plano de 15 minutos por dia
+- Protege-te: a palavra-chave da família contra chamadas com voz clonada
+- Protege-te: as fotos dos filhos nas redes e as imagens feitas por IA
+- Protege-te: desligar o treino da IA com as tuas conversas (definições de privacidade)
 - Alerta burla: deepfake em videochamada a fingir ser familiar ou chefe (procurar alerta oficial recente)
 - IA no trabalho (próximos temas): folhas de cálculo/Excel, preparar uma entrevista de emprego, relatórios, apresentações
 - Pedir à IA para simplificar uma carta das Finanças ou da Segurança Social (sem dados pessoais)

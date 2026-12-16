@@ -1,0 +1,25 @@
+{
+ "versao": 3,
+ "tema": "dia",
+ "slides": [
+  {"kind": "cover", "kicker": "IA na escola", "title": "Copiaste da IA? [Nota-se]", "sub": "4 pistas que os professores veem, e como fazer bem.", "ilustra": ["memo", "eyes", "robot"], "tabi_diz": "Eu ajudo. Tu escreves!", "ecra": "alerta"},
+  {"kind": "tip", "num": "01", "title": "Não [soa] a ti", "body": "Palavras que nunca usas, frases todas iguais. Quem te lê todas as semanas pode notar.", "comparar": {"mau": "«É imperativo salientar a relevância…»", "bom": "«O mais importante para mim foi…»"}},
+  {"kind": "tip", "num": "02", "title": "Fontes que [não existem]", "body": "A IA pode inventar livros, autores e links. Abre cada fonte antes de a citares.", "emoji": "books", "etiqueta": "Confirma", "legenda": "Não encontras o livro? Não o cites."},
+  {"kind": "tip", "num": "03", "title": "Não sabes [explicar]", "body": "Basta uma pergunta do professor. Se não percebeste o que entregaste, é fácil de ver.", "emoji": "person-raising-hand", "etiqueta": "Na aula", "legenda": "«Explica-me este parágrafo.»"},
+  {"kind": "tip", "num": "04", "title": "Fugiu ao [pedido]", "body": "Um texto genérico não fala do que deram na aula. A IA não esteve lá.", "emoji": "school", "etiqueta": "Matéria", "legenda": "Usa exemplos da tua aula"},
+  {"kind": "tip", "num": "05", "title": "Faz [tu] primeiro", "body": "Escreve a tua versão. Depois pede perguntas e sugestões, não o texto feito.", "chat": [["eu", "Este é o meu texto. Não o reescrevas: diz-me 3 coisas a melhorar."], ["ia", "1. Falta um [exemplo da aula] no segundo parágrafo…"]]},
+  {"kind": "tip", "num": "06", "title": "Dica para os [pais]", "body": "Os detetores de IA enganam-se. Guardar rascunhos e notas mostra como o trabalho foi feito.", "emoji": "floppy-disk", "etiqueta": "Pais", "legenda": "Guardem os rascunhos"},
+  {"kind": "end", "kicker": "Regra de ouro", "title": "Se o [explicas], é teu.", "body": "Segue as regras da tua escola e diz quando usaste IA. Fontes: OpenAI, ajuda a educadores (detetores); Pesquisa FAPESP, março de 2026 (referências inventadas).", "cta1": "Guarda para o próximo trabalho.", "cta2": "Envia à tua turma ou a pais com filhos na escola."}
+ ],
+ "alts": [
+  "IA na escola: copiaste da IA? Nota-se. 4 pistas que os professores veem e como fazer bem.",
+  "1: Não soa a ti. Evita frases como «É imperativo salientar»; melhor «O mais importante para mim foi».",
+  "2: Fontes que não existem. A IA pode inventar livros, autores e links; abre cada fonte antes de a citares.",
+  "3: Não sabes explicar o que entregaste quando o professor pergunta.",
+  "4: Fugiu ao pedido: um texto genérico não fala do que deram na aula.",
+  "5: Faz tu primeiro e pede à IA 3 coisas a melhorar, sem reescrever o texto.",
+  "6: Dica para os pais: os detetores de IA enganam-se; guardem rascunhos e notas.",
+  "Regra de ouro: se o explicas, é teu. Fontes: OpenAI e Pesquisa FAPESP, março de 2026."
+ ],
+ "caption": "Trabalho copiado da IA: o que os professores podem notar 👀\n\n1. O texto não soa a ti\n2. Fontes que não existem (a IA pode inventar livros e links)\n3. Não sabes explicar o que entregaste\n4. Não fala do que deram na aula\n\nComo fazer bem: escreve tu primeiro e pede à IA 3 coisas a melhorar, em vez do texto feito. Segue as regras da tua escola e diz quando usaste IA.\n\nPais: os detetores de IA também se enganam. Guardar rascunhos e notas ajuda a mostrar como o trabalho foi feito.\n\nNa tua escola já há regras sobre a IA?\n📩 Envia à tua turma ou a pais com filhos na escola.\n\nFontes: OpenAI, centro de ajuda para educadores; Pesquisa FAPESP, março de 2026.\n\n#inteligenciaartificial #IA #escola #estudar #portugal"
+}

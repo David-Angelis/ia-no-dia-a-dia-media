@@ -1,0 +1,14 @@
+{
+ "header": "IA NO DIA A DIA", "music": 2, "velocidade": 1.12, "cenario": "cozinha",
+ "falas": [
+  {"quem": "rosa", "esq": "rosa", "chamada": "SMS · ENCOMENDA", "titulo": "SMS estranho?", "emoji": "warning", "gesto": "susto", "texto": "Encomenda retida? Mas eu não comprei nada!"},
+  {"quem": "tabi", "dir": "tabi", "ecra": "alerta", "titulo": "Passo 1: não cliques", "emoji": "no-entry", "texto": "Boa, Rosa! Não toques no link e não pagues nada.", "destaque": ["link"]},
+  {"quem": "tabi", "ecra": "onda", "titulo": "Passo 2: pergunta à IA", "emoji": "speech-balloon", "texto": "Copia-me só o texto, sem dados pessoais, e pergunta: é burla?", "destaque": ["burla", "dados"]},
+  {"quem": "rosa", "texto": "E eu quase fui buscar o cartão!"},
+  {"quem": "tabi", "ecra": "telefone", "titulo": "Passo 3: confirma", "emoji": "package", "texto": "Depois confirma no site oficial. Eu também me engano.", "destaque": ["oficial"]},
+  {"quem": "tabi", "ecra": "check", "titulo": "Na dúvida, não pagues.", "emoji": "shield", "texto": "E se ainda tiveres dúvidas, pergunta à família."}
+ ],
+ "fim": {"titulo": "Envia isto aos teus pais e avós.", "cta": "Segue @ia.no.dia.a.dia", "fonte": "24 Notícias, dezembro de 2026"},
+ "caption": "SMS de encomenda retida? Pergunta à IA antes de pagar 📦⚠️\n\nA avó Rosa quase foi buscar o cartão. O que o Tabi lhe ensinou:\n1. Não toques no link e não pagues\n2. Copia só o texto, sem dados pessoais, e pergunta à IA que sinais de burla vê\n3. Confirma no site oficial: a IA também se engana\n\nJá recebeste um SMS destes?\n📩 Envia aos teus pais e avós antes do Natal.\n\nFonte: 24 Notícias, dezembro de 2026.\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal",
+ "short": {"title": "SMS de encomenda retida: é burla? Pergunta à IA", "text": "A avó Rosa recebeu um SMS de uma encomenda que nunca comprou. O Tabi mostra como verificar com a IA, sem dar dados pessoais. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #burlas #segurancaonline"}
+}
