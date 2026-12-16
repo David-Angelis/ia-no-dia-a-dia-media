@@ -12,14 +12,20 @@ Marcar com `[[...]]` os trechos a ler devagar (nomes estrangeiros, títulos de o
 
 Formato conversa (todos os episódios; obrigatório para os episódios novos): o robô Tabi conta a história ao Tiago, com painel ilustrado e balões; abre com uma cena, faz uma pergunta no início e responde-lhe no fim. Gerar com `python3 tools/episodio_anim.py youtube/epNN-tema/episodio.json` (ver formato no topo do ficheiro).
 
+**3D desenho animado (a partir do Ep. 2, obrigatório para os episódios novos):** o mesmo `episodio.json` é gerado em 3D com
+`python3 tools/episodio3d.py youtube/epNN-tema/episodio.json stills` (rever /tmp/ep3d_stills/ e a miniatura) e depois sem `stills`
+(cerca de 25 minutos para 3,5 minutos de vídeo). Tabi e Tiago são bonecos 3D arredondados com contorno escuro, num estúdio com um
+ecrã grande na parede onde aparece o painel; a câmara aproxima-se de quem fala e entra no ecrã nas cenas sem voz. Escreve
+episodio.mp4, legendas.srt, miniatura.png (imagem 3D) e a descrição com «Capítulos:». `tools/episodio_anim.py` (2D) fica como alternativa.
+
 Regras: factos históricos verificáveis (datas, nomes, obras), sem citações inventadas; descrição YouTube com
 «Voz sintética» e «Conteúdo criado com a ajuda de IA»; cada episódio termina com o anúncio do seguinte. Na última fala, o Tabi pede: «Se gostaste, deixa um gosto, subscreve o canal e ativa o sino.»
 
 | Ep. | Tema | Estado | Data de publicação |
 |---|---|---|---|
 | 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Programado no Buffer (`ep01-turing`, formato conversa) | 2026-12-13 18:00 |
-| 2 | 1956: o verão de Dartmouth em que a IA ganhou nome | Por produzir | 2026-12-20 |
-| 3 | 1966: ELIZA, o primeiro chatbot | Por produzir | 2026-12-27 |
+| 2 | 1956: o verão de Dartmouth em que a IA ganhou nome | Programado no Buffer (`ep02-dartmouth`, 3D desenho animado; teaser 2D já feito, por programar) | 2026-12-20 18:00 |
+| 3 | 1966: ELIZA, o primeiro chatbot | Pronto em 2D (`ep03-eliza`); refazer em 3D com `tools/episodio3d.py` antes de programar | 2026-12-27 |
 | 4 | Os invernos da IA: promessas a mais, dinheiro a menos | Por produzir | |
 | 5 | Anos 80: os sistemas especialistas | Por produzir | |
 | 6 | 1997: Deep Blue vence Kasparov | Por produzir | |
