@@ -1,0 +1,25 @@
+{
+ "versao": 3,
+ "tema": "dia",
+ "slides": [
+  {"kind": "cover", "kicker": "Protege a tua família", "title": "Telemóvel novo no [Natal]?", "sub": "6 passos antes de o dares ao teu filho.", "ilustra": ["mobile-phone", "shield", "party-popper"], "tabi_diz": "Primeiro as regras, depois o embrulho!", "ecra": "check"},
+  {"kind": "tip", "num": "01", "title": "[Atualiza] e protege", "body": "Instala as atualizações, define um código e cria uma conta de criança, gerida por ti.", "emoji": "locked-with-key", "etiqueta": "10 minutos", "legenda": "Atualizações + código + conta"},
+  {"kind": "tip", "num": "02", "title": "Vê a [idade] mínima", "body": "Cada app de IA tem a sua. O ChatGPT não se destina a menores de 13 e, até aos 18, pede o consentimento dos pais.", "emoji": "identification-card", "etiqueta": "Idade", "legenda": "ChatGPT: 13+ com os pais"},
+  {"kind": "tip", "num": "03", "title": "Liga o controlo [parental]", "body": "No ChatGPT: Definições > Controlos parentais. Podes definir horas sem uso e desligar a voz ou as imagens.", "emoji": "gear", "etiqueta": "Definições", "legenda": "Não dá acesso às conversas"},
+  {"kind": "tip", "num": "04", "title": "O que [não] contar à IA", "body": "Combinem isto antes da primeira conversa.", "comparar": {"mau": "Nome completo, morada, escola, fotos, palavras-passe.", "bom": "«Tenho 13 anos e quero perceber as frações.»"}},
+  {"kind": "tip", "num": "05", "title": "A IA [não] é um amigo", "body": "Parece uma pessoa, mas é um programa. E engana-se.", "chat": [["eu", "Estou triste. Posso contar-te um segredo?"], ["ia", "Sou um programa. Fala com [alguém em quem confias]."]]},
+  {"kind": "tip", "num": "06", "title": "Regras para [todos]", "body": "Zonas sem ecrãs, horários e tempo a explorar a tecnologia juntos. Os pais também cumprem!", "emoji": "house-with-garden", "etiqueta": "Em família", "legenda": "À mesa, sem telemóvel"},
+  {"kind": "end", "kicker": "Fontes", "title": "Ofereçam também [conversa].", "body": "OpenAI, centro de ajuda (idade e controlo parental); Google, ajuda do Gemini (o que explicar às crianças); UNICEF via ONU News, fevereiro de 2026 (regras em família).", "cta1": "Guarda para a noite de Natal.", "cta2": "Envia a quem vai oferecer um telemóvel."}
+ ],
+ "alts": [
+  "Protege a tua família: telemóvel novo no Natal? 6 passos antes de o dares ao teu filho.",
+  "1: Atualiza o telemóvel, define um código e cria uma conta de criança gerida por ti.",
+  "2: Vê a idade mínima. O ChatGPT não se destina a menores de 13 anos e até aos 18 pede consentimento dos pais.",
+  "3: Liga o controlo parental do ChatGPT em Definições, Controlos parentais. Não dá acesso às conversas.",
+  "4: Não contar à IA nome completo, morada, escola, fotos nem palavras-passe.",
+  "5: A IA não é um amigo: é um programa e engana-se. Fala com alguém em quem confias.",
+  "6: Regras para todos: zonas sem ecrãs, horários e explorar a tecnologia juntos.",
+  "Fontes: OpenAI, Google e UNICEF via ONU News, fevereiro de 2026."
+ ],
+ "caption": "Vais oferecer um telemóvel ao teu filho no Natal? 6 passos antes de o embrulhar 🎁📱\n\n1. Atualiza, define um código e cria uma conta de criança\n2. Vê a idade mínima das apps de IA (o ChatGPT não se destina a menores de 13 e pede consentimento dos pais até aos 18)\n3. Liga o controlo parental\n4. Combinem o que nunca se conta à IA: morada, escola, fotos, palavras-passe\n5. Explica que a IA não é um amigo e que se engana\n6. Regras para todos, pais incluídos\n\nCom que idade deste (ou vais dar) o primeiro telemóvel?\n📩 Envia a pais, tios e avós que vão oferecer um telemóvel.\n\nFontes: OpenAI (centro de ajuda); Google (ajuda do Gemini); UNICEF via ONU News, fevereiro de 2026.\n\n#inteligenciaartificial #IA #parentalidade #segurancaonline #portugal"
+}

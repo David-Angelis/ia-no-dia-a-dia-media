@@ -1,0 +1,23 @@
+{
+ "versao": 3,
+ "tema": "dia",
+ "slides": [
+  {"kind": "cover", "kicker": "Protege-te", "title": "SMS estranho? [Pergunta] à IA", "sub": "Como saber se é burla, sem dares os teus dados.", "ilustra": ["mobile-phone", "magnifying-glass-tilted-left", "shield"], "tabi_diz": "Mostra-me a mensagem, não o cartão!", "ecra": "telefone"},
+  {"kind": "tip", "num": "01", "title": "[Não] toques no link", "body": "É o clássico do Natal: uma encomenda «retida» e uma pequena taxa para pagar.", "sms": {"de": "Entregas", "texto": "A sua encomenda está retida. Pague 1,99 € hoje: entrega-taxa.example"}},
+  {"kind": "tip", "num": "02", "title": "Copia [só] o texto", "body": "Antes de colar na IA, apaga tudo o que te identifica. E não coles o link.", "comparar": {"mau": "Colar com nome, telefone, morada e código da encomenda.", "bom": "Colar só a frase: «Encomenda retida, pague 1,99 €»."}},
+  {"kind": "tip", "num": "03", "title": "Usa este [prompt]", "body": "Pede sinais, não só um «sim» ou «não».", "chat": [["eu", "Recebi este SMS: «…». Que sinais de burla vês? O que devo confirmar?"], ["ia", "Vejo [3 sinais]: pressa, um pagamento e um remetente vago."]]},
+  {"kind": "tip", "num": "04", "title": "Confirma no [site oficial]", "body": "A IA pode enganar-se. Abre tu o site ou a app da transportadora.", "emoji": "package", "etiqueta": "Confirma", "legenda": "Nunca pelo link do SMS"},
+  {"kind": "tip", "num": "05", "title": "Já [pagaste]?", "body": "Liga logo ao teu banco para cancelar o cartão. Guarda as provas e apresenta queixa na PSP ou na GNR.", "emoji": "credit-card", "etiqueta": "Urgente", "legenda": "1.º banco · 2.º queixa"},
+  {"kind": "end", "kicker": "Fontes", "title": "Na dúvida, [não pagues].", "body": "24 Notícias, dezembro de 2026 (SMS de encomendas retidas e conselhos); Leak, dezembro de 2026 (o que fazer se já pagaste).", "cta1": "Guarda: vais precisar do prompt.", "cta2": "Envia aos teus pais e avós antes do Natal."}
+ ],
+ "alts": [
+  "Protege-te: SMS estranho? Pergunta à IA se é burla, sem dares os teus dados.",
+  "1: Não toques no link. Exemplo de SMS falso: encomenda retida, pague 1,99 euros hoje.",
+  "2: Copia só o texto para a IA, sem nome, telefone, morada, código da encomenda nem link.",
+  "3: Prompt: recebi este SMS, que sinais de burla vês e o que devo confirmar?",
+  "4: Confirma no site oficial ou na app da transportadora, nunca pelo link do SMS.",
+  "5: Já pagaste? Liga ao banco, guarda as provas e apresenta queixa na PSP ou na GNR.",
+  "Na dúvida, não pagues. Fontes: 24 Notícias e Leak, dezembro de 2026."
+ ],
+ "caption": "SMS de encomenda retida: é burla? A IA ajuda-te a ver os sinais 📦⚠️\n\n1. Não toques no link nem pagues nada\n2. Copia só o texto, sem nome, morada, códigos nem link\n3. Pergunta à IA: «Que sinais de burla vês nesta mensagem? O que devo confirmar?»\n4. Confirma sempre no site ou na app oficial: a IA pode enganar-se\n5. Já pagaste? Liga logo ao banco e apresenta queixa na PSP ou na GNR\n\nJá recebeste um SMS destes este mês?\n📩 Envia aos teus pais e avós antes do Natal.\n\nFontes: 24 Notícias, dezembro de 2026; Leak, dezembro de 2026.\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal"
+}
