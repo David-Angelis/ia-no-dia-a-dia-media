@@ -18,6 +18,8 @@ Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
            {"texto": "ZERO no [trabalho]!" (ate 22 letras, [palavra] a lima), "cor": "alerta" (vermelho) | "lima",
             "som": "impacto" | "sms" | "alarme", "mensagem": {"de": "...", "texto": "..."} (opcional: notificacao que cai no ecra)}
            Substitui o cartao da 1.a fala. A capa do Reel deve ser um quadro do gancho (thumbnailOffset 800).
+           "coracao": true numa fala (normalmente o conselho mais util do Tabi): um coracao pulsa no ecra durante essa fala,
+                    para lembrar o gosto sem o pedir por palavras.
            "gesto": "susto" da uma cara assustada (olhos grandes, boca aberta), tambem quando a personagem se cala.
 Personagens: tabi, rosa, tiago, ana, burlao. Uma personagem nova num lado entra a saltar; a que sai desliza para fora.
 O 1.o quadro ja mostra o cartao da 1.a fala e a 1.a palavra (gancho). Planos de camara automaticos: um por fala (falas longas tem dois), plano geral nas «festas» e no fim.
@@ -78,7 +80,7 @@ def linha_temporal(spec):
         if i == 0 and words: words[0]["t0"] = 0  # gancho visivel logo no 1.o quadro
         segs.append({"quem": q, "t0": t, "t1": t + d, "env": anim.envelope(a).tolist(), "words": words, "card": card,
                      "gesto": gesto, "telefone": list(estado["telefone"]), "chamada": fl.get("chamada") if isinstance(fl.get("chamada"), str) else ("CHAMADA" if fl.get("chamada") else None),
-                     "esq": estado["esq"], "dir": estado["dir"]})
+                     "esq": estado["esq"], "dir": estado["dir"], "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None})
         audios.append((t, a))
         t += d + 0.3
     total = t + 2.2
