@@ -15,7 +15,7 @@
 | 2026-12-16 (qua) | IA na escola | Teste amanhã? Revê com a IA (explicação, quiz, cartões, dica para pais) | Teste de Ciências: Tiago revê com quiz (3D, 24 s) |
 | 2026-12-17 (qui) | IA no trabalho | 5 prompts para reuniões que rendem | Reunião sem conclusões: tabela de tarefas (Ana, 3D, 21 s) |
 | 2026-12-18 (sex) | Alerta burla · IA | Emprego de sonho ou burla? Falsas ofertas de emprego com IA (GNR, Adecco) | Falsa oferta de trabalho de férias no WhatsApp (Tiago + burlão, 3D, 28 s) |
-| 2026-12-19 (sáb) | IA na escola | Copiaste da IA? Nota-se: 4 pistas e como fazer bem | O professor descobriu: Tiago e as fontes inventadas (3D, 22 s) |
+| 2026-12-19 (sáb) | IA na escola | Copiaste da IA? Nota-se: 4 pistas e como fazer bem | O professor descobriu: Tiago e as fontes inventadas (3D, 23 s) |
 | 2026-12-20 (dom) | Protege a tua família | Telemóvel novo no Natal? 6 passos antes de o dar a um filho | Teaser História da IA, Ep. 2 (Dartmouth) |
 | 2026-12-21 (seg) | Protege-te | SMS estranho? Pergunta à IA, sem dar os teus dados | SMS de encomenda retida: Rosa pergunta à IA (3D, 24 s) |
 
@@ -45,6 +45,8 @@
 | 2026-12-21 | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [Leak, 12 dez. 2026](https://www.leak.pt/atencao-mensagens-encomendas-retidas-natal-esquema-limpa-contas) |
 
 ## Ideias ainda por usar
+
+- PRIORITÁRIO, terça 2026-12-22: refazer em 3D o Reel da voz clonada (mesma história que 2026-12-09/cena.json, com «gancho»), para comparar com a versão 2D (14,7 s vistos em média). Exceção autorizada pelo David à regra de não repetir.
 
 - Preparar uma viagem com a IA
 - Mito ou realidade: a IA vai substituir o meu trabalho?
