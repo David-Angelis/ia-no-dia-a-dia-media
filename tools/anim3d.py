@@ -14,6 +14,13 @@ Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
            "gesto": "fala" | "explica" | "aponta" | "festa" | "susto" (por defeito: Tabi explica, ou aponta nos «Passo/Pista»;
                     as outras personagens gesticulam com um braco).
            "destaque": lista de palavras a pintar de lima na legenda (alem dos numeros e das palavras do cartao).
+  "gancho" (obrigatorio nos Reels novos): abertura de impacto durante a 1.a fala (texto gigante + vinheta + tremor + som + grande plano):
+           {"texto": "ZERO no [trabalho]!" (ate 22 letras, [palavra] a lima), "cor": "alerta" (vermelho) | "lima",
+            "som": "impacto" | "sms" | "alarme", "mensagem": {"de": "...", "texto": "..."} (opcional: notificacao que cai no ecra)}
+           Substitui o cartao da 1.a fala. A capa do Reel deve ser um quadro do gancho (thumbnailOffset 800).
+           "coracao": true numa fala (normalmente o conselho mais util do Tabi): um coracao pulsa no ecra durante essa fala,
+                    para lembrar o gosto sem o pedir por palavras.
+           "gesto": "susto" da uma cara assustada (olhos grandes, boca aberta), tambem quando a personagem se cala.
 Personagens: tabi, rosa, tiago, ana, burlao. Uma personagem nova num lado entra a saltar; a que sai desliza para fora.
 O 1.o quadro ja mostra o cartao da 1.a fala e a 1.a palavra (gancho). Planos de camara automaticos: um por fala (falas longas tem dois), plano geral nas «festas» e no fim.
 """
@@ -73,7 +80,7 @@ def linha_temporal(spec):
         if i == 0 and words: words[0]["t0"] = 0  # gancho visivel logo no 1.o quadro
         segs.append({"quem": q, "t0": t, "t1": t + d, "env": anim.envelope(a).tolist(), "words": words, "card": card,
                      "gesto": gesto, "telefone": list(estado["telefone"]), "chamada": fl.get("chamada") if isinstance(fl.get("chamada"), str) else ("CHAMADA" if fl.get("chamada") else None),
-                     "esq": estado["esq"], "dir": estado["dir"]})
+                     "esq": estado["esq"], "dir": estado["dir"], "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None})
         audios.append((t, a))
         t += d + 0.3
     total = t + 2.2
@@ -98,15 +105,31 @@ def linha_temporal(spec):
         else:
             n = conta.get(s["quem"], 0); conta[s["quem"]] = n + 1
             alt = ("A", "O") if s["quem"] == "tabi" else ("A", "B")
-            seq = [alt[n % 2]] if fim - ini < 3.8 else [alt[n % 2], alt[(n + 1) % 2]]
+            seq = [alt[(n + j) % 2] for j in range(max(1, int(np.ceil((fim - ini) / 2.6))))]  # um corte, no maximo, a cada 2,6 s
+            if i == 0 and spec.get("gancho"): seq = ["G", "A"] if fim - ini > 1.8 else ["G"]
         passo = (fim - ini) / len(seq)
         for j, tp in enumerate(seq):
             planos.append({"t0": ini + j * passo, "t1": ini + (j + 1) * passo, "tipo": tp, "x": x})
     planos.append({"t0": segs[-1]["t1"] + 0.1, "t1": total, "tipo": "W", "x": 0})
+    if spec.get("gancho"): segs[0]["card"] = None
     elenco = sorted({p["nome"] for p in pres})
-    tl = {"dur": total, "header": header, "cenario": spec.get("cenario", "sala"), "fim": spec["fim"], "segs": segs,
+    tl = {"dur": total, "header": header, "cenario": spec.get("cenario", "sala"), "fim": spec["fim"], "segs": segs, "gancho": spec.get("gancho"),
           "presencas": pres, "planos": planos, "elenco": elenco}
     return tl, audios
+
+
+def som_gancho(tipo, sr=44100):
+    """Efeito sonoro original (sintetizado) para a abertura."""
+    n = int(1.1 * sr); t = np.arange(n) / sr; rng = np.random.default_rng(3)
+    f = 150 * np.exp(-t * 9) + 38
+    s = 0.75 * np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 4.5) + 0.22 * rng.standard_normal(n) * np.exp(-t * 28)
+    if tipo == "sms":
+        s *= 0.5
+        for k, (t0, nota) in enumerate(((0.0, 1318.5), (0.13, 1760.0))):
+            u = np.clip(t - t0, 0, None); s += 0.35 * (t >= t0) * np.sin(2 * np.pi * nota * u) * np.exp(-u * 9)
+    elif tipo == "alarme":
+        s += 0.22 * np.sign(np.sin(2 * np.pi * (880 + 220 * (np.floor(t * 8) % 2)) * t)) * (t < 0.55)
+    return (s * 0.6).astype(np.float32)
 
 
 def servidor(pasta):
@@ -127,7 +150,7 @@ def main(path, modo="render"):
     shutil.copy(os.path.join(AQUI, "fonts", "Sora-800.ttf"), f"{WORK}/web/")
     json.dump(tl, open(f"{WORK}/web/tl.json", "w"), ensure_ascii=False)
     if modo == "stills":
-        ts = [max(0.05, (s["t0"] + s["t1"]) / 2) for s in tl["segs"]] + [tl["dur"] - 0.5]
+        ts = ([0, 0.4] if tl["gancho"] else []) + [max(0.05, (s["t0"] + s["t1"]) / 2) for s in tl["segs"]] + [tl["dur"] - 0.5]
         out = "/tmp/anim3d_stills"
     else:
         ts = [i / FPS for i in range(int(tl["dur"] * FPS))]
@@ -145,6 +168,8 @@ def main(path, modo="render"):
     sr = 44100; mix = np.zeros(int(tl["dur"] * sr), np.float32)
     for t0, a in audios:
         i = int(t0 * sr); mix[i:i + len(a)] += a[: len(mix) - i]
+    if spec.get("gancho"):
+        fx = som_gancho(spec["gancho"].get("som", "impacto")); mix[:len(fx)] += fx[:len(mix)]
     with wave.open(f"{WORK}/voz.wav", "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
     music.make(tl["dur"], f"{WORK}/m.wav", spec.get("music", 0))

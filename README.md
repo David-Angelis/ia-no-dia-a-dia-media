@@ -13,6 +13,7 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
   - `python3 tools/reel.py AAAA-MM-DD/reel.json` (`stills` como 2.o argumento para pre-visualizar)
   - `python3 tools/anim.py AAAA-MM-DD/cena.json` : Reel animado 2D (Tabi + personagens)
   - `python3 tools/anim3d.py AAAA-MM-DD/cena.json` : o mesmo `cena.json` em 3D (personagens em blocos, legendas grandes palavra a palavra, cartoes «Passo»); requer Node + `npm install` em `tools/anim3d` (automatico)
+  - Abertura de impacto: campo `gancho` do `cena.json` (texto gigante, vinheta, som, grande plano); modelos: `2026-12-19/cena.json` e `2026-12-21/cena.json`
 - `youtube/` : serie semanal «Historia da IA» (ver `youtube/SERIE.md`): episodio 16:9 + miniatura + teaser com voz
   - `python3 tools/youtube.py youtube/epNN-tema/episodio.json`
   - `python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]` : episodio em 3D estilo desenho animado (formato conversa, ver `youtube/SERIE.md`)
