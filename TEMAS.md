@@ -46,6 +46,32 @@
 
 ## Ideias ainda por usar
 
+### Perguntas do público (análise de 19/12/2026: INE, NOVA/ICNOVA, BCG, Google Year in Search 2026 Portugal)
+
+Criar com a IA (o tema que mais cresce nas pesquisas em Portugal; sempre com um ângulo de proteção):
+- Criar um postal de Natal ou de Ano Novo com IA grátis (e que fotos nunca carregar)
+- Dar vida a uma foto antiga da família com IA: o que é possível e cuidados com fotos de outras pessoas
+- Criar uma música de aniversário com IA para um avô (e saber que é feita por IA)
+- Decorar a casa com IA: tira uma foto da sala e pede ideias
+- Criar uma apresentação para a escola com IA, sem copiar
+- Editar fotos com IA: o que fica falso e porque convém dizer que foi editada
+
+Primeiros passos (público 45-65 e avós):
+- Que IA usar e quanto custa: há versões grátis?
+- A IA percebe português de Portugal?
+- Falar com a IA pelo telemóvel em 1 minuto (a avó Rosa experimenta)
+- 3 coisas que a IA faz bem e 3 que faz mal
+
+Privacidade:
+- Apagar o que disseste à IA (histórico) e desligar o treino com as tuas conversas
+- O que acontece às fotos que envias a uma IA
+
+Confiança:
+- Série «Perguntei à IA… e enganou-se»: saúde, direito, dinheiro (com o porquê de confirmar)
+
+Trabalho:
+- A IA vai tirar-me o emprego? Resposta honesta, com fonte séria (quinta-feira)
+
 - PRIORITÁRIO, terça 2026-12-22: refazer em 3D o Reel da voz clonada (mesma história que 2026-12-09/cena.json, com «gancho»), para comparar com a versão 2D (14,7 s vistos em média). Exceção autorizada pelo David à regra de não repetir.
 
 - Preparar uma viagem com a IA
