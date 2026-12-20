@@ -18,6 +18,11 @@
 | 2026-12-19 (sáb) | IA na escola | Copiaste da IA? Nota-se: 4 pistas e como fazer bem | O professor descobriu: Tiago e as fontes inventadas (3D, 23 s) |
 | 2026-12-20 (dom) | Protege a tua família | Telemóvel novo no Natal? 6 passos antes de o dar a um filho | Teaser História da IA, Ep. 2 (Dartmouth) |
 | 2026-12-21 (seg) | Protege-te | SMS estranho? Pergunta à IA, sem dar os teus dados | SMS de encomenda retida: Rosa pergunta à IA (3D, 24 s) |
+| 2026-12-22 (ter) | Alerta burla · IA | A voz é dele. Não é ele: voz clonada e palavra secreta da família (PJ, GNR, Deloitte) | TESTE: voz clonada refeita em 3D com gancho «Tive um acidente!» (Rosa + burlão, 27 s) |
+| 2026-12-23 (qua) | IA na escola | – | Negativa a Matemática: pedir pistas em vez da resposta (Tiago, 3D, 24 s) |
+| 2026-12-24 (qui) | IA no trabalho | 5 prompts para a IA trabalhar contigo (tarefas, aprender, CV, entrevista, chefia) | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s) |
+| 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
+| 2026-12-26 (sáb) | Primeiros passos | – | Telemóvel novo: falar com a IA pelo microfone (Rosa, 3D, 24 s) |
 
 ## Publicados manualmente (pasta manual/)
 
@@ -35,6 +40,8 @@
 | 2026-12-12 | Ciberataques à Justiça, EPAL e Santa Casa; IA nos ataques (SIS/Artex) e na defesa; alerta SMS estranhos (Reel extra) | [Euronews, 8 dez. 2026](https://pt.euronews.com/2026/12/08/site-do-ministerio-da-justica-portugues-alvo-de-ciberataque), [RTP, 9 dez. 2026](https://www.rtp.pt/noticias/pais/depois-da-justica-a-epal-empresa-do-grupo-aguas-de-portugal-debate-se-com-ataque-informatico_n1784206), [PressNET, 11 dez. 2026 (Santa Casa)](https://pressnet.pt/2026/12/11/santa-casa-confirma-ciberataque-ao-portal-e-a-aplicacao-dos-jogos-santa-casa/), [PressNET/CNCS, 11 dez. 2026](https://pressnet.pt/2026/12/11/cncs-analisa-alegada-venda-de-dados-de-milhoes-de-portugueses-num-forum-de-cibercrime/), [SIS via RTP, 30 nov. 2026](https://www.rtp.pt/noticias/pais/sis-alerta-para-ciberataques-atraves-de-ferramenta-de-ia-artex-em-portugal_n1782617) |
 | 2026-12-15 | Lojas online falsas criadas com imagens de IA (compras de Natal), carrossel + Reel | [PSP via SOL, 26 nov. 2026](https://sol.iol.pt/sociedade/noticias/vai-fazer-compras-online-nesta-black-friday-psp-alerta-para-lojas-falsas-criadas-com-inteligencia-artificial/20261126/6b0804100cf22114c9128edf), [PSP via ZAP, 27 nov. 2026](https://zap.aeiou.pt/black-friday-burlas-psp-778040), [ESET Portugal via Xá das 5, 25 nov. 2026](https://xadas5.pt/eset-ia-lojas-falsas-black-friday/) |
 | 2026-12-18 | Falsas ofertas de emprego feitas com IA (anúncios, recrutadores, entrevistas), carrossel + Reel | [GNR via Rádio Jornal FM, 3 nov. 2026](https://radiojornalfm.pt/gnr-alerta-para-burlas-com-falsas-ofertas-de-emprego-no-whatsapp-e-redes-sociais/), [Adecco Portugal via Human Resources, 5 ago. 2026](https://hrportugal.sapo.pt/a-ia-esta-a-tornar-as-burlas-de-recrutamento-cada-vez-mais-dificeis-de-identificar-conheca-os-os-principais-sinais-de-alerta/) |
+| 2026-12-22 | Voz clonada por IA (TESTE 3D do Reel de 2026-12-09) + palavra secreta da família (carrossel) | [PJ via Leak, 29 set. 2026](https://www.leak.pt/burla-clonagem-voz-ia-familiares/), [GNR via IOL, jun. 2026](https://www.iol.pt/seguranca/burla/gnr-avisa-para-novo-metodo-de-burla-que-imita-vozes-de-familiares-tenha-atencao-a-isto/20260626/6a3e5d4fd34e28842c859ca4), [Deloitte Fraud Survey via Forever Young/SAPO, 11 dez. 2026](https://foreveryoung.sapo.pt/burlas-com-voz-clonada-o-telefonema-que-parece-vir-de-um-filho/), [PJ via DNoticias, 19 abr. 2026](https://www.dnoticias.pt/2026/4/19/488853-pj-alerta-para-fraudes-com-vozes-clonadas-por-inteligencia-artificial/) |
+| 2026-12-25 | Burla romântica com IA (voz clonada e troca de rosto em videochamada), Reel | [Relatório Google de 10 dez. 2026 via Marketeer, 14 dez. 2026](https://marketeer.sapo.pt/falsos-namorados-vozes-clonadas-e-lojas-falsas-a-inteligencia-artificial-esta-a-dar-superpoderes-aos-burloes-saiba-como-se-prevenir/), [PSP via DNoticias, 1 jun. 2026](https://www.dnoticias.pt/2026/6/1/493962-psp-alerta-para-burla-amorosa/) |
 
 ## Fontes de outros posts
 
@@ -42,6 +49,7 @@
 |---|---|
 | 2026-12-19 | [OpenAI, ajuda a educadores (detetores)](https://help.openai.com/pt-pt/articles/8313351-how-can-educators-respond-to-students-presenting-ai-generated-content-as-their-own), [Pesquisa FAPESP, 25 mar. 2026 (referências inventadas)](https://revistapesquisa.fapesp.br/referencias-inventadas/) |
 | 2026-12-20 | [OpenAI (idade)](https://help.openai.com/pt-pt/articles/8313401-is-chatgpt-safe-for-all-ages), [OpenAI (controlo parental)](https://help.openai.com/pt-pt/articles/12315553-parental-controls-on-chatgpt-faq), [Google, ajuda do Gemini](https://support.google.com/gemini/answer/16109150?hl=en), [UNICEF via ONU News, 23 fev. 2026](https://news.un.org/pt/story/2026/02/1852449) |
+| 2026-12-24 | [OIT via ONU News, 20 mai. 2025](https://brasil.un.org/pt-br/294685-oit-um-em-cada-quatro-empregos-corre-o-risco-de-ser-transformado-pela-ia-generativa) |
 | 2026-12-21 | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [Leak, 12 dez. 2026](https://www.leak.pt/atencao-mensagens-encomendas-retidas-natal-esquema-limpa-contas) |
 
 ## Ideias ainda por usar
@@ -49,6 +57,7 @@
 ### Perguntas do público (análise de 19/12/2026: INE, NOVA/ICNOVA, BCG, Google Year in Search 2026 Portugal)
 
 Criar com a IA (o tema que mais cresce nas pesquisas em Portugal; sempre com um ângulo de proteção):
+- Criar o convite da festa de Ano Novo com IA (sem fotos de outras pessoas)
 - Criar um postal de Natal ou de Ano Novo com IA grátis (e que fotos nunca carregar)
 - Dar vida a uma foto antiga da família com IA: o que é possível e cuidados com fotos de outras pessoas
 - Criar uma música de aniversário com IA para um avô (e saber que é feita por IA)
@@ -59,23 +68,21 @@ Criar com a IA (o tema que mais cresce nas pesquisas em Portugal; sempre com um 
 Primeiros passos (público 45-65 e avós):
 - Que IA usar e quanto custa: há versões grátis?
 - A IA percebe português de Portugal?
-- Falar com a IA pelo telemóvel em 1 minuto (a avó Rosa experimenta)
 - 3 coisas que a IA faz bem e 3 que faz mal
+- Pedir à IA para ler uma letra pequena (foto de um folheto ou receita), sem fotos de documentos pessoais
+- Escrever uma mensagem de Ano Novo à família com a IA (e pôr o toque pessoal)
 
 Privacidade:
 - Apagar o que disseste à IA (histórico) e desligar o treino com as tuas conversas
+- Protege-te: a pergunta secreta do banco e o código que o banco nunca pede por telefone
 - O que acontece às fotos que envias a uma IA
 
 Confiança:
 - Série «Perguntei à IA… e enganou-se»: saúde, direito, dinheiro (com o porquê de confirmar)
 
 Trabalho:
-- A IA vai tirar-me o emprego? Resposta honesta, com fonte séria (quinta-feira)
-
-- PRIORITÁRIO, terça 2026-12-22: refazer em 3D o Reel da voz clonada (mesma história que 2026-12-09/cena.json, com «gancho»), para comparar com a versão 2D (14,7 s vistos em média). Exceção autorizada pelo David à regra de não repetir.
 
 - Preparar uma viagem com a IA
-- Mito ou realidade: a IA vai substituir o meu trabalho?
 - Como pedir à IA para te explicar um contrato (e os limites) (fatura já usada no Reel de 2026-12-14)
 - Deepfakes em vídeo: como reconhecer
 - A IA no telemóvel: assistentes que já tens sem saber
@@ -83,20 +90,20 @@ Trabalho:
 - Phishing escrito por IA: emails falsos cada vez mais perfeitos
 - Natal: mensagens de boas festas e cartões com IA (sem copiar e colar)
 - Ano novo: usar a IA para planear objetivos realistas para 2027
-- Ditar em vez de escrever: falar com a IA por voz no telemóvel
 - IA na escola: preparar uma apresentação oral sem copiar (a IA faz perguntas, tu respondes)
-- IA na escola: um exercício de Matemática explicado passo a passo (sem dar logo a resposta)
 - IA na escola: verificar uma fonte para um trabalho
+- IA na escola: preparar o regresso às aulas em janeiro (quiz da matéria do 1.º período)
+- Alerta burla: falsos serviços de apoio ao cliente com números publicados em fóruns (relatório Google, dez. 2026)
+- Alerta burla: QR codes maliciosos em mensagens de falsas empresas (relatório Google, dez. 2026)
 - IA na escola: regras da IA nos trabalhos de casa, para combinar em família
 - Protege-te: chaves de acesso (passkeys) e autenticação em 2 passos explicadas à avó
 - Protege-te: atualizações do telemóvel, porque importam
 - IA na escola: resumir um livro sem fazer batota (ler primeiro, discutir depois)
 - IA na escola: recuperar a matéria nas férias, plano de 15 minutos por dia
-- Protege-te: a palavra-chave da família contra chamadas com voz clonada
 - Protege-te: as fotos dos filhos nas redes e as imagens feitas por IA
 - Protege-te: desligar o treino da IA com as tuas conversas (definições de privacidade)
 - Alerta burla: deepfake em videochamada a fingir ser familiar ou chefe (procurar alerta oficial recente)
-- IA no trabalho (próximos temas): folhas de cálculo/Excel, preparar uma entrevista de emprego, relatórios, apresentações
+- IA no trabalho (próximos temas): folhas de cálculo/Excel, relatórios, apresentações, repetir o phishing no email do trabalho
 - Pedir à IA para simplificar uma carta das Finanças ou da Segurança Social (sem dados pessoais)
 
 ## IA no trabalho: temas usados
@@ -105,6 +112,7 @@ Trabalho:
 |---|---|
 | 2026-12-11 | 5 formas de a IA poupar horas no trabalho (visão geral) |
 | 2026-12-17 | Reuniões: agenda, tarefas com dono, resumo para quem faltou, email de seguimento, «podia ser um email» |
+| 2026-12-24 | Carreira e IA: mapear tarefas, aprender 15 min/dia, CV, treinar entrevista, propor à chefia (Reel: «A IA vai tirar-me o emprego?») |
 
 ## Seguidores Instagram (registo semanal)
 

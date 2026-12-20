@@ -1,0 +1,101 @@
+{
+ "versao": 3,
+ "tema": "alerta",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Alerta burla · IA",
+   "title": "A voz é dele. [Não] é ele.",
+   "sub": "Voz clonada por IA: combina já a palavra secreta da família.",
+   "ilustra": [
+    "telephone-receiver",
+    "robot",
+    "warning"
+   ],
+   "tabi_diz": "Desliga e liga tu!",
+   "ecra": "alerta"
+  },
+  {
+   "kind": "tip",
+   "num": "01",
+   "title": "Como [funciona]",
+   "body": "Com IA, curtas gravações (vídeos e áudios das redes) chegam para imitar uma voz.",
+   "sms": {
+    "de": "«Tiago» · áudio",
+    "texto": "Avó, sou eu! Tive um acidente. Preciso de dinheiro [já]. Não digas à mãe!"
+   }
+  },
+  {
+   "kind": "tip",
+   "num": "02",
+   "title": "Os [sinais]",
+   "body": "Pressa, pedido de segredo e dinheiro por transferência imediata ou cartões de oferta.",
+   "emoji": "stopwatch",
+   "etiqueta": "Sinais",
+   "legenda": "Urgência + segredo + dinheiro"
+  },
+  {
+   "kind": "tip",
+   "num": "03",
+   "title": "Palavra [secreta]",
+   "body": "Combinem uma palavra ou pergunta que só a família sabe. A GNR e a PJ recomendam-no.",
+   "emoji": "locked-with-key",
+   "etiqueta": "Faz hoje",
+   "legenda": "Uma palavra só vossa"
+  },
+  {
+   "kind": "tip",
+   "num": "04",
+   "title": "Como a [escolher]",
+   "body": "Nada que se descubra nas redes sociais. E não a escrevas em mensagens.",
+   "comparar": {
+    "mau": "O nome do cão ou a data de anos: estão nas redes.",
+    "bom": "Uma memória de família que nunca publicaram."
+   }
+  },
+  {
+   "kind": "tip",
+   "num": "05",
+   "title": "Desliga e [liga]",
+   "body": "Liga tu para o número guardado na agenda, não para o que aparece no ecrã.",
+   "chat": [
+    [
+     "eu",
+     "Recebi um áudio do meu neto a pedir dinheiro com pressa. É burla?"
+    ],
+    [
+     "ia",
+     "Pode ser voz clonada. [Desliga e liga tu] para o número que já conheces."
+    ]
+   ]
+  },
+  {
+   "kind": "tip",
+   "num": "06",
+   "title": "Já [pagaste]?",
+   "body": "Liga logo ao banco e apresenta queixa na PSP, GNR ou PJ. Guarda números, horas e mensagens.",
+   "emoji": "bank",
+   "etiqueta": "Agir já",
+   "legenda": "Banco primeiro, depois queixa"
+  },
+  {
+   "kind": "end",
+   "kicker": "Fontes",
+   "title": "A voz copia-se. A [palavra] não.",
+   "body": "PJ, set. 2026 (via Leak): curtas gravações e conselhos. GNR, jun. 2026 (via IOL): palavra-código. Deloitte Fraud Survey, dez. 2026 (via Forever Young/SAPO): segundos de voz e ligar de volta.",
+   "cta1": "Guarda e combina a palavra hoje.",
+   "cta2": "Envia aos teus pais e avós."
+  }
+ ],
+ "alts": [
+  "Alerta burla IA: a voz é dele, mas não é ele. Voz clonada por IA: combina já a palavra secreta da família.",
+  "Como funciona: com IA, curtas gravações chegam para imitar uma voz. Exemplo de mensagem de voz falsa de um neto a pedir dinheiro com urgência e segredo.",
+  "Sinais: pressa, pedido de segredo e dinheiro por transferência imediata ou cartões de oferta.",
+  "Palavra secreta: combinem uma palavra ou pergunta que só a família sabe, como recomendam a GNR e a PJ.",
+  "Como escolher: evita o nome do cão ou datas de anos que estão nas redes; melhor uma memória de família nunca publicada.",
+  "Desliga e liga tu para o número guardado na agenda, não para o que aparece no ecrã.",
+  "Já pagaste? Liga logo ao banco e apresenta queixa na PSP, GNR ou PJ, guardando números, horas e mensagens.",
+  "Fontes: PJ, setembro de 2026, via Leak; GNR, junho de 2026, via IOL; Deloitte Fraud Survey, dezembro de 2026, via Forever Young SAPO. A voz copia-se, a palavra não."
+ ],
+ "caption": "Burla da voz clonada: como proteger os teus avós com uma palavra secreta 🔐📞\n\nCom inteligência artificial, bastam curtas gravações (um vídeo, um áudio nas redes) para imitar a voz de um filho ou de um neto. A PJ e a GNR alertam para chamadas a pedir dinheiro com urgência.\n\nO que fazer:\n1. Combina hoje uma palavra ou pergunta secreta com a família (nada que esteja nas redes)\n2. Pressa + segredo + dinheiro? Desliga\n3. Liga tu para o número guardado na agenda\n4. Já pagaste? Banco primeiro, depois queixa na PSP, GNR ou PJ\n\nJá alguém da tua família recebeu uma chamada destas?\n📩 Envia aos teus pais e avós, e combinem-na ainda hoje.\n\nFontes: PJ, setembro de 2026 (via Leak); GNR, junho de 2026 (via IOL); Deloitte Fraud Survey 2026, dezembro de 2026 (via Forever Young/SAPO).\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal"
+}

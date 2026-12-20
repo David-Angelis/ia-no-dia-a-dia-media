@@ -1,0 +1,88 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "cenario": "sala",
+ "gancho": {
+  "texto": "Tive um [acidente]!",
+  "cor": "alerta",
+  "som": "alarme"
+ },
+ "falas": [
+  {
+   "quem": "burlao",
+   "esq": "rosa",
+   "dir": "burlao",
+   "telefone": [
+    "rosa",
+    "burlao"
+   ],
+   "chamada": "CHAMADA · «NETO»",
+   "texto": "Avó, sou eu! Tive um acidente!"
+  },
+  {
+   "quem": "rosa",
+   "gesto": "susto",
+   "texto": "Ai, meu Deus! Vou já transferir!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "telefone": [
+    "rosa"
+   ],
+   "ecra": "alerta",
+   "titulo": "Pista: voz copiada por IA",
+   "emoji": "robot",
+   "texto": "Alto, Rosa! Com IA, copiam vozes com segundos de áudio.",
+   "destaque": [
+    "copiam",
+    "vozes"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "telefone",
+   "telefone": [],
+   "titulo": "Passo 1: desliga e liga tu",
+   "emoji": "telephone-receiver",
+   "texto": "Desliga e liga tu para o número que já conheces.",
+   "destaque": [
+    "desliga"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "titulo": "Passo 2: palavra secreta",
+   "emoji": "locked-with-key",
+   "coracao": true,
+   "texto": "E combinem uma palavra secreta, só da família.",
+   "destaque": [
+    "secreta"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "gesto": "festa",
+   "texto": "Liguei! O Tiago está no sofá… a comer bolo-rei!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "A palavra não se copia.",
+   "emoji": "shield",
+   "texto": "A voz copia-se. A palavra secreta, não."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a quem tem avós.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "PJ e GNR, 2026"
+ },
+ "caption": "Chamada do teu neto a pedir dinheiro? Pode ser voz clonada por IA 📞⚠️\n\nA avó Rosa ouviu «Avó, tive um acidente!» e quase transferiu. Com IA, bastam curtas gravações para copiar uma voz. O que o Tabi lhe ensinou:\n1. Desliga e liga tu para o número que já conheces\n2. Combinem uma palavra secreta, só da família (a GNR e a PJ recomendam)\n\nA voz copia-se. A vossa palavra secreta, não. ❤️\n\nJá alguém da tua família recebeu uma chamada destas?\n📩 Envia aos teus pais e avós.\n\nFontes: PJ, setembro de 2026 (via Leak); GNR, junho de 2026 (via IOL).\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal",
+ "short": {
+  "title": "Voz clonada por IA: chamada falsa do neto? Como te protegeres",
+  "text": "A avó Rosa recebe uma chamada com a voz do neto, mas é uma voz copiada por IA. O Tabi mostra o reflexo certo e a palavra secreta da família. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #burlas #segurancaonline"
+ }
+}

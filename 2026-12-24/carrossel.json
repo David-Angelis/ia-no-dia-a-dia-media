@@ -1,0 +1,77 @@
+{
+ "versao": 3,
+ "tema": "trabalho",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "IA no trabalho",
+   "title": "5 prompts para a IA [trabalhar] contigo",
+   "sub": "Medo da IA? Aprende a usá-la.",
+   "ilustra": [
+    "briefcase",
+    "robot",
+    "rocket"
+   ],
+   "tabi_diz": "Eu ajudo, tu decides!",
+   "ecra": "check"
+  },
+  {
+   "kind": "prompt",
+   "num": "01",
+   "title": "Mapear as tuas tarefas",
+   "prompt": "Trabalho como [profissão]. Estas são as minhas tarefas da semana: [lista]. Em quais me podes ajudar e como?",
+   "body": "Para veres onde a IA te poupa tempo (e onde não serve).",
+   "emoji": "clipboard"
+  },
+  {
+   "kind": "prompt",
+   "num": "02",
+   "title": "Aprender 15 min por dia",
+   "prompt": "Cria-me um plano de 10 dias, 15 minutos por dia, para aprender a usar a IA em [tarefa]. Um exercício por dia.",
+   "body": "Pequenos passos, sem cursos caros.",
+   "emoji": "stopwatch"
+  },
+  {
+   "kind": "prompt",
+   "num": "03",
+   "title": "Atualizar o CV",
+   "prompt": "Reescreve esta experiência do meu CV com verbos de ação e resultados, sem inventar nada: [cola o texto]",
+   "body": "Revê tudo: a IA pode exagerar ou inventar.",
+   "emoji": "page-facing-up"
+  },
+  {
+   "kind": "prompt",
+   "num": "04",
+   "title": "Treinar uma entrevista",
+   "prompt": "Faz de entrevistador para uma vaga de [cargo]. Faz-me uma pergunta de cada vez e, no fim, diz-me o que melhorar.",
+   "body": "Treina em voz alta antes do dia.",
+   "emoji": "handshake"
+  },
+  {
+   "kind": "prompt",
+   "num": "05",
+   "title": "Falar com a chefia",
+   "prompt": "Ajuda-me a preparar 3 pontos para propor à minha chefia como usar a IA em [tarefa], com cuidados de privacidade.",
+   "body": "Mostra iniciativa, e respeita as regras da empresa.",
+   "emoji": "speech-balloon"
+  },
+  {
+   "kind": "end",
+   "kicker": "Atenção",
+   "title": "Nada de dados [confidenciais].",
+   "body": "Não coles dados de clientes, colegas ou da empresa. Confirma as regras sobre IA e relê antes de usar. A OIT (maio de 2025) diz que é mais provável a IA transformar empregos do que eliminá-los.",
+   "cta1": "Guarda para usar amanhã",
+   "cta2": "Envia a um colega preocupado com a IA"
+  }
+ ],
+ "alts": [
+  "IA no trabalho: 5 prompts para a IA trabalhar contigo. Medo de ser substituído? Começa por aprender a usá-la.",
+  "Prompt 1: mapear as tuas tarefas e perguntar à IA em quais pode ajudar.",
+  "Prompt 2: plano de 10 dias, 15 minutos por dia, para aprender a usar a IA numa tarefa.",
+  "Prompt 3: reescrever uma experiência do CV com verbos de ação, sem inventar nada.",
+  "Prompt 4: a IA faz de entrevistador, uma pergunta de cada vez, e diz o que melhorar.",
+  "Prompt 5: preparar 3 pontos para propor à chefia como usar a IA, com cuidados de privacidade.",
+  "Atenção: nada de dados confidenciais; confirma as regras da empresa e relê. Fonte: OIT, maio de 2025."
+ ],
+ "caption": "A IA vai tirar-me o emprego? 5 prompts para a pôr a trabalhar contigo 💼🤖\n\nSegundo a OIT (maio de 2025), cerca de 1 em cada 4 empregos no mundo está exposto à IA generativa, mas o resultado mais provável é transformar o trabalho, e não substituí-lo. A melhor defesa é aprender a usá-la:\n\n1. Mapear as tuas tarefas\n2. Aprender 15 minutos por dia\n3. Atualizar o CV (sem inventar)\n4. Treinar uma entrevista\n5. Propor à chefia como usar a IA\n\n⚠️ Nada de dados de clientes, colegas ou da empresa. Confirma as regras sobre IA no teu trabalho.\n\nQue tarefa do teu dia passavas já à IA?\n📩 Envia a um colega que anda preocupado com a IA.\n\nFonte: OIT, maio de 2025 (via ONU News).\n\n#inteligenciaartificial #IA #trabalho #emprego #portugal"
+}
