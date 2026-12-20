@@ -1,0 +1,75 @@
+{
+ "header": "IA NO TRABALHO",
+ "music": 1,
+ "velocidade": 1.12,
+ "cenario": "escritorio",
+ "gancho": {
+  "texto": "O meu [emprego]?!",
+  "cor": "alerta",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "ana",
+   "esq": "ana",
+   "gesto": "susto",
+   "texto": "A IA vai tirar-me o emprego?!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "grafico",
+   "titulo": "OIT: mais transformação",
+   "emoji": "bar-chart",
+   "texto": "Calma, Ana. A OIT diz: é mais provável transformar do que substituir.",
+   "destaque": [
+    "transformar",
+    "substituir"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "titulo": "Passo 1: lista as tarefas",
+   "emoji": "clipboard",
+   "coracao": true,
+   "texto": "Lista as tuas tarefas e pergunta-me em quais posso ajudar.",
+   "destaque": [
+    "tarefas",
+    "ajudar"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo 2: 15 min por dia",
+   "emoji": "stopwatch",
+   "texto": "Depois treina comigo quinze minutos por dia. Sem dados confidenciais.",
+   "destaque": [
+    "confidenciais"
+   ]
+  },
+  {
+   "quem": "ana",
+   "gesto": "festa",
+   "texto": "Então ficas tu com as atas, e eu com as ideias!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Quem aprende, ganha.",
+   "emoji": "rocket",
+   "texto": "Combinado. Quem aprende a usar a IA fica à frente."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a um colega preocupado.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "OIT, maio de 2025"
+ },
+ "caption": "A IA vai tirar-me o emprego? A resposta honesta 💼\n\nA Ana entrou em pânico. Segundo a OIT (maio de 2025), cerca de 1 em cada 4 empregos no mundo está exposto à IA generativa, mas o mais provável é o trabalho mudar, e não desaparecer. O que o Tabi sugere:\n1. Lista as tuas tarefas e pergunta à IA em quais pode ajudar\n2. Treina 15 minutos por dia, sem dados confidenciais\n\nQuem aprende a usar a IA fica à frente.\n\nQue tarefa do teu trabalho passavas já à IA?\n📩 Envia a um colega que anda preocupado com isto.\n\nFonte: OIT, maio de 2025 (via ONU News).\n\n#inteligenciaartificial #IA #trabalho #emprego #portugal",
+ "short": {
+  "title": "A IA vai tirar-me o emprego? A resposta honesta",
+  "text": "A Ana tem medo de ser substituída pela IA. O Tabi explica o que diz a OIT e por onde começar. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #trabalho #emprego"
+ }
+}

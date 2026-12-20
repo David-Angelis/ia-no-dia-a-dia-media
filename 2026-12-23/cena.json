@@ -1,0 +1,74 @@
+{
+ "header": "IA NA ESCOLA",
+ "music": 1,
+ "velocidade": 1.12,
+ "cenario": "escritorio",
+ "gancho": {
+  "texto": "Tive [negativa]!",
+  "cor": "alerta",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "gesto": "susto",
+   "texto": "Tive negativa! E fiz os TPC todos com a IA!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "alerta",
+   "titulo": "Copiar não é treinar",
+   "emoji": "brain",
+   "texto": "Pois. Eu dava a resposta e tu não treinavas.",
+   "destaque": [
+    "resposta",
+    "treinavas"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "titulo": "Passo 1: pede pistas",
+   "emoji": "light-bulb",
+   "coracao": true,
+   "texto": "Pede: explica passo a passo, mas sem me dares o resultado.",
+   "destaque": [
+    "passo",
+    "resultado"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "titulo": "Passo 2: resolve e corrige",
+   "emoji": "writing-hand",
+   "texto": "Depois resolve tu e pede-me para corrigir.",
+   "destaque": [
+    "corrigir"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "Fiz sozinho! E a IA é que se enganou numa conta!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Quem treina és tu.",
+   "emoji": "graduation-cap",
+   "texto": "Viste? Agora quem sabe és tu. Eu também erro."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto à tua turma.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Fazer os TPC de Matemática com a IA dá negativa? Depende de como a usas 📐\n\nO Tiago copiou as respostas… e no teste não sabia fazer. O truque do Tabi:\n1. Pede: «Explica passo a passo, mas sem me dares o resultado»\n2. Resolve tu e pede à IA para corrigir\n\nE confirma sempre: a IA também se engana nas contas. 😅\n\nQual é a disciplina que te dá mais dores de cabeça?\n📩 Envia à tua turma ou a pais com filhos na escola.\n\n#inteligenciaartificial #IA #escola #matematica #portugal",
+ "short": {
+  "title": "IA nos TPC de Matemática: ajuda ou faz negativa?",
+  "text": "O Tiago fez os TPC com a IA e teve negativa. O Tabi mostra como pedir pistas em vez da resposta e treinar a sério. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #escola #matematica"
+ }
+}

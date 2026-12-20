@@ -1,0 +1,90 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "cenario": "sala",
+ "gancho": {
+  "texto": "Amor, [ajuda]-me!",
+  "cor": "alerta",
+  "som": "sms",
+  "mensagem": {
+   "de": "«Marco» ❤️ · agora",
+   "texto": "Feliz Natal, amor! Preciso de dinheiro para o voo…"
+  }
+ },
+ "falas": [
+  {
+   "quem": "burlao",
+   "esq": "ana",
+   "dir": "burlao",
+   "telefone": [
+    "ana",
+    "burlao"
+   ],
+   "chamada": "VÍDEO · «MARCO»",
+   "texto": "Amor, preciso de dinheiro para o voo!"
+  },
+  {
+   "quem": "ana",
+   "texto": "Claro! Até falámos por vídeo, és mesmo tu!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "telefone": [
+    "ana"
+   ],
+   "ecra": "alerta",
+   "titulo": "Pista: rosto e voz falsos",
+   "emoji": "robot",
+   "texto": "Alto, Ana! Com IA, imitam rosto e voz numa chamada de vídeo.",
+   "destaque": [
+    "rosto",
+    "voz"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "titulo": "Pista 2: pressa e dinheiro",
+   "emoji": "money-bag",
+   "texto": "Amor rápido, nunca ao vivo, e logo um pedido de dinheiro?",
+   "destaque": [
+    "dinheiro"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo: não envies nada",
+   "emoji": "no-entry",
+   "coracao": true,
+   "texto": "Nunca envies dinheiro a quem só conheces pela internet.",
+   "destaque": [
+    "nunca"
+   ]
+  },
+  {
+   "quem": "ana",
+   "gesto": "festa",
+   "texto": "Pedi-lhe para tomar um café amanhã… e desapareceu!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Amor não pede dinheiro.",
+   "emoji": "red-heart",
+   "texto": "Quem gosta de ti não te pede transferências."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a quem anda em apps de encontros.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "Google (dez. 2026) e PSP"
+ },
+ "caption": "Namorado da internet a pedir dinheiro no Natal? Com IA, até a videochamada pode ser falsa 💔⚠️\n\nA Ana confiou porque «o viu» numa chamada de vídeo. A Google alertou este mês que, nas burlas românticas, os burlões já usam clonagem de voz e troca de rosto em tempo real. Sinais e reflexos (PSP):\n1. Amor muito rápido, nunca um encontro ao vivo\n2. Logo um pedido de dinheiro ou de cartões de oferta\n3. Nunca envies dinheiro a quem só conheces pela internet\n\nQuem gosta de ti não te pede transferências. ❤️\n\nConheces alguém que já recebeu mensagens destas?\n📩 Envia a um amigo ou familiar que anda em apps de encontros.\n\nFontes: relatório da Google de 10 de dezembro de 2026 (via Marketeer); PSP, junho de 2026 (via DNoticias).\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal",
+ "short": {
+  "title": "Burla do amor com IA: a videochamada também pode ser falsa",
+  "text": "A Ana quase enviou dinheiro a um «namorado» que só conhecia pela internet. O Tabi mostra os sinais da burla romântica com IA. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #burlas #segurancaonline"
+ }
+}

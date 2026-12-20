@@ -1,0 +1,75 @@
+{
+ "header": "PRIMEIROS PASSOS",
+ "music": 1,
+ "velocidade": 1.12,
+ "cenario": "sala",
+ "gancho": {
+  "texto": "Escrever? [Impossível]!",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "rosa",
+   "esq": "rosa",
+   "telefone": [
+    "rosa"
+   ],
+   "gesto": "susto",
+   "texto": "Telemóvel novo e não consigo escrever nada!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "Fala, não escrevas",
+   "emoji": "microphone",
+   "texto": "Calma, Rosa! Não precisas de escrever. Podes falar comigo.",
+   "destaque": [
+    "falar"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "telefone",
+   "titulo": "Passo 1: o microfone",
+   "emoji": "studio-microphone",
+   "texto": "Abre a app de IA, toca no microfone e fala normalmente.",
+   "destaque": [
+    "microfone"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo 2: pede e relê",
+   "emoji": "speech-balloon",
+   "coracao": true,
+   "texto": "Pede: escreve um obrigado ao meu neto. E relê antes de enviar.",
+   "destaque": [
+    "relê"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "gesto": "festa",
+   "texto": "Ficou lindo! Mas os beijinhos ponho eu."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "O carinho é teu.",
+   "emoji": "red-heart",
+   "texto": "A IA ajuda a escrever. O carinho é todo teu."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto à tua avó.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Telemóvel novo e não consegues escrever? Fala com a IA 🎙️📱\n\nA avó Rosa recebeu um telemóvel no Natal e as letras eram pequeninas demais. O Tabi ensinou-lhe:\n1. Abre a app de IA, toca no microfone e fala normalmente\n2. Pede: «Escreve um obrigado ao meu neto» e relê antes de enviar\n\nSem moradas, números de cartão nem palavras-passe nas conversas. E os beijinhos? Esses são todos dela. 😘\n\nQuem te ensinou a mexer no teu primeiro telemóvel?\n📩 Envia à tua avó, ao teu avô ou a quem recebeu um telemóvel novo.\n\n#inteligenciaartificial #IA #telemovel #avos #portugal",
+ "short": {
+  "title": "Como falar com a IA no telemóvel sem escrever?",
+  "text": "A avó Rosa tem um telemóvel novo e não consegue escrever. O Tabi mostra como falar com a IA pelo microfone. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #telemovel #avos"
+ }
+}
