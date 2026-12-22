@@ -1,0 +1,103 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "cenario": "sala",
+ "jogo": {
+  "vidas": 3
+ },
+ "gancho": {
+  "texto": "Modo [burla]: ON",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "gesto": "festa",
+   "texto": "Novo jogo: apanhar burlas! Três vidas!"
+  },
+  {
+   "quem": "burlao",
+   "dir": "burlao",
+   "nivel": "NÍVEL 1",
+   "titulo": "Smishing: SMS falso",
+   "emoji": "mobile-phone",
+   "chamada": "SMS · «ENCOMENDA»",
+   "texto": "Encomenda retida! Paga já neste link."
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "pontos": 100,
+   "texto": "Pressa e link? Burla! Apagado!",
+   "destaque": [
+    "burla"
+   ]
+  },
+  {
+   "quem": "burlao",
+   "nivel": "NÍVEL 2",
+   "titulo": "Vishing: falso banco",
+   "emoji": "bank",
+   "telefone": [
+    "tiago",
+    "burlao"
+   ],
+   "chamada": "CHAMADA · «BANCO»",
+   "texto": "Fala o banco. Diga o código que recebeu."
+  },
+  {
+   "quem": "tiago",
+   "gesto": "susto",
+   "vida": -1,
+   "texto": "É o quatro, sete… Ups!"
+  },
+  {
+   "quem": "burlao",
+   "nivel": "BOSS FINAL",
+   "titulo": "Voz clonada por IA",
+   "emoji": "robot",
+   "telefone": [
+    "tiago",
+    "burlao"
+   ],
+   "chamada": "CHAMADA · «MÃE»",
+   "texto": "Filho, sou a mãe! Manda dinheiro, já!"
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "pontos": 100,
+   "telefone": [],
+   "texto": "Qual é a palavra secreta? … Desligou!",
+   "destaque": [
+    "secreta"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "check",
+   "titulo": "Não há vidas extra.",
+   "emoji": "shield",
+   "coracao": true,
+   "texto": "O banco nunca pede códigos. Aqui não há vidas extra.",
+   "destaque": [
+    "nunca",
+    "códigos"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem cairia no nível 2.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "PJ, GNR e Deloitte, 2026"
+ },
+ "caption": "Smishing, vishing ou voz clonada: consegues apanhar as 3 burlas? 🎮⚠️\n\nO Tiago jogou ao «Modo burla» e perdeu uma vida no nível 2. As regras do jogo (e da vida real):\n1. SMS com pressa e link = burla\n2. O banco nunca pede códigos por telefone\n3. Voz da família a pedir dinheiro? Faz a pergunta secreta\n\nEm que nível é que tu caías?\n📩 Envia aos teus pais e avós: aqui não há vidas extra.\n\nFontes: PJ e GNR, 2026; Deloitte Fraud Survey 2026 (via SAPO).\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal",
+ "short": {
+  "title": "Consegues apanhar estas 3 burlas? SMS, banco e voz clonada",
+  "text": "O Tiago joga ao «Modo burla»: SMS falso, falso banco e voz clonada por IA. Em que nível caías tu? Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #burlas #segurancaonline"
+ }
+}
