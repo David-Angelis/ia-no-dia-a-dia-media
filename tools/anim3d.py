@@ -21,6 +21,10 @@ Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
            "coracao": true numa fala (normalmente o conselho mais util do Tabi): um coracao pulsa no ecra durante essa fala,
                     para lembrar o gosto sem o pedir por palavras.
            "gesto": "susto" da uma cara assustada (olhos grandes, boca aberta), tambem quando a personagem se cala.
+  "jogo" (opcional, Reels em formato jogo de video): {"vidas": 3}. Mostra no topo as vidas (coracoes) e a pontuacao (★).
+           Em cada fala, opcional: "nivel": "NÍVEL 1" (bandeira grande ao comecar a fala, com som), "pontos": 100 (a pontuacao
+           sobe com «+100», clarao lima e som de moeda), "vida": -1 (um coracao parte-se, clarao vermelho, «-1 VIDA», som de erro).
+           Modelo: exemplos/modo-jogo/cena.json.
 Personagens: tabi, rosa, tiago, ana, burlao. Uma personagem nova num lado entra a saltar; a que sai desliza para fora.
 O 1.o quadro ja mostra o cartao da 1.a fala e a 1.a palavra (gancho). Planos de camara automaticos: um por fala (falas longas tem dois), plano geral nas «festas» e no fim.
 """
@@ -112,9 +116,17 @@ def linha_temporal(spec):
             planos.append({"t0": ini + j * passo, "t1": ini + (j + 1) * passo, "tipo": tp, "x": x})
     planos.append({"t0": segs[-1]["t1"] + 0.1, "t1": total, "tipo": "W", "x": 0})
     if spec.get("gancho"): segs[0]["card"] = None
+    jogo = None
+    if spec.get("jogo"):
+        ev = []
+        for fl, s in zip(spec["falas"], segs):
+            if fl.get("nivel"): ev.append({"t": max(0.05, s["t0"] - 0.25), "nivel": fl["nivel"]})
+            if fl.get("pontos"): ev.append({"t": s["t0"] + 0.35, "pontos": fl["pontos"]})
+            if fl.get("vida"): ev.append({"t": s["t0"] + 0.35, "vida": fl["vida"]})
+        jogo = {"vidas": spec["jogo"].get("vidas", 3), "coracao": emoji.svg("red-heart", 74), "eventos": ev}
     elenco = sorted({p["nome"] for p in pres})
     tl = {"dur": total, "header": header, "cenario": spec.get("cenario", "sala"), "fim": spec["fim"], "segs": segs, "gancho": spec.get("gancho"),
-          "presencas": pres, "planos": planos, "elenco": elenco}
+          "presencas": pres, "planos": planos, "elenco": elenco, "jogo": jogo}
     return tl, audios
 
 
@@ -130,6 +142,17 @@ def som_gancho(tipo, sr=44100):
     elif tipo == "alarme":
         s += 0.22 * np.sign(np.sin(2 * np.pi * (880 + 220 * (np.floor(t * 8) % 2)) * t)) * (t < 0.55)
     return (s * 0.6).astype(np.float32)
+
+
+def som_jogo(tipo, sr=44100):
+    """Efeitos sonoros originais de 8 bits (onda quadrada sintetizada) para o modo jogo."""
+    def nota(f, d, vol=0.22):
+        t = np.arange(int(d * sr)) / sr
+        return vol * np.sign(np.sin(2 * np.pi * f * t)) * np.minimum(1, (d - t) * 40)
+    if tipo == "pontos": seq = [(988, .07), (1319, .16)]
+    elif tipo == "vida": seq = [(392, .12), (311, .12), (233, .28)]
+    else: seq = [(523, .08), (659, .08), (784, .08), (1047, .2)]
+    return np.concatenate([nota(f, d) for f, d in seq]).astype(np.float32)
 
 
 def servidor(pasta):
@@ -170,6 +193,10 @@ def main(path, modo="render"):
         i = int(t0 * sr); mix[i:i + len(a)] += a[: len(mix) - i]
     if spec.get("gancho"):
         fx = som_gancho(spec["gancho"].get("som", "impacto")); mix[:len(fx)] += fx[:len(mix)]
+    if tl.get("jogo"):
+        for e in tl["jogo"]["eventos"]:
+            fx = som_jogo("pontos" if e.get("pontos") else "vida" if e.get("vida") else "nivel")
+            i = int(e["t"] * sr); mix[i:i + len(fx)] += fx[: max(0, len(mix) - i)]
     with wave.open(f"{WORK}/voz.wav", "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
     music.make(tl["dur"], f"{WORK}/m.wav", spec.get("music", 0))
