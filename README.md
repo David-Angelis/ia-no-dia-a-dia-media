@@ -24,6 +24,18 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
 - `tools/yt-skills/` : skills YouTube (yt-script, yt-shorts, yt-retention, yt-edit), ver o README da pasta
 - `TEMAS.md` : historico dos temas publicados, para nao repetir
 
+## YouTube: skills obrigatórias (pedido do David, 23/12/2026)
+
+Tudo o que vai para o YouTube (episódios «História da IA», Shorts dos Reels, Shorts tirados dos episódios) é feito SEMPRE com as
+skills de `tools/yt-skills/` (ler o README da pasta e os SKILL.md antes de escrever):
+- **yt-script** em cada guião e cada abertura: 5 aberturas com as fórmulas de `hooks.json`, as 2 melhores pelos 5 critérios
+  (especificidade, «tu» nas 6 primeiras palavras, o que se perde, curiosidade, 9 a 24 palavras faladas), fica a mais forte.
+  O `hookscore.py` só lê inglês: usar os critérios, não a nota. Nos primeiros 2 s, o texto no ecrã (gancho) usa palavras
+  diferentes da fala. Título do Short = a pergunta que se escreve na pesquisa e que os primeiros 2 s confirmam.
+- **yt-shorts** depois de cada episódio: candidatos no `episodio.json` (`shorts_candidatos`) e o melhor refeito em vertical 3D.
+- **yt-retention** sempre que houver uma exportação em `youtube/retencao/` (resultado no mini-balanço de quarta-feira).
+- **yt-edit** para verificar pausas e repetições nas legendas de cada episódio antes de programar.
+
 ## Fluxo
 
 1. Uma branch `conteudo/<datas>` com os novos dias, aberta como pull request.

@@ -18,7 +18,7 @@ Formato conversa (todos os episódios; obrigatório para os episódios novos): o
 ecrã grande na parede onde aparece o painel; a câmara aproxima-se de quem fala e entra no ecrã nas cenas sem voz. Escreve
 episodio.mp4, legendas.srt, miniatura.png (imagem 3D) e a descrição com «Capítulos:». `tools/episodio_anim.py` (2D) fica como alternativa.
 
-**Skills YouTube (a partir do Ep. 4, pedido do David, ver `tools/yt-skills/README.md`):**
+**Skills YouTube (OBRIGATÓRIAS em todos os episódios e Shorts a partir de agora, pedido do David; ver `README.md` e `tools/yt-skills/README.md`):**
 - Guião com o método yt-script: escrever 5 aberturas com as fórmulas de `tools/yt-skills/yt-script/hooks.json`, guardar as 2 melhores
   pelos 5 critérios (não pela nota do `hookscore.py`, que só lê inglês) e ficar com a mais forte. Os primeiros 15 s confirmam o título,
   abrem a pergunta do episódio e provam que a resposta vem. Entre 0:15 e 0:45, dizer numa frase o que o episódio vai fazer, sem
