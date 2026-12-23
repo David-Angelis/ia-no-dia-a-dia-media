@@ -24,7 +24,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 WORK = "/tmp/retro_work"
 
 
-def chiptune(dur, out, sr=44100, bpm=140):
+def chiptune(dur, out, sr=44100, bpm=118):
     """Música chiptune original (onda quadrada, triângulo e ruído)."""
     n = int(dur * sr); t = np.arange(n) / sr; mix = np.zeros(n)
     beat = 60 / bpm; step = beat / 4
@@ -96,7 +96,7 @@ def main(path, modo="render"):
     if spec.get("gancho"): junta(0, anim3d.som_gancho(spec["gancho"].get("som", "impacto")))
     for e in ev: junta(e["t"], anim3d.som_jogo("pontos" if e.get("pontos") else "vida" if e.get("vida") else "nivel"))
     for nv in niveis:
-        if nv["tipo"] == "pontos": junta(max(0, nv["tm"] - 0.5), salto())
+        if nv["tipo"] == "pontos": junta(max(0, nv["tm"] - 0.7), salto())
     with wave.open(f"{WORK}/voz.wav", "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
     chiptune(tl["dur"], f"{WORK}/m.wav")

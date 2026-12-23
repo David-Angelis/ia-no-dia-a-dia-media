@@ -6,6 +6,7 @@ Requer: Node + Playwright (Chromium) e three.js: `cd tools/anim3d && npm install
 
 Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
   "header", "music", "velocidade", "fim": {"titulo", "cta", "fonte"}
+  "ritmo" (opcional, por defeito 1.0): multiplica a duração das vozes (1.12 = 12 % mais lento) ; "pausa" (por defeito 0.3 s) entre falas
   "cenario": "sala" (defeito) | "cozinha" | "escritorio"
   falas[]: "quem", "texto", "esq", "dir", "telefone", "chamada" (como em anim.py; esq/dir/telefone passam as falas seguintes)
            "titulo": quando uma fala TRAZ um titulo, aparece um cartao lima no topo durante essa fala (o gancho da 1.a fala
@@ -56,6 +57,7 @@ def linha_temporal(spec):
     header = spec.get("header", "IA NO DIA A DIA")
     burla = "BURLA" in header.upper()
     estado = {"esq": None, "dir": None, "telefone": []}
+    ritmo, pausa = spec.get("ritmo", 1.0), spec.get("pausa", 0.3)  # ritmo > 1: vozes mais lentas ; pausa: silêncio entre falas
     segs, audios, t = [], [], 0.15
     for i, fl in enumerate(spec["falas"]):
         mudou = segs and any(l in fl and fl[l] != estado[l] for l in ("esq", "dir"))
@@ -63,7 +65,7 @@ def linha_temporal(spec):
         for k in estado:
             if k in fl: estado[k] = fl[k]
         q = fl["quem"]
-        a = anim.gerar_voz(q, fl["texto"], anim.VEL.get(q, vel))
+        a = anim.gerar_voz(q, fl["texto"], round(anim.VEL.get(q, vel) * ritmo, 3))
         d = len(a) / 44100
         texto = voz.legenda(fl["texto"])
         card = None
@@ -86,7 +88,7 @@ def linha_temporal(spec):
                      "gesto": gesto, "telefone": list(estado["telefone"]), "chamada": fl.get("chamada") if isinstance(fl.get("chamada"), str) else ("CHAMADA" if fl.get("chamada") else None),
                      "esq": estado["esq"], "dir": estado["dir"], "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None})
         audios.append((t, a))
-        t += d + 0.3
+        t += d + pausa
     total = t + 2.2
     # presencas (quem esta em cada lado e quando)
     pres = []
