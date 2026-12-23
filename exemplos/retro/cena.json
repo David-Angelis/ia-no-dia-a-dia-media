@@ -1,0 +1,87 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "velocidade": 1.12,
+ "jogo": {
+  "vidas": 3
+ },
+ "gancho": {
+  "texto": "[MODO]\nBURLA: ON",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "Entrei no jogo! Três vidas. Bora!"
+  },
+  {
+   "quem": "burlao",
+   "nivel": "NÍVEL 1",
+   "inimigo": "sms",
+   "titulo": "Smishing: SMS falso",
+   "emoji": "mobile-phone",
+   "chamada": "SMS · «ENCOMENDA»",
+   "texto": "Encomenda retida! Paga já neste link."
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "pontos": 100,
+   "texto": "Pressa e link? Burla! Salto!",
+   "destaque": [
+    "burla"
+   ]
+  },
+  {
+   "quem": "burlao",
+   "nivel": "NÍVEL 2",
+   "inimigo": "telefone",
+   "titulo": "Vishing: falso banco",
+   "emoji": "bank",
+   "chamada": "CHAMADA · «BANCO»",
+   "texto": "Fala o banco. Diga o código que recebeu."
+  },
+  {
+   "quem": "tiago",
+   "gesto": "susto",
+   "vida": -1,
+   "texto": "É o quatro, sete… Ups!"
+  },
+  {
+   "quem": "burlao",
+   "nivel": "BOSS FINAL",
+   "inimigo": "boss",
+   "titulo": "Voz clonada por IA",
+   "emoji": "robot",
+   "chamada": "CHAMADA · «MÃE»",
+   "texto": "Filho, sou a mãe! Manda dinheiro, já!"
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "pontos": 100,
+   "texto": "Qual é a palavra secreta? … Desligou!",
+   "destaque": [
+    "secreta"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Não há vidas extra.",
+   "emoji": "shield",
+   "coracao": true,
+   "texto": "O banco nunca pede códigos. Aqui não há vidas extra.",
+   "destaque": [
+    "nunca",
+    "códigos"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem cairia no nível 2.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "PJ, GNR e Deloitte, 2026"
+ },
+ "caption": "Consegues passar os três níveis do «Modo burla»?\n\nO Tiago entrou no jogo e passou bem o primeiro nível, mas no segundo quase deu o código a um falso funcionário do banco e perdeu uma vida. No boss final, uma voz clonada por IA, safou-se com a palavra secreta da família.\n\nTrês regras simples:\n1. Um SMS com pressa e um link é quase sempre uma burla.\n2. O banco nunca pede códigos por telefone.\n3. Se a voz de um familiar te pedir dinheiro, faz-lhe uma pergunta que só ele saiba responder.\n\nEm que nível achas que terias caído?\n📩 Envia a quem joga contigo, pode poupar-lhe um susto.\n\nFontes: PJ e GNR, 2026; Deloitte Fraud Survey 2026 (via SAPO).\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal"
+}
