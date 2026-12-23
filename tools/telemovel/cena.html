@@ -73,9 +73,11 @@ window.setT = t => {
   // cartao
   const c = $('card');
   if (g.card && t >= g.t0 - .1 && t <= g.t1 + .25) { const k = ease((t - g.t0 + .1) / .2); c.style.opacity = 1; c.style.transform = `scale(${.6 + .4 * k})`; c.innerHTML = g.card.emoji + '<span>' + esc(g.card.titulo) + '</span>' } else c.style.opacity = 0;
-  // carimbo (fica ate ao fim)
+  // carimbo: fica ate chegar uma bolha nova (ou ate ao fim)
   let st = null; for (const s of S) if (s.carimbo && t >= s.t1 - .5) st = s;
-  if (st) { const u = t - st.t1 + .5, k = ease(u / .15); $('stamp').textContent = st.carimbo; $('stamp').style.opacity = k; $('stamp').style.transform = `translate(-50%,-50%) rotate(-12deg) scale(${1.8 - .8 * k})` } else $('stamp').style.opacity = 0;
+  const nova = st && TL.bolhas.find(b => b.t > st.t1 - .5);
+  if (st && nova && t >= nova.t) st = null;
+  if (st) { const u = t - st.t1 + .5, k = ease(u / .15) * (nova ? Math.min(1, (nova.t - t) / .2) : 1); $('stamp').textContent = st.carimbo; $('stamp').style.opacity = k; $('stamp').style.transform = `translate(-50%,-50%) rotate(-12deg) scale(${1.8 - .8 * k})` } else $('stamp').style.opacity = 0;
   // legenda palavra a palavra
   let w = null; for (const s of S) for (const o of s.words) if (t >= o.t0 && t < o.t1 + (o === s.words.at(-1) ? .25 : 0)) w = o;
   $('cap').innerHTML = w ? `<span style="transform:scale(${w.t0 <= 0 ? 1 : .7 + .3 * ease((t - w.t0) / .12)});color:${w.hl ? '#D7FF3A' : '#fff'}">${esc(w.w)}</span>` : '';

@@ -1,0 +1,38 @@
+{
+ "header": "CIBERSEGURANÇA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "BANCO (SMS)",
+ "numero": "Mensagem de texto",
+ "gancho": {"texto": "Conta [bloqueada]!", "cor": "alerta", "som": "sms"},
+ "falas": [
+  {"quem": "burlao", "ecra": "chat",
+   "msgs": [["eles", "Devido ao ataque informático, a sua conta foi bloqueada."], ["eles", "Valide já os seus dados: banco-seguro-valida.co"]],
+   "texto": "A sua conta foi bloqueada. Valide já os seus dados aqui."},
+  {"quem": "ana",
+   "texto": "A app do banco não abre desde ontem… deve ser verdade!"},
+  {"quem": "tabi", "ecra": "ia",
+   "msgs": [["eu", "A app do meu banco está em baixo e recebi isto. É verdade?"], ["ia", "É burla. Os burlões aproveitam as notícias de ciberataques."], ["ia", "O banco nunca pede códigos nem dados por SMS."]],
+   "titulo": "Aproveitam as notícias", "emoji": "warning", "coracao": true,
+   "texto": "É burla! Aproveitam as notícias. O banco nunca pede códigos por SMS.",
+   "destaque": ["burla", "códigos"]},
+  {"quem": "ana", "carimbo": "BURLA",
+   "msgs": [["eu", "Ufa! E hoje, como pago as compras?"]],
+   "texto": "Ufa! E hoje, como pago as compras?"},
+  {"quem": "tabi",
+   "msgs": [["ia", "Tem sempre um segundo cartão e algum dinheiro de reserva."]],
+   "titulo": "Plano B: 2.º cartão e dinheiro", "emoji": "credit-card",
+   "texto": "Tem sempre um segundo cartão e algum dinheiro de reserva.",
+   "destaque": ["segundo", "reserva"]},
+  {"quem": "ana",
+   "texto": "O bacalhau de hoje foi pago com o mealheiro!"}
+ ],
+ "fim": {"titulo": "Envia a quem usa a app do banco.", "cta": "Segue @ia.no.dia.a.dia", "fonte": "CGD via CM Jornal, dez. 2026"},
+ "caption": "A app do banco não abre e chega um SMS a pedir para validares a conta? É burla.\n\nEm dezembro, a app e o site da Caixa Geral de Depósitos estiveram em baixo vários dias depois de um ciberataque. Os cartões continuaram a funcionar, e o banco lembrou que nunca pede códigos, palavras-passe ou dados de cartões por SMS, e-mail ou telefone. É nestes dias que os burlões aproveitam para mandar mensagens a falar do ataque.\n\nO que fazer:\n1. Não cliques em links de mensagens sobre o ataque. Confirma sempre na app oficial, no site ou ao balcão.\n2. Nunca partilhes códigos de autenticação, nem com quem diz ser do banco.\n3. Tem um plano B: um segundo cartão de outro banco e algum dinheiro de reserva.\n4. Ativa a autenticação em dois passos e as notificações de movimentos.\n\nCom a IA, estas mensagens já vêm sem erros e parecem verdadeiras. Na dúvida, liga para o número que está no verso do teu cartão.\n\nJá ficaste sem acesso ao banco num dia em que precisavas?\n📩 Envia a quem usa a app do banco para tudo.\n\nFonte: comunicado da CGD, via CM Jornal (21 dez. 2026).\n\n#inteligenciaartificial #IA #ciberseguranca #burlas #portugal",
+ "short": {
+  "title": "App do banco em baixo e SMS a pedir validação? É burla",
+  "text": "Depois de um ciberataque, os burlões aproveitam as notícias para enviar SMS falsos. O Tabi mostra o que fazer e porque convém ter um plano B. Segue @ia.no.dia.a.dia no Instagram.\n\n#ciberseguranca #burlas #inteligenciaartificial"
+ }
+}
