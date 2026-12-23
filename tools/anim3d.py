@@ -7,7 +7,8 @@ Requer: Node + Playwright (Chromium) e three.js: `cd tools/anim3d && npm install
 Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
   "header", "music", "velocidade", "fim": {"titulo", "cta", "fonte"}
   "ritmo" (opcional, por defeito 1.0): multiplica a duração das vozes (1.12 = 12 % mais lento) ; "pausa" (por defeito 0.3 s) entre falas
-  "cenario": "sala" (defeito) | "cozinha" | "escritorio"
+  "cenario": "sala" (defeito) | "cozinha" | "escritorio" | "natal" (sala com árvore de Natal, luzes, presentes e neve na janela; o Tabi põe um gorro de Pai Natal)
+  "gorro" (opcional): true/false força o gorro de Pai Natal do Tabi noutro cenário (por defeito só no cenário natal)
   falas[]: "quem", "texto", "esq", "dir", "telefone", "chamada" (como em anim.py; esq/dir/telefone passam as falas seguintes)
            "titulo": quando uma fala TRAZ um titulo, aparece um cartao lima no topo durante essa fala (o gancho da 1.a fala
                      e os «Passo 1: ...» do Tabi). Titulos herdados nao repetem o cartao.
@@ -162,7 +163,7 @@ def linha_temporal(spec):
             if fl.get("vida"): ev.append({"t": chave_t, "vida": fl["vida"]})
         jogo = {"vidas": spec["jogo"].get("vidas", 3), "coracao": emoji.svg("red-heart", 74), "eventos": ev}
     elenco = sorted({p["nome"] for p in pres})
-    tl = {"dur": total, "header": header, "cenario": spec.get("cenario", "sala"), "fim": spec["fim"], "segs": segs, "gancho": spec.get("gancho"),
+    tl = {"dur": total, "header": header, "cenario": spec.get("cenario", "sala"), "gorro": spec.get("gorro"), "fim": spec["fim"], "segs": segs, "gancho": spec.get("gancho"),
           "presencas": pres, "planos": planos, "elenco": elenco, "jogo": jogo}
     return tl, audios
 

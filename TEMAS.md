@@ -20,8 +20,9 @@
 | 2026-12-21 (seg) | Protege-te | SMS estranho? Pergunta à IA, sem dar os teus dados | SMS de encomenda retida: Rosa pergunta à IA (3D, 24 s) |
 | 2026-12-22 (ter) | Alerta burla · IA | A voz é dele. Não é ele: voz clonada e palavra secreta da família (PJ, GNR, Deloitte) | TESTE: voz clonada refeita em 3D com gancho «Tive um acidente!» (Rosa + burlão, 27 s) |
 | 2026-12-23 (qua) | IA na escola | – | Negativa a Matemática: pedir pistas em vez da resposta (Tiago, 3D, 24 s) |
-| 2026-12-24 (qui) | IA no trabalho | 5 prompts para a IA trabalhar contigo (tarefas, aprender, CV, entrevista, chefia) | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s) |
-| 2026-12-24 (12h30, substitui o carrossel) | Criar com IA | – | Mensagens de Natal com IA sem parecer um robô (Rosa, 3D, 24 s) |
+| 2026-12-24 (qui) | IA no trabalho | 5 prompts para a IA trabalhar contigo (tarefas, aprender, CV, entrevista, chefia) | (Reel «A IA vai tirar-me o emprego?» adiado por David para 2027-01-04 19h00: ninguém pensa no trabalho na véspera de Natal) |
+| 2026-12-24 (12h30, substitui o carrossel) | Votos | – | Feliz Natal: Tiago, Rosa, Ana e Tabi à volta da árvore (3D, cenário natal, 21 s). Substitui o Reel «Mensagens de Natal com IA» (Rosa), retirado por David; ideia ainda por usar |
+| 2027-01-04 (seg, 19h00) | IA no trabalho | – | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s), adiado do 24/12 |
 | 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
 | 2026-12-26 (sáb) | Primeiros passos | – | Telemóvel novo: falar com a IA pelo microfone (Rosa, 3D, 24 s) |
 
