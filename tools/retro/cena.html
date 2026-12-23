@@ -107,7 +107,7 @@ window.setT = t => {
   for (const nv of NV) {
     if (t < nv.t0 || t > nv.tm + .7) continue;
     const boss = nv.inimigo === 'boss', ex = xT(nv.tm) + (boss ? 17 : 12) + 3 * (nv.tm - t) - cam;
-    const sx = nv.tm < t ? xT(nv.tm) + (boss ? 17 : 12) - cam : ex;
+    const sx = Math.min(LW - (boss ? 16 : 10), nv.tm < t ? xT(nv.tm) + (boss ? 17 : 12) - cam : ex);
     const fn = INIMIGOS[nv.inimigo] || INIMIGOS.telefone;
     if (t > nv.tm) {
       if (nv.tipo === 'pontos') { if (t < nv.tm + .35) { ctx.save(); ctx.translate(Math.round(sx), GY); ctx.scale(1, .35); fn(0, 0, t); ctx.restore() } }

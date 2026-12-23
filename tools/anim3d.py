@@ -52,6 +52,44 @@ def limpar(p):
     return re.sub(r"[^\wÀ-ÿ%€]", "", p).lower()
 
 
+def tempos_palavras(a, ws, t, sr=44100):
+    """Tempo de cada palavra alinhado com a voz: as frases (separadas por . , ! ? ; : …) ficam presas aos silêncios
+    reais do áudio e, dentro de cada frase, as palavras repartem-se pelo número de letras."""
+    if not ws: return []
+    h = sr // 100; env = np.array([np.sqrt(np.mean(a[i:i + h] ** 2)) for i in range(0, len(a) - h, h)]) if len(a) > h else np.ones(1)
+    voz_ = env > 0.08 * (np.percentile(env, 95) + 1e-9)
+    idx = np.where(voz_)[0]
+    ini, fim = (idx[0], idx[-1] + 1) if len(idx) else (0, len(env))
+    gaps, k = [], ini
+    while k < fim:  # silêncios de pelo menos 0,1 s no meio da fala
+        if not voz_[k]:
+            j = k
+            while j < fim and not voz_[j]: j += 1
+            if j - k >= 10: gaps.append((k, j))
+            k = j
+        else: k += 1
+    blocos, cur = [], []
+    for i, w in enumerate(ws):
+        cur.append(w)
+        if re.search(r"[.,!?;:…]$", w) and i < len(ws) - 1: blocos.append(cur); cur = []
+    if cur: blocos.append(cur)
+    nb = len(blocos) - 1
+    if nb > 0 and len(gaps) >= nb:
+        usados = sorted(sorted(gaps, key=lambda g: g[1] - g[0], reverse=True)[:nb])
+        spans, s0 = [], ini
+        for g0, g1 in usados: spans.append((s0, g0)); s0 = g1
+        spans.append((s0, fim))
+    else:
+        blocos, spans = [ws], [(ini, fim)]
+    out = []
+    for bl, (a0, a1) in zip(blocos, spans):
+        tot = sum(len(w) + 2 for w in bl); acc = a0 / 100
+        for w in bl:
+            dd = (a1 - a0) / 100 * (len(w) + 2) / tot
+            out.append((w, t + acc, t + acc + dd)); acc += dd
+    return out
+
+
 def linha_temporal(spec):
     vel = spec.get("velocidade", 1.12)
     header = spec.get("header", "IA NO DIA A DIA")
@@ -76,13 +114,8 @@ def linha_temporal(spec):
         gesto = fl.get("gesto") or (("aponta" if re.match(r"(Passo|Pista|Dica|Regra)", fl.get("titulo") or "") else "explica") if q == "tabi" else "fala")
         chave = {limpar(p) for p in (fl.get("titulo") or "").split() if len(limpar(p)) >= 4 and limpar(p) not in PARAGEM}
         chave |= {limpar(p) for p in fl.get("destaque", [])}
-        ws = texto.split()
-        tot = sum(len(w) + 2 for w in ws); acc = t + 0.05; words = []
-        for w in ws:
-            dd = (d - 0.1) * (len(w) + 2) / tot
-            lw = limpar(w)
-            words.append({"w": w, "t0": acc, "t1": acc + dd, "hl": bool(re.search(r"\d", w)) or lw in chave or lw == "ia"})
-            acc += dd
+        words = [{"w": w, "t0": t0w, "t1": t1w, "hl": bool(re.search(r"\d", w)) or limpar(w) in chave or limpar(w) == "ia"}
+                 for w, t0w, t1w in tempos_palavras(a, texto.split(), t)]
         if i == 0 and words: words[0]["t0"] = 0  # gancho visivel logo no 1.o quadro
         segs.append({"quem": q, "t0": t, "t1": t + d, "env": anim.envelope(a).tolist(), "words": words, "card": card,
                      "gesto": gesto, "telefone": list(estado["telefone"]), "chamada": fl.get("chamada") if isinstance(fl.get("chamada"), str) else ("CHAMADA" if fl.get("chamada") else None),
@@ -123,8 +156,10 @@ def linha_temporal(spec):
         ev = []
         for fl, s in zip(spec["falas"], segs):
             if fl.get("nivel"): ev.append({"t": max(0.05, s["t0"] - 0.25), "nivel": fl["nivel"]})
-            if fl.get("pontos"): ev.append({"t": s["t0"] + 0.35, "pontos": fl["pontos"]})
-            if fl.get("vida"): ev.append({"t": s["t0"] + 0.35, "vida": fl["vida"]})
+            # o efeito cai na palavra-chave: a 1.a exclamação depois da 1.a palavra («Burla!», «Ups!»)
+            chave_t = next((w["t0"] for w in s["words"][1:] if re.search(r"[!…]$", w["w"])), s["t0"] + 0.35)
+            if fl.get("pontos"): ev.append({"t": chave_t, "pontos": fl["pontos"]})
+            if fl.get("vida"): ev.append({"t": chave_t, "vida": fl["vida"]})
         jogo = {"vidas": spec["jogo"].get("vidas", 3), "coracao": emoji.svg("red-heart", 74), "eventos": ev}
     elenco = sorted({p["nome"] for p in pres})
     tl = {"dur": total, "header": header, "cenario": spec.get("cenario", "sala"), "fim": spec["fim"], "segs": segs, "gancho": spec.get("gancho"),

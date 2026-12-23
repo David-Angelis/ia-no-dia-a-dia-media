@@ -41,11 +41,8 @@ def linha_temporal(spec):
             bolhas.append({"t": 0 if (i == 0 and acc == t) else acc, "lado": lado, "texto": txt, "app": ecra}); acc += d * (len(txt) + 12) / tot * 0.85
         card = {"titulo": fl["titulo"], "emoji": emoji.svg(fl.get("emoji", "light-bulb"), 110)} if fl.get("titulo") else None
         chave = {anim3d.limpar(p) for p in fl.get("destaque", [])}
-        ws = voz.legenda(fl["texto"]).split(); tw = sum(len(w) + 2 for w in ws); acc = t + 0.05; words = []
-        for w in ws:
-            dd = (d - 0.1) * (len(w) + 2) / tw
-            words.append({"w": w, "t0": acc, "t1": acc + dd, "hl": bool(re.search(r"\d", w)) or anim3d.limpar(w) in chave})
-            acc += dd
+        words = [{"w": w, "t0": a0, "t1": a1, "hl": bool(re.search(r"\d", w)) or anim3d.limpar(w) in chave}
+                 for w, a0, a1 in anim3d.tempos_palavras(a, voz.legenda(fl["texto"]).split(), t)]
         if i == 0 and words: words[0]["t0"] = 0
         segs.append({"t0": t, "t1": t + d, "quem": q, "ecra": ecra, "words": words, "card": card,
                      "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None, "carimbo": fl.get("carimbo")})
