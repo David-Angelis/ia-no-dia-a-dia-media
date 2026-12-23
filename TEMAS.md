@@ -21,8 +21,11 @@
 | 2026-12-22 (ter) | Alerta burla · IA | A voz é dele. Não é ele: voz clonada e palavra secreta da família (PJ, GNR, Deloitte) | TESTE: voz clonada refeita em 3D com gancho «Tive um acidente!» (Rosa + burlão, 27 s) |
 | 2026-12-23 (qua) | IA na escola | – | Negativa a Matemática: pedir pistas em vez da resposta (Tiago, 3D, 24 s) |
 | 2026-12-24 (qui) | IA no trabalho | 5 prompts para a IA trabalhar contigo (tarefas, aprender, CV, entrevista, chefia) | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s) |
+| 2026-12-24 (12h30, substitui o carrossel) | Criar com IA | – | Mensagens de Natal com IA sem parecer um robô (Rosa, 3D, 24 s) |
 | 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
 | 2026-12-26 (sáb) | Primeiros passos | – | Telemóvel novo: falar com a IA pelo microfone (Rosa, 3D, 24 s) |
+
+Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). Só Reels a partir daí.
 
 ## Publicados manualmente (pasta manual/)
 
@@ -88,7 +91,6 @@ Trabalho:
 - A IA no telemóvel: assistentes que já tens sem saber
 - Aprender uma língua com a IA (IA na escola)
 - Phishing escrito por IA: emails falsos cada vez mais perfeitos
-- Natal: mensagens de boas festas e cartões com IA (sem copiar e colar)
 - Ano novo: usar a IA para planear objetivos realistas para 2027
 - IA na escola: preparar uma apresentação oral sem copiar (a IA faz perguntas, tu respondes)
 - IA na escola: verificar uma fonte para um trabalho

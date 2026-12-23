@@ -1,0 +1,72 @@
+{
+ "header": "CRIAR COM IA",
+ "music": 1,
+ "velocidade": 1.12,
+ "cenario": "cozinha",
+ "gancho": {
+  "texto": "Natal [sem] palavras!",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "rosa",
+   "esq": "rosa",
+   "gesto": "susto",
+   "texto": "Vinte mensagens de Natal… e zero ideias!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "A IA ajuda, tu assinas",
+   "emoji": "sparkles",
+   "texto": "Calma, Rosa! Eu ajudo, mas o carinho tem de ser teu.",
+   "destaque": [
+    "carinho"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "telefone",
+   "titulo": "Passo 1: uma memória",
+   "emoji": "speech-balloon",
+   "texto": "Diz-me para quem é e conta uma memória vossa.",
+   "destaque": [
+    "memória"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo 2: põe a tua voz",
+   "emoji": "writing-hand",
+   "coracao": true,
+   "texto": "Depois muda com palavras tuas. Ninguém quer mensagens de robô.",
+   "destaque": [
+    "tuas"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "gesto": "festa",
+   "texto": "Escrevi à minha irmã sobre o bolo-rei queimado de 1985!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Feliz Natal!",
+   "emoji": "glowing-star",
+   "texto": "Isso nenhuma IA inventa. Feliz Natal, Rosa!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem tem mensagens de Natal por escrever.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Mensagens de Natal com IA: como fazer sem parecer um robô?\n\nA avó Rosa tinha vinte mensagens para escrever e nenhuma ideia. O Tabi ajudou, mas com uma regra: a IA dá o ponto de partida, as palavras finais são tuas.\n\nComo fazer:\n1. Diz à IA para quem é a mensagem e conta-lhe uma memória vossa.\n2. Lê a proposta e muda-a com as tuas palavras.\n3. Não precisas de dar moradas nem outros dados pessoais, basta o nome próprio e a memória.\n\nQual é a memória de Natal que nunca esqueces?\n📩 Envia a quem ainda tem mensagens de Natal por escrever.\n\n#inteligenciaartificial #IA #natal #boasfestas #portugal",
+ "short": {
+  "title": "Como escrever mensagens de Natal com IA sem parecer um robô?",
+  "text": "A avó Rosa tinha vinte mensagens de Natal para escrever. O Tabi mostra como usar a IA sem perder o toque pessoal. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #natal #boasfestas"
+ }
+}
