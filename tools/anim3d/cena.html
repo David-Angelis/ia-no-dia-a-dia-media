@@ -194,7 +194,14 @@ function personagem(nome) {
   const cor = tabi ? '#D7FF3A' : E.pele;
   const hm = [M(cor), M(cor), M(cor), M(cor), new THREE.MeshStandardMaterial({ roughness: .5 }), M(cor)];
   box(.95, .9, .85, hm, 0, .45, 0, head);
-  if (tabi) { const an = new THREE.Mesh(new THREE.CylinderGeometry(.04, .04, .35), M('#10204F')); an.position.y = 1.05; head.add(an); bola(.11, M('#D7FF3A', { emissive: '#B8E000', emissiveIntensity: .4 }), 0, 1.25, 0, head) }
+  if (tabi && (TL.gorro ?? TL.cenario === 'natal')) {  // gorro de Pai Natal em blocos (cenario natal ou "gorro": true)
+    const g = new THREE.Group(); g.position.set(0, .9, 0); head.add(g);
+    const branco = M('#F7F7F2', { roughness: 1 }), verm = M('#D62828');
+    box(1.05, .2, .95, branco, 0, .08, 0, g);
+    box(.85, .3, .78, verm, 0, .32, 0, g); box(.62, .28, .58, verm, .06, .58, 0, g); box(.4, .26, .38, verm, .16, .8, 0, g);
+    box(.24, .22, .24, verm, .34, .95, 0, g); bola(.16, branco, .5, .98, 0, g);
+    g.rotation.z = -.12;
+  } else if (tabi) { const an = new THREE.Mesh(new THREE.CylinderGeometry(.04, .04, .35), M('#10204F')); an.position.y = 1.05; head.add(an); bola(.11, M('#D7FF3A', { emissive: '#B8E000', emissiveIntensity: .4 }), 0, 1.25, 0, head) }
   else cabelo(head, E);
   const cache = {};
   return {
