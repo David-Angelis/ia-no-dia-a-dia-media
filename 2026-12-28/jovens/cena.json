@@ -1,0 +1,75 @@
+{
+ "header": "CRIAR COM IA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "cenario": "natal",
+ "gancho": {
+  "texto": "Voz do [ídolo]?",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "telefone": [
+    "tiago"
+   ],
+   "gesto": "festa",
+   "texto": "Fiz uma música com a voz do meu ídolo!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "gesto": "susto",
+   "titulo": "Passo 1: pede um estilo",
+   "emoji": "musical-notes",
+   "texto": "Para! Pede um estilo e um tema. Nunca a voz de alguém.",
+   "destaque": [
+    "estilo",
+    "tema"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "texto": "Então: pop alegre, sobre o bacalhau da avó?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo 2: diz que é IA",
+   "emoji": "sparkles",
+   "coracao": true,
+   "texto": "Isso! Plano grátis: só uso pessoal. E diz que é IA.",
+   "destaque": [
+    "pessoal",
+    "IA"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "A avó já a pôs como toque do telemóvel!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "A ideia é tua.",
+   "emoji": "writing-hand",
+   "texto": "A ideia é tua. A IA só dá a música."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto a quem adora cantar.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "Suno, centro de ajuda"
+ },
+ "caption": "Como criar uma música com IA sem copiar a voz de ninguém?\n\nO Tiago fez uma música para a avó com uma app de IA e a primeira ideia foi pôr a voz do cantor de que mais gosta. Não é boa ideia: a voz de uma pessoa real é dela, e imitá-la sem autorização pode trazer problemas, mesmo a brincar.\n\nComo fazer bem:\n1. Descreve um estilo e um tema (por exemplo, pop alegre sobre o bacalhau da avó), nunca a voz ou o nome de um artista.\n2. Diz sempre que a música foi feita com IA quando a partilhares.\n3. Não ponhas na letra moradas, nomes completos ou fotos de outras pessoas.\n\nO Suno, por exemplo, tem um plano grátis com créditos que se renovam todos os dias, pede pelo menos 13 anos e as músicas do plano grátis são só para uso pessoal, não para ganhar dinheiro.\n\nSobre quem é que farias uma música?\n📩 Envia a quem passa o dia a cantar.\n\nFontes: centro de ajuda do Suno, idade mínima (help.suno.com/en/articles/9720001) e plano grátis (help.suno.com/en/articles/9601601).\n\n#inteligenciaartificial #IA #musica #criatividade #portugal",
+ "short": {
+  "title": "Como criar uma música com IA sem copiar a voz de ninguém?",
+  "text": "O Tiago fez uma música para a avó com IA. O Tabi explica porque não se copia a voz de um cantor e o que diz o plano grátis. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #musica #criatividade"
+ }
+}

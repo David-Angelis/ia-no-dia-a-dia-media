@@ -1,0 +1,115 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "Apoio ao Cliente Voos",
+ "numero": "Número encontrado na internet",
+ "gancho": {
+  "texto": "Instala a [app]?",
+  "cor": "alerta",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "burlao",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Olá! Somos do apoio ao cliente. Vamos reembolsar o seu voo cancelado."
+    ],
+    [
+     "eles",
+     "Instale esta app e diga-me o código que receber."
+    ]
+   ],
+   "texto": "Para o reembolso, instale esta app e diga-me o código."
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eu",
+     "Ok, vou instalar já!"
+    ]
+   ],
+   "texto": "Achei o número na internet. Vou instalar já!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "eu",
+     "Liguei para o apoio da companhia aérea e pedem uma app e um código. É normal?"
+    ],
+    [
+     "ia",
+     "Não. O apoio verdadeiro nunca pede apps de acesso remoto nem códigos."
+    ],
+    [
+     "ia",
+     "Há números falsos publicados em fóruns e sites. Usa só o contacto do site oficial."
+    ]
+   ],
+   "titulo": "Nunca apps nem códigos",
+   "emoji": "warning",
+   "coracao": true,
+   "texto": "Não! O apoio verdadeiro nunca pede apps de acesso remoto nem códigos.",
+   "destaque": [
+    "nunca",
+    "códigos"
+   ]
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eu",
+     "Mas o número estava na internet!"
+    ]
+   ],
+   "texto": "Mas o número estava na internet!"
+  },
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "carimbo": "FALSO",
+   "msgs": [
+    [
+     "eu",
+     "Liguei pelo site oficial. O voo nem foi cancelado. Adeus!"
+    ]
+   ],
+   "texto": "Liguei pelo site oficial: o voo nem foi cancelado!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "ia",
+     "Contacto de apoio? Só o do site ou da app oficial."
+    ]
+   ],
+   "titulo": "Contacto? Só o oficial",
+   "emoji": "shield",
+   "texto": "Contacto de apoio? Só o do site ou da app oficial.",
+   "destaque": [
+    "oficial"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem vai viajar.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "Google, alerta de dez. 2026"
+ },
+ "caption": "Procuraste o número do apoio ao cliente na internet e pediram-te para instalar uma app? É burla.\n\nA Ana tinha um voo cancelado, encontrou um número de apoio num fórum e do outro lado prometeram-lhe o reembolso. Só faltava instalar uma app e dizer o código que ia chegar. No alerta de dezembro, a Google conta que há grupos a esconder números falsos de apoio ao cliente em páginas e fóruns, incluindo de companhias aéreas e de bancos.\n\nO que fazer:\n1. Procura o contacto só no site oficial ou na app da empresa, nunca num fórum ou num documento solto.\n2. O apoio verdadeiro nunca pede para instalares apps de acesso remoto, para comprares cartões-oferta ou para dizeres um código.\n3. Na dúvida, cola a mensagem numa app de IA e pergunta se é normal, sem dados pessoais. Depois confirma sempre pelo canal oficial.\n\nSe já instalaste uma app destas, desinstala-a, muda as palavras-passe e fala com o teu banco.\n\nJá tiveste de ligar para um apoio ao cliente que não conseguias encontrar?\n📩 Envia a quem vai viajar nestas festas.\n\nFonte: Google, alerta de fraudes e burlas de dezembro de 2026 (blog.google, 10 dez. 2026).\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal",
+ "short": {
+  "title": "Número de apoio ao cliente na internet pede uma app? É burla",
+  "text": "A Ana encontrou um número de apoio ao cliente num fórum e pediram-lhe uma app e um código. O Tabi explica porque é burla. Segue @ia.no.dia.a.dia no Instagram.\n\n#burlas #segurancaonline #inteligenciaartificial"
+ }
+}
