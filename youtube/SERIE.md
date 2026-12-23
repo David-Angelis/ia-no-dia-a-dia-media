@@ -18,6 +18,16 @@ Formato conversa (todos os episódios; obrigatório para os episódios novos): o
 ecrã grande na parede onde aparece o painel; a câmara aproxima-se de quem fala e entra no ecrã nas cenas sem voz. Escreve
 episodio.mp4, legendas.srt, miniatura.png (imagem 3D) e a descrição com «Capítulos:». `tools/episodio_anim.py` (2D) fica como alternativa.
 
+**Skills YouTube (a partir do Ep. 4, pedido do David, ver `tools/yt-skills/README.md`):**
+- Guião com o método yt-script: escrever 5 aberturas com as fórmulas de `tools/yt-skills/yt-script/hooks.json`, guardar as 2 melhores
+  pelos 5 critérios (não pela nota do `hookscore.py`, que só lê inglês) e ficar com a mais forte. Os primeiros 15 s confirmam o título,
+  abrem a pergunta do episódio e provam que a resposta vem. Entre 0:15 e 0:45, dizer numa frase o que o episódio vai fazer, sem
+  apresentação do canal. Cada fala tem um painel ou uma mudança no ecrã. A resposta à pergunta do início é dada de forma explícita.
+- Depois do render, aplicar yt-shorts à `legendas.srt`: listar no `episodio.json` (campo `shorts_candidatos`) os 3 a 5 melhores momentos
+  (tempo, primeira frase original, nova primeira frase) e produzir o melhor em vertical com `tools/anim3d.py` em
+  `youtube/epNN-tema/short-<tema>/cena.json` (só YouTube). Não programar estes Shorts enquanto o David não escolher o horário.
+- Se houver uma exportação de retenção em `youtube/retencao/`, correr yt-retention e pôr a maior fuga no mini-balanço de quarta-feira.
+
 Regras: factos históricos verificáveis (datas, nomes, obras), sem citações inventadas; descrição YouTube com
 «Voz sintética» e «Conteúdo criado com a ajuda de IA»; cada episódio termina com o anúncio do seguinte. Na última fala, o Tabi pede: «Se gostaste, deixa um gosto, subscreve o canal e ativa o sino.»
 

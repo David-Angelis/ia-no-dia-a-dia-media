@@ -21,6 +21,7 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
   - `python3 tools/youtube.py youtube/epNN-tema/episodio.json`
   - `python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]` : episodio em 3D estilo desenho animado (formato conversa, ver `youtube/SERIE.md`)
   - voz off PT-PT: `tools/voz.py` (requer `pip install piper-tts`; modelo em `tools/voice/`, voz "tugao", dados CC0)
+- `tools/yt-skills/` : skills YouTube (yt-script, yt-shorts, yt-retention, yt-edit), ver o README da pasta
 - `TEMAS.md` : historico dos temas publicados, para nao repetir
 
 ## Fluxo

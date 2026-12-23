@@ -329,5 +329,37 @@
    "texto": "Até para a semana!"
   }
  ],
- "description": "Em 1966, um programa muito simples fez algumas pessoas acreditar que uma máquina as compreendia. No terceiro episódio da série História da IA, o robô Tabi conta ao Tiago a história de ELIZA, o primeiro chatbot, do seu criador Joseph Weizenbaum e do «efeito ELIZA», uma lição que continua atual na era do ChatGPT.\n\nCapítulos:\n00:00 Uma conversa de 1966\n00:29 A pergunta deste episódio\n00:40 Joseph Weizenbaum\n01:10 Como funcionava ELIZA\n01:37 Porquê o nome ELIZA\n01:55 DOCTOR, o psicoterapeuta\n02:10 O efeito ELIZA\n02:37 Um criador preocupado\n02:51 E hoje?\n03:23 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/"
+ "description": "Em 1966, um programa muito simples fez algumas pessoas acreditar que uma máquina as compreendia. No terceiro episódio da série História da IA, o robô Tabi conta ao Tiago a história de ELIZA, o primeiro chatbot, do seu criador Joseph Weizenbaum e do «efeito ELIZA», uma lição que continua atual na era do ChatGPT.\n\nCapítulos:\n00:00 Uma conversa de 1966\n00:29 A pergunta deste episódio\n00:40 Joseph Weizenbaum\n01:10 Como funcionava ELIZA\n01:37 Porquê o nome ELIZA\n01:55 DOCTOR, o psicoterapeuta\n02:10 O efeito ELIZA\n02:37 Um criador preocupado\n02:51 E hoje?\n03:23 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/",
+ "shorts_candidatos": [
+  {
+   "tempo": "02:10-02:35",
+   "original": "Ok, mas ninguém caía nisso, pois não?",
+   "nova_abertura": "Contavam segredos a um programa de 1966?",
+   "estado": "produzido: short-secretaria"
+  },
+  {
+   "tempo": "01:10-01:37",
+   "original": "Então como é que uma máquina dessas conversava?",
+   "nova_abertura": "O primeiro chatbot não percebia nada. E funcionava.",
+   "estado": "por produzir"
+  },
+  {
+   "tempo": "02:37-03:10",
+   "original": "O Weizenbaum deve ter ficado todo contente.",
+   "nova_abertura": "O criador do primeiro chatbot passou a vida a avisar-nos.",
+   "estado": "por produzir"
+  },
+  {
+   "tempo": "00:14-00:40",
+   "original": "Espera. Isto é uma conversa entre duas pessoas, certo?",
+   "nova_abertura": "Esta conversa tem 60 anos. E do outro lado não está ninguém.",
+   "estado": "por produzir"
+  },
+  {
+   "tempo": "01:37-02:10",
+   "original": "E porquê ELIZA? Era o nome da namorada dele?",
+   "nova_abertura": "Porque é que o primeiro chatbot fazia de psicólogo?",
+   "estado": "por produzir"
+  }
+ ]
 }
