@@ -22,6 +22,7 @@
 | 2026-12-23 (qua) | IA na escola | – | Negativa a Matemática: pedir pistas em vez da resposta (Tiago, 3D, 24 s) |
 | 2026-12-24 (qui) | IA no trabalho | 5 prompts para a IA trabalhar contigo (tarefas, aprender, CV, entrevista, chefia) | (Reel «A IA vai tirar-me o emprego?» adiado por David para 2027-01-04 19h00: ninguém pensa no trabalho na véspera de Natal) |
 | 2026-12-24 (12h30, substitui o carrossel) | Votos | – | Feliz Natal: Tiago, Rosa, Ana e Tabi à volta da árvore (3D, cenário natal, 21 s). Substitui o Reel «Mensagens de Natal com IA» (Rosa), retirado por David; ideia ainda por usar |
+| 2026-12-24 (qui, 19h00, TESTE «exemplos práticos» pedido pelo David) | IA no dia a dia | – | Mais 4 à mesa na consoada: foto do frigorífico + prompt para uma entrada em 30 min, com alergias (Ana + Rosa, telemóvel, 26 s; prompt pronto a copiar na legenda) |
 | 2026-12-28 (seg, 19h00 adultos telemóvel) | Cibersegurança | – | Conta bloqueada! SMS falso depois da falha da app do banco (CGD, dez. 2026) + plano B (2.º cartão e dinheiro) (Ana, telemóvel, 26 s). Inspirado num texto de opinião enviado pelo David |
 | 2027-01-04 (seg, 19h00) | IA no trabalho | – | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s), adiado do 24/12 |
 | 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
