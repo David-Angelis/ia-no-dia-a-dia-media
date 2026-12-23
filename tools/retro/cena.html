@@ -1,0 +1,163 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Sora;src:url(Sora-800.ttf);font-weight:800}
+@font-face{font-family:Px;src:url(DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#05060F;font-family:Sora}
+#wrap{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 42%}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px;image-rendering:pixelated}
+#tv{position:absolute;left:40px;right:40px;top:520px;height:860px;border:60px solid #3A2E52;border-radius:70px;box-shadow:0 0 0 14px #1A1426,0 40px 80px rgba(0,0,0,.7);pointer-events:none;z-index:2;box-sizing:border-box}
+#tv i{position:absolute;left:50%;top:-190px;width:10px;height:140px;background:#6B5F86;transform:rotate(-28deg);transform-origin:bottom}
+#tv b{position:absolute;left:50%;top:-190px;width:10px;height:140px;background:#6B5F86;transform:rotate(28deg);transform-origin:bottom}
+#scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 4px,transparent 4px 8px);pointer-events:none;z-index:3}
+#hdr{position:absolute;top:110px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#10204F;color:#D7FF3A;font-size:34px;letter-spacing:3px;padding:14px 34px;border-radius:12px;border:5px solid #D7FF3A;z-index:5}
+#hud{position:absolute;left:40px;right:40px;top:104px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+#vidas{display:flex;gap:2px}
+#vidas svg{width:62px;height:62px}
+#score{background:#10204F;color:#D7FF3A;font-family:Px;font-size:44px;padding:4px 22px;border:5px solid #D7FF3A;border-radius:8px}
+#card{position:absolute;left:60px;right:60px;top:225px;display:flex;align-items:center;gap:24px;background:#D7FF3A;border:7px solid #10204F;border-radius:14px;padding:18px 30px;font-size:50px;line-height:1.08;color:#10204F;box-shadow:10px 10px 0 #10204F;opacity:0;z-index:5}
+#card svg{flex:none}
+#lvl{position:absolute;left:0;right:0;top:470px;text-align:center;opacity:0;z-index:6}
+#lvl div{display:inline-block;background:#10204F;color:#D7FF3A;font-family:Px;font-size:118px;letter-spacing:6px;padding:10px 50px;border:10px solid #D7FF3A;box-shadow:14px 14px 0 #05060F}
+#plus{position:absolute;left:0;right:0;top:1020px;text-align:center;font-family:Px;font-size:140px;opacity:0;text-shadow:8px 8px 0 #05060F;z-index:6}
+#flash{position:absolute;inset:0;opacity:0;z-index:4}
+#cap{position:absolute;left:0;right:0;top:700px;text-align:center;font-size:132px;color:#fff;-webkit-text-stroke:20px #05060F;paint-order:stroke fill;letter-spacing:-2px;line-height:1;z-index:5}
+#cap span{display:inline-block}
+#gan{position:absolute;left:20px;right:20px;top:230px;text-align:center;opacity:0;white-space:pre-line;font-family:Px;font-size:140px;line-height:1.0;color:#fff;text-shadow:10px 10px 0 #FF3B57,20px 20px 0 #05060F;z-index:7}
+#gan b{color:#D7FF3A;font-weight:normal}
+#cham{position:absolute;white-space:nowrap;background:#10204F;color:#fff;font-family:Px;font-size:34px;padding:8px 18px;border:5px solid #FF3B57;opacity:0;z-index:5;transform:translateX(-50%)}
+#cor{position:absolute;right:60px;top:1000px;opacity:0;z-index:6}
+#end{position:absolute;inset:0;background:rgba(5,6,15,.82);opacity:0;z-index:8;text-align:center;padding-top:460px}
+#end h1{margin:0 0 40px;font-family:Px;font-weight:normal;font-size:104px;color:#D7FF3A;text-shadow:10px 10px 0 #2F45C8}
+#end p{margin:0 70px 40px;font-size:84px;line-height:1.06;color:#fff}
+#end div{display:inline-block;background:#D7FF3A;color:#10204F;font-size:60px;padding:22px 42px;border:6px solid #10204F;box-shadow:10px 10px 0 #2F45C8}
+#end small{display:block;margin:34px 60px 0;font-size:38px;color:#C9D2F5}
+</style></head><body>
+<div id="wrap"><canvas id="c" width="90" height="160"></canvas></div><div id="tv"><i></i><b></b></div><div id="scan"></div><div id="flash"></div>
+<div id="hdr"></div><div id="hud"><div id="vidas"></div><div id="score"></div></div><div id="card"></div><div id="lvl"><div></div></div>
+<div id="plus"></div><div id="cap"></div><div id="gan"></div><div id="cham"></div><div id="cor"></div>
+<div id="end"><h1>NÍVEL COMPLETO!</h1><p id="endt"></p><div id="endc"></div><small id="endf"></small></div>
+<script type="module">
+const TL = await (await fetch('tl.json')).json();
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x)), ease = x => 1 - Math.pow(1 - cl(x), 3), lerp = (a, b, k) => a + (b - a) * k;
+const cv = $('c'), ctx = cv.getContext('2d'); ctx.imageSmoothingEnabled = false;
+const S = TL.segs, NV = TL.niveis, J = TL.jogo, GY = 132, TX = 18, V = 7, T0 = .9, PX = 12, LW = 90;
+$('hdr').textContent = TL.header; $('endt').textContent = TL.fim.titulo; $('endc').textContent = TL.fim.cta;
+$('endf').textContent = TL.fim.fonte ? 'Fonte: ' + TL.fim.fonte : '';
+const R = (x, y, w, h, c) => { ctx.fillStyle = c; ctx.fillRect(Math.round(x), Math.round(y), w, h) };
+const xT = t => V * Math.max(0, Math.min(t, TL.tstop) - T0);
+function segEm(t) { let s = null; for (const g of S) if (t >= g.t0 - .3) s = g; return s }
+// ---------- cenario ----------
+function fundo(cam, t) {
+  const cores = ['#131B57', '#1A2580', '#2233A8', '#2F45C8', '#4A55D8', '#6E5FE0', '#9270E6'];
+  cores.forEach((c, i) => R(0, i * 19, LW, 19, c));
+  for (let i = 0; i < 14; i++) { const sx = ((i * 37 - cam * .05) % 95 + 95) % 95; if ((Math.floor(t * 3) + i) % 5) R(sx, (i * 13) % 60 + 4, 1, 1, '#E6E9FF') }
+  for (let x = 0; x < LW; x++) { const w = x + cam * .2; const h = 30 + Math.round(Math.sin(w * .06) * 10 + Math.sin(w * .023) * 8); R(x, GY - h - 10, 1, h + 10, '#1B2468') }
+  for (let x = 0; x < LW; x++) { const w = x + cam * .5; const h = 14 + Math.round(Math.abs(Math.sin(w * .05)) * 12); R(x, GY - h, 1, h, '#263596') }
+  for (let k = 0; k < 4; k++) { const cx = ((k * 60 - cam * .3) % 200 + 200) % 200 - 40, cy = 14 + k * 9 % 24;
+    R(cx, cy, 22, 5, '#E9E6FF'); R(cx + 4, cy - 4, 12, 4, '#E9E6FF'); R(cx + 2, cy + 5, 18, 2, '#B9B3F2') }
+  // plataformas decorativas e moedas
+  for (let k = -1; k < 3; k++) { const wx = Math.floor(cam / 70) * 70 + k * 70 + 40, sx = wx - cam;
+    for (let b = 0; b < 4; b++) { R(sx + b * 8, 92, 8, 8, '#B4532A'); R(sx + b * 8, 92, 8, 1, '#E07A45'); R(sx + b * 8 + 7, 92, 1, 8, '#6E2E14') }
+    const w = [5, 3, 1, 3][Math.floor(t * 8 + k) % 4]; R(sx + 15 - w / 2 + 1, 80, w, 7, '#D7FF3A'); R(sx + 15 - w / 2 + 1, 80, w, 1, '#F4FFB0') }
+  // chao
+  R(0, GY, LW, 3, '#D7FF3A'); R(0, GY + 3, LW, 2, '#8FB11A');
+  for (let x = -16; x < LW + 16; x += 8) for (let y = GY + 5; y < 160; y += 8) { const sx = x - (cam % 8); const alt = ((Math.floor((x + cam) / 8) + (y - GY) / 8) % 2) === 0;
+    R(sx, y, 8, 8, alt ? '#3B2A6B' : '#32235E'); R(sx, y, 8, 1, '#4A3780') }
+}
+// ---------- personagens (pixel art original) ----------
+function tiago(x, y, t, modo) {
+  const fr = Math.floor(t * 7) % 2; let l1 = 0, l2 = 0, a = 0;
+  if (modo === 'run') { l1 = fr ? 2 : -2; l2 = -l1; a = fr ? 1 : -1 }
+  const pe = '#2F4FBF', sap = '#F2F2F2', cam = '#2FB35A', pele = '#E0A877', cab = '#5A3A1E', esc = '#1B1B2F';
+  if (modo === 'jump') { R(x - 4, y - 9, 3, 5, pe); R(x + 1, y - 8, 3, 5, pe); R(x - 5, y - 5, 4, 2, sap); R(x + 1, y - 4, 4, 2, sap) }
+  else { R(x - 4 + l1, y - 7, 3, 6, pe); R(x + 1 + l2, y - 7, 3, 6, pe); R(x - 5 + l1, y - 2, 4, 2, sap); R(x + 1 + l2, y - 2, 4, 2, sap) }
+  R(x - 5, y - 15, 10, 8, cam); R(x - 5, y - 8, 10, 1, '#1E7A3C'); R(x - 1, y - 13, 3, 2, '#D7FF3A');
+  if (modo === 'jump') { R(x - 7, y - 21, 2, 7, cam); R(x - 7, y - 23, 2, 2, pele); R(x + 5, y - 21, 2, 7, cam); R(x + 5, y - 23, 2, 2, pele) }
+  else if (modo === 'festa') { const k = Math.floor(t * 8) % 2; R(x - 7, y - 21 - k, 2, 7, cam); R(x - 7, y - 23 - k, 2, 2, pele); R(x + 5, y - 21 - k, 2, 7, cam); R(x + 5, y - 23 - k, 2, 2, pele) }
+  else { R(x - 7, y - 14 + a, 2, 6, cam); R(x - 7, y - 8 + a, 2, 2, pele); R(x + 5, y - 14 - a, 2, 6, cam); R(x + 5, y - 8 - a, 2, 2, pele) }
+  R(x - 5, y - 24, 10, 9, pele); R(x - 6, y - 26, 12, 3, cab); R(x - 6, y - 23, 2, 4, cab);
+  if (modo === 'hurt') { R(x, y - 21, 1, 1, esc); R(x + 1, y - 20, 1, 1, esc); R(x + 1, y - 21, 1, 1, esc); R(x, y - 20, 1, 1, esc); R(x + 3, y - 21, 1, 1, esc); R(x + 4, y - 20, 1, 1, esc); R(x + 4, y - 21, 1, 1, esc); R(x + 3, y - 20, 1, 1, esc); R(x + 1, y - 17, 3, 2, '#7A2E2E') }
+  else { R(x, y - 21, 1, 2, esc); R(x + 3, y - 21, 1, 2, esc); R(x + 3, y - 18, 2, 1, '#E87D7D'); R(x + 1, y - 17, 2, 1, '#7A2E2E') }
+}
+function patas(x, y, t, c) { const fr = Math.floor(t * 8) % 2; R(x - 5 + fr, y - 2, 3, 2, c); R(x + 2 - fr, y - 2, 3, 2, c) }
+const INIMIGOS = {
+  sms(x, y, t) { R(x - 8, y - 14, 16, 11, '#F5F5F5'); for (let i = 0; i < 8; i++) { R(x - 8 + i, y - 14 + i / 2, 1, 1, '#B8BCD0'); R(x + 7 - i, y - 14 + i / 2, 1, 1, '#B8BCD0') }
+    R(x - 5, y - 9, 2, 2, '#FF3B57'); R(x + 3, y - 9, 2, 2, '#FF3B57'); R(x - 6, y - 11, 3, 1, '#1B1B2F'); R(x + 3, y - 11, 3, 1, '#1B1B2F'); R(x - 2, y - 6, 5, 1, '#1B1B2F'); patas(x, y, t, '#1B1B2F'); return 16 },
+  email(x, y, t) { R(x - 8, y - 14, 16, 11, '#BFD0FF'); R(x - 2, y - 12, 4, 4, '#2F45C8'); R(x - 1, y - 11, 2, 2, '#BFD0FF');
+    R(x - 6, y - 7, 2, 2, '#FF3B57'); R(x + 4, y - 7, 2, 2, '#FF3B57'); patas(x, y, t, '#1B1B2F'); return 16 },
+  telefone(x, y, t) { R(x - 6, y - 21, 12, 19, '#1B1B2F'); R(x - 4, y - 19, 8, 11, '#3A5BFF'); R(x - 5, y - 16, 10, 2, '#000'); R(x - 3, y - 11, 6, 1, '#D7FF3A');
+    if (Math.floor(t * 6) % 2) { R(x + 7, y - 22, 2, 1, '#FF3B57'); R(x + 8, y - 24, 2, 1, '#FF3B57') } patas(x, y, t, '#1B1B2F'); return 22 },
+  coracao(x, y, t) { R(x - 7, y - 16, 6, 5, '#FF5FA2'); R(x + 1, y - 16, 6, 5, '#FF5FA2'); R(x - 8, y - 13, 16, 5, '#FF5FA2'); R(x - 6, y - 8, 12, 3, '#FF5FA2'); R(x - 3, y - 5, 6, 2, '#FF5FA2');
+    R(x - 4, y - 13, 2, 2, '#1B1B2F'); R(x + 2, y - 13, 2, 2, '#1B1B2F'); R(x - 3, y - 10, 6, 1, '#fff'); patas(x, y, t, '#1B1B2F'); return 17 },
+  tecnico(x, y, t) { R(x - 9, y - 20, 18, 13, '#2B2B3A'); R(x - 7, y - 18, 14, 9, '#4AE06B'); R(x - 2, y - 7, 4, 3, '#2B2B3A'); R(x - 5, y - 15, 2, 2, '#10204F'); R(x + 3, y - 15, 2, 2, '#10204F'); R(x - 3, y - 11, 6, 1, '#10204F');
+    R(x - 10, y - 22, 20, 1, '#FF3B57'); R(x - 10, y - 22, 1, 6, '#FF3B57'); R(x + 9, y - 22, 1, 6, '#FF3B57'); patas(x, y, t, '#1B1B2F'); return 22 },
+  boss(x, y, t) { R(x - 14, y - 30, 28, 28, '#6B2FBF'); R(x - 14, y - 6, 28, 4, '#4A1F86'); R(x - 9, y - 26, 18, 12, '#EDE7F6'); R(x - 6, y - 22, 3, 3, '#FF3B57'); R(x + 3, y - 22, 3, 3, '#FF3B57');
+    for (let i = 0; i < 9; i++) { const h = 1 + Math.round(Math.abs(Math.sin(t * 18 + i)) * 4); R(x - 8 + i * 2, y - 12 - h, 1, h * 2, '#D7FF3A') }
+    R(x - 6, y - 33, 12, 3, '#FFC93C'); R(x - 6, y - 36, 2, 3, '#FFC93C'); R(x - 1, y - 36, 2, 3, '#FFC93C'); R(x + 4, y - 36, 2, 3, '#FFC93C'); patas(x - 4, y, t, '#2A0F55'); patas(x + 4, y, t, '#2A0F55'); return 36 },
+};
+function tabi(x, y, t) { const b = Math.round(Math.sin(t * 6)); R(x, y - 31 + b, 1, 4, '#10204F'); R(x - 1, y - 33 + b, 3, 2, '#D7FF3A');
+  R(x - 6, y - 27 + b, 12, 10, '#D7FF3A'); R(x - 4, y - 25 + b, 8, 6, '#10204F'); R(x - 2, y - 24 + b, 1, 2, '#fff'); R(x + 2, y - 24 + b, 1, 2, '#fff');
+  R(x - 5, y - 16, 10, 9, '#2F45C8'); R(x - 1, y - 13, 3, 2, '#D7FF3A'); R(x - 7, y - 15, 2, 6, '#2F45C8'); R(x + 5, y - 15, 2, 6, '#2F45C8'); R(x - 4, y - 7, 3, 7, '#10204F'); R(x + 1, y - 7, 3, 7, '#10204F') }
+// ---------- quadro ----------
+window.setT = t => {
+  const g = segEm(t), cam = xT(t) - TX;
+  ctx.clearRect(0, 0, LW, 160); fundo(cam, t);
+  // inimigos
+  let cham = null;
+  for (const nv of NV) {
+    if (t < nv.t0 || t > nv.tm + .7) continue;
+    const boss = nv.inimigo === 'boss', ex = xT(nv.tm) + (boss ? 17 : 12) + 3 * (nv.tm - t) - cam;
+    const sx = Math.min(LW - (boss ? 16 : 10), nv.tm < t ? xT(nv.tm) + (boss ? 17 : 12) - cam : ex);
+    const fn = INIMIGOS[nv.inimigo] || INIMIGOS.telefone;
+    if (t > nv.tm) {
+      if (nv.tipo === 'pontos') { if (t < nv.tm + .35) { ctx.save(); ctx.translate(Math.round(sx), GY); ctx.scale(1, .35); fn(0, 0, t); ctx.restore() } }
+      else if (Math.floor(t * 14) % 2) fn(sx, GY, t);
+    } else { const h = fn(sx, GY, t); if (g && g.chamada && t >= g.t0 - .1 && t <= g.t1) cham = { x: sx, y: GY - h - 6, txt: g.chamada } }
+  }
+  // Tiago: cai na TV, corre, salta, magoa-se, festeja
+  let modo = t < TL.tstop ? 'run' : 'idle', ty = GY, tx = TX;
+  if (t < T0) { modo = 'jump'; ty = lerp(-30, GY, ease((t - .35) / .5)) }
+  for (const nv of NV) {
+    if (nv.tipo === 'pontos' && t >= nv.tm - .7 && t <= nv.tm + .05) { modo = 'jump'; ty = GY - Math.sin(Math.PI * cl((t - nv.tm + .7) / .75)) * (nv.inimigo === "boss" ? 42 : 28) }
+    if (nv.tipo === 'vida' && t >= nv.tm && t < nv.tm + .9) { modo = 'hurt'; tx = TX - 6 * Math.sin(Math.PI * cl((t - nv.tm) / .5)) }
+  }
+  if (g && g.quem === 'tiago' && g.gesto === 'festa' && modo === 'run' && t > g.t0 + .6) modo = 'festa';
+  if (t >= TL.tstop && g && g.quem === 'tiago') modo = g.gesto === 'festa' ? 'festa' : 'idle';
+  const pisca = modo === 'hurt' && Math.floor(t * 14) % 2;
+  if (!pisca) tiago(tx, ty, t, modo === 'idle' ? 'stand' : modo);
+  // Tabi cai do ceu no fim
+  if (t >= TL.tstop) { const k = ease((t - TL.tstop) / .6); tabi(TX + 34, lerp(-10, GY, k), t) }
+  // entrada: televisao antiga que faz zoom
+  const z = ease((t - .2) / .6);
+  $('wrap').style.clipPath = `inset(${lerp(580, 0, z)}px ${lerp(100, 0, z)}px ${lerp(1920 - 1320, 0, z)}px ${lerp(100, 0, z)}px round ${lerp(30, 0, z)}px)`;
+  $('tv').style.opacity = 1 - z; $('tv').style.transform = `scale(${lerp(1, 2.2, z)})`;
+  // gancho
+  const G = TL.gancho, vis0 = G && t < S[0].t1 + .1;
+  if (G) { $('gan').innerHTML = G.texto.replace(/\[(.+?)\]/g, '<b>$1</b>'); $('gan').style.opacity = vis0 ? 1 : 0;
+    $('gan').style.transform = `scale(${1 + .08 * Math.exp(-t * 10)})` }
+  // etiqueta da chamada
+  if (cham && !vis0) { const c = $('cham'); c.style.opacity = 1; c.textContent = cham.txt; c.style.left = Math.max(230, Math.min(850, cham.x * PX)) + 'px'; c.style.top = (cham.y * PX - 70) + 'px' } else $('cham').style.opacity = 0;
+  // cartao
+  const cd = $('card');
+  if (g && g.card && !vis0 && t >= g.t0 - .1 && t <= g.t1 + .25) { cd.style.opacity = 1; cd.style.transform = `scale(${.6 + .4 * ease((t - g.t0 + .1) / .2)})`; cd.innerHTML = g.card.emoji + '<span>' + g.card.titulo + '</span>' } else cd.style.opacity = 0;
+  // HUD
+  if (J) {
+    let pts = 0, ant = 0, tP = -9, perd = 0, tV = -9, lv = null, tL = -9;
+    for (const e of J.eventos) if (t >= e.t) { if (e.pontos) { ant = pts; pts += e.pontos; tP = e.t } if (e.vida) { perd -= e.vida; tV = e.t } if (e.nivel) { lv = e.nivel; tL = e.t } }
+    $('score').textContent = '★' + String(Math.round(lerp(ant, pts, ease((t - tP) / .4)))).padStart(4, '0');
+    let hv = ''; for (let i = 0; i < J.vidas; i++) { const p = i >= J.vidas - perd; hv += `<span style="opacity:${p ? .25 : 1};filter:${p ? 'grayscale(1)' : 'none'}">${J.coracao}</span>` } $('vidas').innerHTML = hv;
+    const u = t - tL, L = $('lvl'); if (lv && u < 1.6) { L.style.opacity = (Math.floor(u * 8) % 2 || u > .5) ? 1 - cl((u - 1.3) / .3) : 0; L.firstChild.textContent = lv } else L.style.opacity = 0;
+    const ub = t - tP, uv = t - tV, P = $('plus'), F = $('flash');
+    if (ub >= 0 && ub < 1) { P.textContent = '+' + (pts - ant); P.style.color = '#D7FF3A'; P.style.opacity = 1 - cl((ub - .6) / .4); P.style.transform = `translateY(${-ub * 200}px)` }
+    else if (uv >= 0 && uv < 1) { P.textContent = '-1 VIDA'; P.style.color = '#FF4D6D'; P.style.opacity = 1 - cl((uv - .6) / .4); P.style.transform = `translateY(${-uv * 150}px)` } else P.style.opacity = 0;
+    if (uv >= 0 && uv < .4) { F.style.background = 'rgba(255,30,60,.45)'; F.style.opacity = 1 - uv / .4 } else if (ub >= 0 && ub < .25) { F.style.background = 'rgba(215,255,58,.35)'; F.style.opacity = 1 - ub / .25 } else F.style.opacity = 0;
+  }
+  // legenda
+  let w = null; for (const s of S) for (const o of s.words) if (t >= o.t0 && t < o.t1 + (o === s.words.at(-1) ? .25 : 0)) w = o;
+  $('cap').innerHTML = w && !vis0 ? `<span style="transform:scale(${.7 + .3 * ease((t - w.t0) / .12)});color:${w.hl ? '#D7FF3A' : '#fff'}">${w.w}</span>` : '';
+  { const h = $('cor'), on = g && g.coracao && t >= g.t0 + .35 && t <= g.t1 + .2; if (on) { if (!h.innerHTML) h.innerHTML = g.coracao; h.style.opacity = 1; h.style.transform = `scale(${1 + .12 * Math.max(0, Math.sin((t - g.t0) * 7))})` } else { h.style.opacity = 0; h.innerHTML = '' } }
+  $('end').style.opacity = ease((t - S.at(-1).t1 - .25) / .3);
+};
+await document.fonts.ready;
+window.READY = true;
+</script></body></html>

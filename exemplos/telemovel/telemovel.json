@@ -1,0 +1,106 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "contacto": "Filho (número novo)",
+ "numero": "+351 9•• ••• •••",
+ "gancho": {
+  "texto": "[Novo] número?",
+  "cor": "alerta",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "burlao",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Olá mãe, mudei de número."
+    ],
+    [
+     "eles",
+     "Preciso que pagues uma fatura hoje. É urgente!"
+    ]
+   ],
+   "texto": "Olá mãe, mudei de número. Preciso que pagues uma fatura hoje!"
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eu",
+     "Vou já pagar, filho!"
+    ]
+   ],
+   "texto": "Vou já pagar, filho!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "eu",
+     "Recebi isto do meu filho. É burla?"
+    ],
+    [
+     "ia",
+     "Número novo, pressa e dinheiro: três sinais de burla."
+    ],
+    [
+     "ia",
+     "Faz-lhe uma pergunta que só ele sabe responder."
+    ]
+   ],
+   "titulo": "A IA vê 3 sinais",
+   "emoji": "magnifying-glass-tilted-left",
+   "coracao": true,
+   "texto": "Número novo, pressa e dinheiro: é burla. Faz-lhe uma pergunta pessoal.",
+   "destaque": [
+    "burla",
+    "pergunta"
+   ]
+  },
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eu",
+     "Como se chama o nosso cão?"
+    ]
+   ],
+   "texto": "Como se chama o nosso cão?"
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eles",
+     "O Rex, claro!"
+    ],
+    [
+     "eu",
+     "Nós não temos cão."
+    ]
+   ],
+   "carimbo": "BURLA",
+   "texto": "O Rex? Nós não temos cão."
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Liga para o número antigo",
+   "emoji": "telephone-receiver",
+   "texto": "Antes de pagar, liga sempre para o número antigo.",
+   "destaque": [
+    "antigo"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto aos teus pais.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "GNR, 2026"
+ },
+ "caption": "Mensagem do filho com um número novo a pedir dinheiro? Pode ser burla.\n\nA mãe quase pagou a «fatura urgente». Antes, colou a mensagem numa app de IA, que apontou três sinais: número novo, pressa e dinheiro. Depois fez uma pergunta que só o filho sabia responder, e a resposta não bateu certo.\n\nTrês regras simples:\n1. Número novo a pedir dinheiro é quase sempre burla.\n2. Faz uma pergunta que só a pessoa verdadeira sabe responder.\n3. Antes de pagar, liga para o número antigo.\n\nJá recebeste uma mensagem destas?\n📩 Envia aos teus pais, pode poupar-lhes um susto.\n\nFonte: GNR, 2026 (via IOL).\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal"
+}

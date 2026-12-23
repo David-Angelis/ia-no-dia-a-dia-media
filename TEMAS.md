@@ -21,8 +21,11 @@
 | 2026-12-22 (ter) | Alerta burla · IA | A voz é dele. Não é ele: voz clonada e palavra secreta da família (PJ, GNR, Deloitte) | TESTE: voz clonada refeita em 3D com gancho «Tive um acidente!» (Rosa + burlão, 27 s) |
 | 2026-12-23 (qua) | IA na escola | – | Negativa a Matemática: pedir pistas em vez da resposta (Tiago, 3D, 24 s) |
 | 2026-12-24 (qui) | IA no trabalho | 5 prompts para a IA trabalhar contigo (tarefas, aprender, CV, entrevista, chefia) | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s) |
+| 2026-12-24 (12h30, substitui o carrossel) | Criar com IA | – | Mensagens de Natal com IA sem parecer um robô (Rosa, 3D, 24 s) |
 | 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
 | 2026-12-26 (sáb) | Primeiros passos | – | Telemóvel novo: falar com a IA pelo microfone (Rosa, 3D, 24 s) |
+
+Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). Só Reels a partir daí.
 
 ## Publicados manualmente (pasta manual/)
 
@@ -42,6 +45,7 @@
 | 2026-12-18 | Falsas ofertas de emprego feitas com IA (anúncios, recrutadores, entrevistas), carrossel + Reel | [GNR via Rádio Jornal FM, 3 nov. 2026](https://radiojornalfm.pt/gnr-alerta-para-burlas-com-falsas-ofertas-de-emprego-no-whatsapp-e-redes-sociais/), [Adecco Portugal via Human Resources, 5 ago. 2026](https://hrportugal.sapo.pt/a-ia-esta-a-tornar-as-burlas-de-recrutamento-cada-vez-mais-dificeis-de-identificar-conheca-os-os-principais-sinais-de-alerta/) |
 | 2026-12-22 | Voz clonada por IA (TESTE 3D do Reel de 2026-12-09) + palavra secreta da família (carrossel) | [PJ via Leak, 29 set. 2026](https://www.leak.pt/burla-clonagem-voz-ia-familiares/), [GNR via IOL, jun. 2026](https://www.iol.pt/seguranca/burla/gnr-avisa-para-novo-metodo-de-burla-que-imita-vozes-de-familiares-tenha-atencao-a-isto/20260626/6a3e5d4fd34e28842c859ca4), [Deloitte Fraud Survey via Forever Young/SAPO, 11 dez. 2026](https://foreveryoung.sapo.pt/burlas-com-voz-clonada-o-telefonema-que-parece-vir-de-um-filho/), [PJ via DNoticias, 19 abr. 2026](https://www.dnoticias.pt/2026/4/19/488853-pj-alerta-para-fraudes-com-vozes-clonadas-por-inteligencia-artificial/) |
 | 2026-12-25 | Burla romântica com IA (voz clonada e troca de rosto em videochamada), Reel | [Relatório Google de 10 dez. 2026 via Marketeer, 14 dez. 2026](https://marketeer.sapo.pt/falsos-namorados-vozes-clonadas-e-lojas-falsas-a-inteligencia-artificial-esta-a-dar-superpoderes-aos-burloes-saiba-como-se-prevenir/), [PSP via DNoticias, 1 jun. 2026](https://www.dnoticias.pt/2026/6/1/493962-psp-alerta-para-burla-amorosa/) |
+| (exemplo, não publicado) | «Olá mãe»: falso filho com número novo a pedir dinheiro (exemplos/telemovel), não repetir como alerta | [GNR via IOL, jun. 2026](https://www.iol.pt/seguranca/burla/gnr-avisa-para-novo-metodo-de-burla-que-imita-vozes-de-familiares-tenha-atencao-a-isto/20260626/6a3e5d4fd34e28842c859ca4) |
 
 ## Fontes de outros posts
 
@@ -88,7 +92,6 @@ Trabalho:
 - A IA no telemóvel: assistentes que já tens sem saber
 - Aprender uma língua com a IA (IA na escola)
 - Phishing escrito por IA: emails falsos cada vez mais perfeitos
-- Natal: mensagens de boas festas e cartões com IA (sem copiar e colar)
 - Ano novo: usar a IA para planear objetivos realistas para 2027
 - IA na escola: preparar uma apresentação oral sem copiar (a IA faz perguntas, tu respondes)
 - IA na escola: verificar uma fonte para um trabalho
