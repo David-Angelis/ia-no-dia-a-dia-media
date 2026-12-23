@@ -1,0 +1,40 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "Mãe",
+ "numero": "online",
+ "gancho": {"texto": "[+4] à mesa!", "cor": "alerta", "som": "sms"},
+ "falas": [
+  {"quem": "rosa", "ecra": "chat",
+   "msgs": [["eles", "Ana, a tia Lurdes vem com os primos. Mais 4 à mesa!"], ["eles", "Já estão a caminho!"]],
+   "texto": "Vêm mais quatro pessoas para a consoada. Já vêm a caminho!"},
+  {"quem": "ana",
+   "msgs": [["eu", "Mais 4?! Tenho uma hora!"]],
+   "texto": "Mais quatro? Tenho uma hora e o frigorífico meio vazio!"},
+  {"quem": "tabi", "ecra": "ia",
+   "msgs": [["eu", "[foto do frigorífico e da despensa]"], ["eu", "Vêm mais 4 pessoas. Que entrada faço em 30 minutos só com isto?"], ["ia", "Vejo ovos, grão, atum, pimento e pão."], ["ia", "Salada de grão com atum e ovo (20 min) e tostas com alho (10 min)."]],
+   "titulo": "Foto + pessoas + tempo", "emoji": "camera", "coracao": true,
+   "texto": "Foto ao frigorífico, quantas pessoas e quanto tempo tens. Pronto.",
+   "destaque": ["foto", "tempo"]},
+  {"quem": "ana",
+   "msgs": [["eu", "O meu primo não come peixe. Troca o atum."], ["ia", "Então: salada de grão com ovo e pimento, sem peixe."]],
+   "texto": "Espera, o meu primo não come peixe!"},
+  {"quem": "ana", "ecra": "chat", "carimbo": "RESOLVIDO",
+   "msgs": [["eu", "Mãe, há salada de grão e tostas. Venham!"], ["eles", "A tia Lurdes já pediu a receita!"]],
+   "texto": "Salada pronta! E a tia Lurdes já quer a receita!"},
+  {"quem": "tabi", "ecra": "ia",
+   "msgs": [["ia", "Diz sempre alergias e gostos. E prova antes de servir."]],
+   "titulo": "Diz alergias e gostos", "emoji": "fork-and-knife-with-plate",
+   "texto": "Diz sempre alergias e gostos. E prova antes de servir.",
+   "destaque": ["alergias"]}
+ ],
+ "fim": {"titulo": "Envia a quem está a cozinhar hoje.", "cta": "Segue @ia.no.dia.a.dia"},
+ "caption": "Chegam mais 4 pessoas à consoada e tens uma hora? Tira uma foto ao frigorífico e pergunta à IA.\n\nA mãe da Ana avisou que a tia vinha com os primos. O frigorífico estava meio vazio, mas tinha ovos, grão, atum, pimento e pão. Em vez de correr ao supermercado, a Ana fotografou o que tinha e pediu uma entrada rápida.\n\nO prompt, pronto a copiar (com a foto do frigorífico e da despensa):\n«Vêm mais [4] pessoas jantar. Tenho [uma hora]. Com o que está nesta foto, que entrada rápida posso fazer? Dá-me as quantidades e os passos. Alguém [não come peixe / é alérgico a frutos secos].»\n\nTrês cuidados:\n1. Diz sempre as alergias e o que cada um não come. A IA não adivinha.\n2. A IA pode enganar-se a ler a foto ou nas quantidades. Confirma o que tens e prova antes de servir.\n3. Fotografa só a comida, sem papéis, receitas médicas ou pessoas à volta.\n\nO que é que já inventaste à última hora num jantar de família?\n📩 Envia a quem está a cozinhar hoje.\n\nBoa consoada.\n\n#inteligenciaartificial #IA #consoada #receitas #portugal",
+ "short": {
+  "title": "Chegam mais pessoas ao jantar? Pede à IA uma receita com o que tens",
+  "text": "A Ana tinha uma hora e o frigorífico meio vazio. Uma foto e um prompt simples resolveram a entrada da consoada. Segue @ia.no.dia.a.dia no Instagram.\n\n#consoada #receitas #inteligenciaartificial"
+ }
+}
