@@ -1,0 +1,71 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "cenario": "natal",
+ "gancho": {
+  "texto": "[Feliz] Natal!",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "dir": "tabi",
+   "gesto": "festa",
+   "texto": "Este ano a IA ajudou-me a estudar!"
+  },
+  {
+   "quem": "rosa",
+   "esq": "rosa",
+   "gesto": "festa",
+   "texto": "E a mim, a fugir das burlas!",
+   "destaque": [
+    "burlas"
+   ]
+  },
+  {
+   "quem": "ana",
+   "esq": "ana",
+   "gesto": "festa",
+   "texto": "E a mim, a escrever menos emails!",
+   "destaque": [
+    "emails"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Obrigado a ti!",
+   "emoji": "red-heart",
+   "coracao": true,
+   "texto": "E eu aprendi convosco todos os dias. Obrigado!",
+   "destaque": [
+    "convosco"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "texto": "Tabi, queres uma fatia de bolo-rei?"
+  },
+  {
+   "quem": "tabi",
+   "gesto": "festa",
+   "titulo": "Feliz Natal!",
+   "emoji": "glowing-star",
+   "texto": "Eu fico-me pelas luzes da árvore. Feliz Natal!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem queres desejar um Feliz Natal.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Feliz Natal de toda a equipa do IA no Dia a Dia.\n\nPor aqui falámos de IA na escola, nas burlas, no trabalho e nas mensagens à família. Obrigado a quem tem acompanhado e partilhado com os seus, faz mesmo diferença.\n\nHoje não há dicas. Aproveita a consoada, desliga um pouco o telemóvel e guarda as perguntas sobre IA para depois. Nós cá estamos.\n\nO que gostavas de aprender sobre IA no próximo ano?\n📩 Envia a quem queres desejar um Feliz Natal.\n\n#inteligenciaartificial #IA #natal #feliznatal #portugal",
+ "short": {
+  "title": "Feliz Natal! O que a IA nos ajudou a fazer este ano",
+  "text": "O Tiago, a Rosa, a Ana e o Tabi desejam-te um Feliz Natal. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #natal #feliznatal"
+ }
+}
