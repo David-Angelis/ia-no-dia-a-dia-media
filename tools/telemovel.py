@@ -7,6 +7,7 @@ analisa a mensagem. Vozes PT-PT (tools/voz.py), legendas grandes palavra a palav
 
 Campos do telemovel.json:
   "header", "music" (0..3), "velocidade", "fim": {"titulo", "cta", "fonte"}
+  "ritmo" (opcional, defeito 1.0): multiplica a duração das vozes (1.08 = 8 % mais lento) ; "pausa" (defeito 0.3 s) entre falas
   "contacto": nome no topo da conversa (ex. «Filho (número novo)»), "numero": texto pequeno por baixo
   "gancho": {"texto": "[Novo] número, mãe?" (até 22 letras, [palavra] a lima), "cor": "alerta" | "lima", "som": "impacto" | "sms" | "alarme"}
   falas[]: "quem": voz (tabi, rosa, tiago, ana, burlao), "texto": o que se ouve (e se lê nas legendas)
@@ -29,11 +30,12 @@ WORK = "/tmp/telemovel_work"
 
 def linha_temporal(spec):
     vel = spec.get("velocidade", 1.12)
+    ritmo, pausa = spec.get("ritmo", 1.0), spec.get("pausa", 0.3)  # como em anim3d: ritmo > 1 = vozes mais lentas
     segs, audios, bolhas, t, ecra = [], [], [], 0.15, "chat"
     for i, fl in enumerate(spec["falas"]):
         ecra = fl.get("ecra", ecra)
         q = fl["quem"]
-        a = anim.gerar_voz(q, fl["texto"], anim.VEL.get(q, vel))
+        a = anim.gerar_voz(q, fl["texto"], round(anim.VEL.get(q, vel) * ritmo, 3))
         d = len(a) / 44100
         msgs = fl.get("msgs", [])
         tot = sum(len(m[1]) + 12 for m in msgs) or 1; acc = t
@@ -46,7 +48,7 @@ def linha_temporal(spec):
         if i == 0 and words: words[0]["t0"] = 0
         segs.append({"t0": t, "t1": t + d, "quem": q, "ecra": ecra, "words": words, "card": card,
                      "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None, "carimbo": fl.get("carimbo")})
-        audios.append((t, a)); t += d + 0.3
+        audios.append((t, a)); t += d + pausa
     total = t + 2.2
     tabi = personagens.svg("tabi", ecra="onda").replace("<svg ", '<svg width="74" height="94" ', 1)
     return {"dur": total, "header": spec.get("header", "IA NO DIA A DIA"), "fim": spec["fim"], "gancho": spec.get("gancho"),
