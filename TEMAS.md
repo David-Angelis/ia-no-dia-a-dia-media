@@ -25,6 +25,7 @@
 | 2026-12-28 (seg, 19h00 adultos telemóvel) | Cibersegurança | – | Conta bloqueada! SMS falso depois da falha da app do banco (CGD, dez. 2026) + plano B (2.º cartão e dinheiro) (Ana, telemóvel, 26 s). Inspirado num texto de opinião enviado pelo David |
 | 2027-01-04 (seg, 19h00) | IA no trabalho | – | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s), adiado do 24/12 |
 | 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
+| 2026-12-30 (qua, 18h00, só YouTube) | História da IA (Short yt-shorts) | – | Short do Ep. 3: a secretária de Weizenbaum e o efeito ELIZA (Tiago + Tabi, 3D, 25 s) |
 | 2026-12-26 (sáb) | Primeiros passos | – | Telemóvel novo: falar com a IA pelo microfone (Rosa, 3D, 24 s) |
 | 2026-12-27 (dom, 18h00 YouTube + 19h00) | História da IA | – | Ep. 3 ELIZA refeito em 3D (YouTube 18h00) + teaser 2D (19h00 Instagram, 19h15 Short) |
 | 2026-12-28 (seg, 12h30 jovens 3D) | Criar com IA | – | Música com IA para a avó, sem copiar a voz de um cantor (Tiago, 3D, cenário natal, 25 s; Suno, plano grátis) |
