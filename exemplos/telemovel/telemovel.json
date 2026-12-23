@@ -46,29 +46,18 @@
     [
      "ia",
      "Número novo, pressa e dinheiro: três sinais de burla."
+    ],
+    [
+     "ia",
+     "Faz-lhe uma pergunta que só ele sabe responder."
     ]
    ],
    "titulo": "A IA vê 3 sinais",
    "emoji": "magnifying-glass-tilted-left",
-   "texto": "Número novo, pressa e dinheiro: três sinais de burla.",
-   "destaque": [
-    "três",
-    "burla"
-   ]
-  },
-  {
-   "quem": "tabi",
-   "titulo": "Faz uma pergunta pessoal",
-   "emoji": "locked-with-key",
    "coracao": true,
-   "msgs": [
-    [
-     "ia",
-     "Faz-lhe uma pergunta que só o teu filho sabe responder."
-    ]
-   ],
-   "texto": "Faz-lhe uma pergunta que só o teu filho sabe responder.",
+   "texto": "Número novo, pressa e dinheiro: é burla. Faz-lhe uma pergunta pessoal.",
    "destaque": [
+    "burla",
     "pergunta"
    ]
   },
@@ -84,31 +73,25 @@
    "texto": "Como se chama o nosso cão?"
   },
   {
-   "quem": "burlao",
+   "quem": "ana",
    "msgs": [
     [
      "eles",
      "O Rex, claro!"
-    ]
-   ],
-   "texto": "O Rex, claro!"
-  },
-  {
-   "quem": "ana",
-   "msgs": [
+    ],
     [
      "eu",
      "Nós não temos cão."
     ]
    ],
    "carimbo": "BURLA",
-   "texto": "Nós não temos cão."
+   "texto": "O Rex? Nós não temos cão."
   },
   {
    "quem": "tabi",
    "titulo": "Liga para o número antigo",
    "emoji": "telephone-receiver",
-   "texto": "E antes de pagar, liga sempre para o número antigo.",
+   "texto": "Antes de pagar, liga sempre para o número antigo.",
    "destaque": [
     "antigo"
    ]
