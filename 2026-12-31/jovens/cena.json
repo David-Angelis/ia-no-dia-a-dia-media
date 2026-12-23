@@ -1,0 +1,74 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "cenario": "natal",
+ "gancho": {
+  "texto": "[100] livros em 2027?",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "gesto": "festa",
+   "texto": "Em 2027 vou ler cem livros!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "texto": "Uau! E quantos leste em 2026?"
+  },
+  {
+   "quem": "tiago",
+   "gesto": "susto",
+   "texto": "Um. E meio."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "telefone",
+   "titulo": "Passo 1: plano pequeno",
+   "emoji": "spiral-calendar",
+   "texto": "Pede à IA um plano pequeno: dez páginas por dia.",
+   "destaque": [
+    "dez"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo 2: tu escolhes",
+   "emoji": "books",
+   "coracao": true,
+   "texto": "A IA sugere livros, mas és tu que escolhes.",
+   "destaque": [
+    "escolhes"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "Dez por dia? Já vou na página onze!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Feliz 2027!",
+   "emoji": "party-popper",
+   "texto": "Pouco a pouco chega-se longe. Bom ano!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem já tem resoluções.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Resoluções para 2027: como cumprir mais do que até fevereiro?\n\nO Tiago quer ler cem livros em 2027. Em 2026 leu um, e meio. O Tabi não lhe disse que era impossível, só o ajudou a começar mais pequeno.\n\nPara usares a IA nas tuas resoluções:\n1. Pede um plano pequeno e diário, por exemplo: «Quero ler mais. Faz-me um plano de 10 páginas por dia para janeiro.»\n2. Pede sugestões, mas escolhe tu. Pergunta numa biblioteca ou a alguém de quem gostas, a IA pode inventar títulos.\n3. Ao fim de uma semana, conta-lhe como correu e ajusta o plano.\n\nQual é a tua resolução para 2027?\n📩 Envia a quem já tem a lista de resoluções feita.\n\nBom ano!\n\n#inteligenciaartificial #IA #anonovo #leitura #portugal",
+ "short": {
+  "title": "Resoluções de Ano Novo: como a IA ajuda a cumpri-las?",
+  "text": "O Tiago quer ler cem livros em 2027. O Tabi ajuda-o a fazer um plano pequeno com a IA. Segue @ia.no.dia.a.dia no Instagram.\n\n#anonovo #leitura #inteligenciaartificial"
+ }
+}

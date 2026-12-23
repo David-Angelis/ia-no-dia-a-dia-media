@@ -1,0 +1,119 @@
+{
+ "header": "PROTEGE-TE",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "Mãe",
+ "numero": "online",
+ "gancho": {
+  "texto": "A IA [aprende]?",
+  "cor": "lima",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Colei na IA a carta para o senhorio, com morada e NIF."
+    ],
+    [
+     "eles",
+     "Ela agora sabe tudo de mim?"
+    ]
+   ],
+   "texto": "Colei na IA a minha morada e o NIF. E agora?"
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eu",
+     "Mãe! Espera, vou ver."
+    ]
+   ],
+   "texto": "Mãe! A IA pode aprender com isso?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "eu",
+     "As minhas conversas servem para treinar a IA?"
+    ],
+    [
+     "ia",
+     "Podem servir. Mas podes desligar isso."
+    ],
+    [
+     "ia",
+     "Definições > Controlos de dados > Melhorar o modelo para todos."
+    ]
+   ],
+   "titulo": "Desliga o treino",
+   "emoji": "gear",
+   "coracao": true,
+   "texto": "Podem servir. Desliga em Definições, Controlos de dados.",
+   "destaque": [
+    "desliga"
+   ]
+  },
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "carimbo": "RESOLVIDO",
+   "msgs": [
+    [
+     "eu",
+     "Mãe, desliga o treino e apaga essa conversa."
+    ],
+    [
+     "eles",
+     "Feito! Desliguei e apaguei."
+    ]
+   ],
+   "texto": "Desliga o treino e apaga essa conversa, mãe."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "ia",
+     "Melhor ainda: não coles moradas, NIF ou números de cartão."
+    ]
+   ],
+   "titulo": "Dados pessoais? Não coles",
+   "emoji": "locked",
+   "texto": "Melhor ainda: não coles moradas, NIF ou números de cartão.",
+   "destaque": [
+    "NIF"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "E a minha idade também não lhe conto!"
+    ]
+   ],
+   "texto": "E a minha idade também não lhe conto!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia à tua mãe.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "OpenAI, ajuda (controlos de dados)"
+ },
+ "caption": "A IA aprende com o que lhe contas? Pode aprender, e dá para desligar.\n\nA mãe da Ana colou na IA uma carta para o senhorio, com a morada e o NIF, e depois ficou preocupada. Faz sentido: em muitas apps de IA, as conversas podem ser usadas para melhorar os modelos, a não ser que desligues essa opção.\n\nO que fazer:\n1. No ChatGPT, vai a Definições, depois Controlos de dados, e desliga «Melhorar o modelo para todos». Noutras apps de IA, procura uma opção parecida nas definições de privacidade.\n2. Desligar o treino não apaga o que já escreveste. Apaga as conversas com dados pessoais.\n3. Melhor ainda, não coles moradas, NIF, números de cartão ou dados de saúde. Troca-os por [morada] ou [NIF] antes de pedir ajuda.\n\nJá te arrependeste de alguma coisa que escreveste numa app?\n📩 Envia à tua mãe ou a quem usa a IA para escrever cartas.\n\nFonte: OpenAI, centro de ajuda, «Controlos de dados» (help.openai.com/pt-pt/articles/7730893).\n\n#inteligenciaartificial #IA #privacidade #dadospessoais #portugal",
+ "short": {
+  "title": "A IA aprende com as tuas conversas? Como desligar o treino",
+  "text": "A mãe da Ana colou a morada e o NIF numa app de IA. O Tabi mostra como desligar o treino com as conversas. Segue @ia.no.dia.a.dia no Instagram.\n\n#privacidade #dadospessoais #inteligenciaartificial"
+ }
+}

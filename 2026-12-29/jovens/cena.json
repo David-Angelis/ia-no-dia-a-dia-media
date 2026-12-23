@@ -1,0 +1,93 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "velocidade": 1.12,
+ "ritmo": 1.12,
+ "pausa": 0.55,
+ "jogo": {
+  "vidas": 3
+ },
+ "gancho": {
+  "texto": "[MODO]\nBURLA: ON",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "Outra vez no jogo! Bora!"
+  },
+  {
+   "quem": "burlao",
+   "nivel": "NÍVEL 1",
+   "inimigo": "tecnico",
+   "titulo": "Falso suporte técnico",
+   "emoji": "desktop-computer",
+   "chamada": "POP-UP · «VÍRUS!»",
+   "texto": "Vírus detetado! Liga já e instala esta app."
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "pontos": 100,
+   "texto": "App a assustar? Burla! Salto!",
+   "destaque": [
+    "burla"
+   ]
+  },
+  {
+   "quem": "burlao",
+   "nivel": "NÍVEL 2",
+   "inimigo": "telefone",
+   "titulo": "«Olá, sou o pai»",
+   "emoji": "mobile-phone",
+   "chamada": "WHATSAPP · «PAI»",
+   "texto": "Sou o pai, número novo. Manda o código."
+  },
+  {
+   "quem": "tiago",
+   "gesto": "susto",
+   "vida": -1,
+   "texto": "Claro! É o dois… Ups!"
+  },
+  {
+   "quem": "burlao",
+   "nivel": "BOSS FINAL",
+   "inimigo": "boss",
+   "titulo": "Deepfake em videochamada",
+   "emoji": "video-camera",
+   "chamada": "VÍDEO · «ÍDOLO»",
+   "texto": "Sou o teu ídolo! Ganhaste. Paga os portes."
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "pontos": 100,
+   "texto": "Cara a tremer e dinheiro? Deepfake!",
+   "destaque": [
+    "deepfake"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Para, desliga, confirma.",
+   "emoji": "shield",
+   "coracao": true,
+   "texto": "Pressa, códigos ou dinheiro? Desliga e confirma.",
+   "destaque": [
+    "códigos",
+    "confirma"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem cairia no nível 2.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "Google, GNR e Meta, 2026"
+ },
+ "caption": "Quantas vidas perderias no «Modo burla»?\n\nO Tiago voltou a entrar no jogo, agora com três burlas diferentes. Passou o falso suporte técnico, perdeu uma vida com um «Olá, sou o pai» e, no boss final, desconfiou de uma videochamada com o seu ídolo.\n\nAs três burlas e como as reconhecer:\n1. Falso suporte técnico: um aviso de vírus que assusta e pede para ligares ou instalares uma app. O apoio verdadeiro nunca pede apps de acesso remoto nem códigos. Fecha a página e procura o contacto no site oficial.\n2. «Olá, sou o pai, número novo»: alguém finge ser da família e pede o código que te chegou por SMS. Esse código é a chave da tua conta e não se dá a ninguém. Liga para o número antigo antes de responder.\n3. Deepfake em videochamada: com IA, já se troca a cara e a voz em direto. Uma videochamada curta deixou de ser prova de quem está do outro lado. Se pede dinheiro ou pressa, desliga e confirma por outro canal.\n\nEm que nível achas que terias caído?\n📩 Envia a quem joga contigo, pode poupar-lhe um susto.\n\nFontes: Google, alerta de fraudes de dezembro de 2026 (blog.google); GNR via IOL, junho de 2026; Meta, centro de ajuda sobre phishing.\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal",
+ "short": {
+  "title": "Falso suporte, «Olá pai» e deepfake: passas o Modo burla?",
+  "text": "O Tiago entra num jogo retro onde cada inimigo é uma burla: falso suporte técnico, «Olá, sou o pai» e deepfake em videochamada. Segue @ia.no.dia.a.dia no Instagram.\n\n#burlas #segurancaonline #inteligenciaartificial"
+ }
+}

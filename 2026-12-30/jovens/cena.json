@@ -1,0 +1,87 @@
+{
+ "header": "CIBERSEGURANÇA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "cenario": "sala",
+ "gancho": {
+  "texto": "Manda o [código]?",
+  "cor": "alerta",
+  "som": "sms",
+  "mensagem": {
+   "de": "Rui",
+   "texto": "Vota em mim! Manda-me o código que te chegou"
+  }
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "telefone": [
+    "tiago"
+   ],
+   "gesto": "susto",
+   "texto": "O Rui pede-me um código. Mando?"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "Código = chave da conta",
+   "emoji": "key",
+   "texto": "Não! Esse código é a chave da tua conta.",
+   "destaque": [
+    "chave"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "texto": "Mas é o Rui! O meu melhor amigo!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "telefone",
+   "titulo": "Passo 1: liga ao Rui",
+   "emoji": "telephone-receiver",
+   "texto": "A conta dele pode estar roubada. Liga-lhe primeiro.",
+   "destaque": [
+    "roubada"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo 2: dois fatores",
+   "emoji": "locked-with-key",
+   "coracao": true,
+   "texto": "E ativa já a autenticação de dois fatores.",
+   "destaque": [
+    "dois",
+    "fatores"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "Liguei! O Rui estava a dormir. Roubaram-lhe a conta!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Liga antes de responder.",
+   "emoji": "shield",
+   "texto": "Amigo a pedir códigos? Liga primeiro. Sempre."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia isto ao teu grupo de amigos.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "Meta, centro de ajuda"
+ },
+ "caption": "Um amigo pede-te o código que chegou ao teu telemóvel? Não mandes.\n\nO Tiago recebeu uma mensagem do Rui: «Vota em mim! Manda-me o código que te chegou.» Parecia mesmo ele, mas a conta do Rui tinha sido roubada e quem escrevia era outra pessoa. Com esse código, ficavam também com a conta do Tiago. E com a IA, escrever uma mensagem convincente ficou ainda mais fácil.\n\nO que fazer:\n1. Um código que chega por SMS ou e-mail é a chave da tua conta. Não se dá a ninguém, nem a amigos.\n2. Se um amigo te pede um código, um voto ou dinheiro, liga-lhe ou fala com ele pessoalmente antes de responder.\n3. Ativa a autenticação de dois fatores nas definições de segurança das tuas redes sociais.\n\nA Meta recomenda desconfiar de mensagens que pedem dinheiro, oferecem prémios ou ameaçam apagar a conta, e ativar a autenticação de dois fatores.\n\nJá recebeste uma mensagem estranha de um amigo?\n📩 Envia ao teu grupo de amigos.\n\nFonte: Meta, centro de ajuda, «Evitar tentativas de fraude e phishing».\n\n#inteligenciaartificial #IA #segurancaonline #redessociais #portugal",
+ "short": {
+  "title": "Um amigo pede-te um código por mensagem? Não mandes",
+  "text": "O Rui pediu um código ao Tiago, mas a conta dele tinha sido roubada. O Tabi explica o que fazer. Segue @ia.no.dia.a.dia no Instagram.\n\n#segurancaonline #redessociais #inteligenciaartificial"
+ }
+}

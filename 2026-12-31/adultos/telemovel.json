@@ -1,0 +1,108 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "Família",
+ "numero": "Ana, Tiago, Rosa e mais 9",
+ "gancho": {
+  "texto": "O que [escrevo]?",
+  "cor": "lima",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Ana: Feliz 2027 a todos!"
+    ],
+    [
+     "eles",
+     "Tiago: E a avó? Ainda não disse nada!"
+    ]
+   ],
+   "texto": "Toda a gente escreveu. E eu não sei o que dizer!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "eu",
+     "Escreve uma mensagem curta de Ano Novo para a família."
+    ],
+    [
+     "ia",
+     "Que 2027 vos traga saúde, paz e muitos jantares juntos."
+    ],
+    [
+     "ia",
+     "Agora junta uma memória vossa deste ano."
+    ]
+   ],
+   "titulo": "Rascunho + memória tua",
+   "emoji": "writing-hand",
+   "coracao": true,
+   "texto": "Faço-te um rascunho. Tu juntas uma memória vossa.",
+   "destaque": [
+    "memória"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "msgs": [
+    [
+     "eu",
+     "Junta: e que o arroz-doce não volte a queimar."
+    ],
+    [
+     "ia",
+     "Que 2027 vos traga saúde, paz e um arroz-doce sem queimar."
+    ]
+   ],
+   "texto": "Uma memória? O arroz-doce queimado do Natal!"
+  },
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "carimbo": "ENVIADO",
+   "msgs": [
+    [
+     "eu",
+     "Que 2027 vos traga saúde, paz e um arroz-doce sem queimar. Beijinhos da avó."
+    ],
+    [
+     "eles",
+     "Tiago: Ahahah! Avó, és a maior!"
+    ]
+   ],
+   "texto": "Enviado! Já estão todos a rir."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "ia",
+     "A IA ajuda a começar. O carinho é teu. Bom ano!"
+    ]
+   ],
+   "titulo": "Feliz 2027!",
+   "emoji": "party-popper",
+   "texto": "A IA ajuda a começar. O carinho é teu. Bom ano!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem ainda não escreveu ao grupo.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Como escrever uma mensagem de Ano Novo para a família com a IA, sem parecer feita por uma máquina?\n\nNo grupo da família toda a gente já tinha escrito e a avó Rosa não sabia o que dizer. Pediu um rascunho à IA, mas a parte que pôs toda a gente a rir foi ela que a juntou: o arroz-doce queimado do Natal.\n\nComo fazer:\n1. Pede um rascunho curto, por exemplo: «Escreve uma mensagem curta de Ano Novo para a minha família, num tom carinhoso.»\n2. Junta uma memória vossa deste ano, uma piada da família ou o nome de quem nasceu ou chegou.\n3. Relê e escreve à tua maneira antes de enviar. A mensagem deve soar a ti.\n\nQual foi o melhor momento da tua família este ano?\n📩 Envia a quem ainda não escreveu ao grupo da família.\n\nUm bom ano para ti e para os teus.\n\n#inteligenciaartificial #IA #anonovo #familia #portugal",
+ "short": {
+  "title": "Mensagem de Ano Novo para a família com IA, sem parecer robô",
+  "text": "A avó Rosa não sabia o que escrever no grupo da família. A IA deu o rascunho e ela juntou a memória que pôs todos a rir. Segue @ia.no.dia.a.dia no Instagram.\n\n#anonovo #familia #inteligenciaartificial"
+ }
+}

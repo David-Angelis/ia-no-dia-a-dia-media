@@ -25,7 +25,7 @@ Regras: factos históricos verificáveis (datas, nomes, obras), sem citações i
 |---|---|---|---|
 | 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Programado no Buffer (`ep01-turing`, formato conversa) | 2026-12-13 18:00 |
 | 2 | 1956: o verão de Dartmouth em que a IA ganhou nome | Programado no Buffer (`ep02-dartmouth`, 3D desenho animado; teaser 2D programado para 20/12 às 19h00 e 19h15) | 2026-12-20 18:00 |
-| 3 | 1966: ELIZA, o primeiro chatbot | Pronto em 2D (`ep03-eliza`); refazer em 3D com `tools/episodio3d.py` antes de programar | 2026-12-27 |
+| 3 | 1966: ELIZA, o primeiro chatbot | Programado no Buffer (`ep03-eliza`, refeito em 3D desenho animado; teaser 2D programado para 27/12 às 19h00 e 19h15) | 2026-12-27 18:00 |
 | 4 | Os invernos da IA: promessas a mais, dinheiro a menos | Por produzir | |
 | 5 | Anos 80: os sistemas especialistas | Por produzir | |
 | 6 | 1997: Deep Blue vence Kasparov | Por produzir | |
