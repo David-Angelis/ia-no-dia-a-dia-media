@@ -1,0 +1,76 @@
+{
+ "header": "HISTÓRIA DA IA",
+ "music": 3,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "cenario": "sala",
+ "gancho": {
+  "texto": "[Segredos] a um robô?",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "gesto": "susto",
+   "texto": "Contavam segredos a um programa de 1966?"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "ecra": "onda",
+   "titulo": "ELIZA · MIT · 1966",
+   "emoji": "desktop-computer",
+   "texto": "Sim. Chamava-se ELIZA e só repetia as tuas palavras.",
+   "destaque": [
+    "ELIZA"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "texto": "Ninguém caía nisso, pois não?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "titulo": "A secretária quis ficar a sós",
+   "emoji": "speech-balloon",
+   "texto": "A secretária do criador pediu para ficar sozinha com ela.",
+   "destaque": [
+    "sozinha"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "susto",
+   "texto": "Mas ela sabia que era um programa!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "O efeito ELIZA",
+   "emoji": "brain",
+   "coracao": true,
+   "texto": "Sabia. Parecer humano não é o mesmo que compreender.",
+   "destaque": [
+    "compreender"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "Vou parar de contar os meus dramas ao chatbot."
+  }
+ ],
+ "fim": {
+  "titulo": "Episódio completo no canal.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "J. Weizenbaum, 1976"
+ },
+ "short": {
+  "title": "Porque é que as pessoas contavam segredos a um chatbot de 1966?",
+  "text": "Em 1966, a secretária do criador de ELIZA pediu para ficar a sós com o programa, mesmo sabendo que era só um programa. É o efeito ELIZA. Episódio completo no canal. Segue @ia.no.dia.a.dia no Instagram.\n\n#historiadaia #chatbot #inteligenciaartificial"
+ }
+}
