@@ -4,7 +4,7 @@
  "titulo": "Um professor consegue saber se usaste IA? Testámos",
  "header": "IA À PROVA · EP. 1",
  "cenario": "prova",
- "estado": "MAQUETE: faltam as gravações reais do teste (painéis «captura» com ficheiro null e falas com id «resultado-…»). Não publicar.",
+ "estado": "MAQUETE: Eça feito (0% IA nos três, gravado a 24/12/2026); no resto faltam as gravações reais do teste (painéis «captura» com ficheiro null e falas com id «resultado-…»). Não publicar.",
  "miniatura": {
   "linha1": "Fui eu que escrevi!",
   "linha2": "",
@@ -27,10 +27,6 @@
  ],
  "reacoes": {
   "_nota": "Falas do Tiago já aprovadas, a inserir depois de cada resultado: A = o detetor engana-se, B = o detetor acerta",
-  "resultado-eca": {
-   "A": "O homem morreu em [[mil e novecentos|1900]]!",
-   "B": "Ufa. O Eça passou."
-  },
   "resultado-pessoa": {
    "A": "Foi o que me aconteceu a mim!",
    "B": "Então o meu professor tem razão?!"
@@ -192,16 +188,90 @@
    "plano": "ecra",
    "painel": {
     "tipo": "captura",
-    "ficheiro": null,
-    "nota": "Eça de Queirós nos três detetores"
+    "lista": [
+     [
+      "GPTZero",
+      "capturas/eca-gptzero.png"
+     ],
+     [
+      "ZeroGPT",
+      "capturas/eca-zerogpt.png"
+     ],
+     [
+      "QuillBot",
+      "capturas/eca-quillbot.png"
+     ]
+    ]
    },
+   "passo": 1,
+   "quando": 0.5,
    "capitulo": "Eça contra os detetores"
   },
   {
    "quem": null,
-   "dur": 2.5,
+   "dur": 1.3,
+   "plano": "ecra"
+  },
+  {
+   "quem": null,
+   "dur": 1.9,
    "plano": "ecra",
-   "id": "resultado-eca"
+   "passo": 2,
+   "quando": 0
+  },
+  {
+   "quem": null,
+   "dur": 1.9,
+   "plano": "ecra",
+   "passo": 3,
+   "quando": 0
+  },
+  {
+   "quem": "tabi",
+   "texto": "Zero por cento IA. Nos três.",
+   "plano": "ecra",
+   "painel": {
+    "tipo": "placar",
+    "colunas": [
+     "GPTZero",
+     "ZeroGPT",
+     "QuillBot"
+    ],
+    "linhas": [
+     [
+      "Eça de Queirós",
+      [
+       "Humano",
+       "Humano",
+       "Humano"
+      ]
+     ],
+     [
+      "Uma pessoa",
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     [
+      "ChatGPT",
+      [
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   },
+   "passo": 1,
+   "id": "resultado-eca",
+   "ecra": "check"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Ufa. O Eça passou.",
+   "plano": "perto"
   },
   {
    "quem": "tabi",
@@ -609,5 +679,5 @@
    "quando": 0.15
   }
  ],
- "description": "O professor do Tiago diz que o trabalho dele é 92% IA. O Tiago jura que o escreveu. Para se defender, põe três detetores de IA à prova com o robô Tabi.\n\nA história do Tiago é fictícia. As folhas do exame são uma reconstituição. O teste é um único ensaio com três textos, não um estudo.\n\nCapítulos:\n00:00 92% IA\n00:16 O teste\n00:39 Eça contra os detetores\n00:52 «Foste tu que escreveste isto?»\n01:11 A palavra escondida\n01:32 100% contra 0%\n01:59 O veredicto\n02:15 Como te defendes\n02:37 No dia seguinte\n\nFontes:\n· A palavra escondida no exame: TODAY / NBC, 28 jul. 2026. https://www.nbcnewyork.com/news/national-international/professor-catches-students-ai-cheating-hidden-word/6530985/\n· O aluno de Nova Iorque: decisão judicial de 28 jan. 2026. O tribunal não avaliou o detetor; os 0% são os resultados apresentados pelo aluno. https://www.nycourts.gov/reporter/3dseries/2026/2026_26021.htm\n· O ChatGPT não sabe se escreveu um texto: OpenAI. https://help.openai.com/pt-pt/articles/8313351\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/"
+ "description": "O professor do Tiago diz que o trabalho dele é 92% IA. O Tiago jura que o escreveu. Para se defender, põe três detetores de IA à prova com o robô Tabi.\n\nA história do Tiago é fictícia. As folhas do exame são uma reconstituição. O teste é um único ensaio com três textos, não um estudo.\n\nCapítulos:\n00:00 92% IA\n00:16 O teste\n00:39 Eça contra os detetores\n01:00 «Foste tu que escreveste isto?»\n01:19 A palavra escondida\n01:40 100% contra 0%\n02:07 O veredicto\n02:23 Como te defendes\n02:45 No dia seguinte\n\nFontes:\n· A palavra escondida no exame: TODAY / NBC, 28 jul. 2026. https://www.nbcnewyork.com/news/national-international/professor-catches-students-ai-cheating-hidden-word/6530985/\n· O aluno de Nova Iorque: decisão judicial de 28 jan. 2026. O tribunal não avaliou o detetor; os 0% são os resultados apresentados pelo aluno. https://www.nycourts.gov/reporter/3dseries/2026/2026_26021.htm\n· O ChatGPT não sabe se escreveu um texto: OpenAI. https://help.openai.com/pt-pt/articles/8313351\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/"
 }

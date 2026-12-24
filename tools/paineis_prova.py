@@ -5,6 +5,7 @@ Tipos ("tipo"):
   mensagens  contacto, msgs [texto, ...]                              conversa no telemovel
   folhas     lista [[titulo, sub], ...]                               folhas de papel lado a lado
   captura    ficheiro (imagem na pasta do episodio), nota             imagem REAL do teste; sem ficheiro: aviso «por filmar»
+             ou lista [[detetor, ficheiro], ...]: uma imagem de cada vez, com o nome do detetor (a do ultimo "passo")
   placar     colunas [detetor, ...], linhas [[texto, [r1, r2, r3]]]   resultados; r = "IA", "Humano", "87% IA"... ou null (por filmar)
   folha      titulo, linhas [...], escondida                          passo 1: revela a ordem escondida
   turma      total, marcados, texto, texto2                           passo 1: marcados a vermelho; passo 2: um muda para lima
@@ -96,6 +97,15 @@ def desenhar(im, p, tt, passos, pasta=""):
     elif tipo == "captura":
         cam = os.path.join(pasta, p["ficheiro"]) if p.get("ficheiro") else ""
         base(D)
+        if p.get("lista"):
+            v = max([n for t0, n in passos if tt >= t0] or [0])
+            if v:
+                nome, fich = p["lista"][v - 1]; q = ease(k(v, .3)); g = Image.open(os.path.join(pasta, fich)).convert("RGB")
+                d.text((cx, Y0 + 52), nome, font=f(800, 46), fill=L, anchor="mm")
+                lw, lh = X1 - X0 - 50, Y1 - Y0 - 120; e = min(lw / g.width, lh / g.height) * (.92 + .08 * q); g = g.resize((int(g.width * e), int(g.height * e)), Image.LANCZOS)
+                m = Image.new("L", g.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, g.width - 1, g.height - 1], 22, fill=int(255 * q))
+                im.paste(g, (int(cx - g.width / 2), int(Y0 + 92 + lh / 2 - g.height / 2)), m)
+            return
         if cam:                                                 # se o ficheiro indicado nao existir, falha: nunca publicar o aviso por engano
             g = Image.open(cam).convert("RGB"); lw, lh = X1 - X0 - 40, Y1 - Y0 - 40; e = min(lw / g.width, lh / g.height)
             g = g.resize((int(g.width * e), int(g.height * e)), Image.LANCZOS); im.paste(g, (int(cx - g.width / 2), int((Y0 + Y1) / 2 - g.height / 2)))
