@@ -22,6 +22,9 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
   - `python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]` : episodio em 3D estilo desenho animado (formato conversa, ver `youtube/SERIE.md`)
   - voz off PT-PT: `tools/voz.py` (requer `pip install piper-tts`; modelo em `tools/voice/`, voz "tugao", dados CC0)
 - `tools/yt-skills/` : skills YouTube (yt-script, yt-shorts, yt-retention, yt-edit), ver o README da pasta
+- `.claude/skills/` : skills de cinema, em inglês, copiadas de https://github.com/AustinZ21/cinematic-skills (commit 0e5b3fe, licença MIT), a pedido do David (24/12/2026)
+  - `shot-director` : planear, escrever e rever planos e movimentos de câmara (só texto, sem dependências)
+  - `still-to-film` : transformar imagens fixas em vídeo com profundidade (requer PyTorch, Transformers, SciPy, OpenCV, FFmpeg e Node). ATENÇÃO: o modelo de profundidade por omissão (Depth Anything V2 Large) tem licença não comercial
 - `TEMAS.md` : historico dos temas publicados, para nao repetir
 
 ## YouTube: skills obrigatórias (pedido do David, 23/12/2026)
