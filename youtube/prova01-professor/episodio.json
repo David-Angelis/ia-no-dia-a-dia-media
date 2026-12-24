@@ -27,10 +27,6 @@
  ],
  "reacoes": {
   "_nota": "Falas do Tiago já aprovadas, a inserir depois de cada resultado: A = o detetor engana-se, B = o detetor acerta",
-  "resultado-pessoa": {
-   "A": "Foi o que me aconteceu a mim!",
-   "B": "Então o meu professor tem razão?!"
-  },
   "resultado-chatgpt": {
    "A": "O único culpado escapou!",
    "B": "Pronto. Esse foi apanhado."
@@ -279,15 +275,79 @@
    "plano": "ecra",
    "painel": {
     "tipo": "captura",
-    "ficheiro": null,
-    "nota": "O texto escrito por uma pessoa"
-   }
+    "lista": [
+     [
+      "ZeroGPT",
+      "capturas/pessoa-zerogpt.png"
+     ],
+     [
+      "QuillBot",
+      "capturas/pessoa-quillbot.png"
+     ]
+    ]
+   },
+   "passo": 1,
+   "quando": 0.6
   },
   {
    "quem": null,
-   "dur": 2.5,
+   "dur": 1.4,
+   "plano": "ecra"
+  },
+  {
+   "quem": null,
+   "dur": 1.9,
    "plano": "ecra",
-   "id": "resultado-pessoa"
+   "passo": 2,
+   "quando": 0
+  },
+  {
+   "quem": "tabi",
+   "texto": "Zero por cento, nos dois que conseguimos testar.",
+   "plano": "ecra",
+   "painel": {
+    "tipo": "placar",
+    "colunas": [
+     "GPTZero",
+     "ZeroGPT",
+     "QuillBot"
+    ],
+    "linhas": [
+     [
+      "Eça de Queirós",
+      [
+       "Humano",
+       "Humano",
+       "Humano"
+      ]
+     ],
+     [
+      "Uma pessoa",
+      [
+       "Não testado",
+       "Humano",
+       "Humano"
+      ]
+     ],
+     [
+      "ChatGPT",
+      [
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   },
+   "passo": 2,
+   "id": "resultado-pessoa",
+   "rotulo": "GPTZero: créditos grátis esgotados"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Então o meu professor tem razão?!",
+   "plano": "perto",
+   "gesto": "espanto"
   },
   {
    "quem": "tabi",
@@ -678,5 +738,6 @@
    "passo": 1,
    "quando": 0.15
   }
- ]
+ ],
+ "description": "O professor do Tiago diz que o trabalho dele é 92% IA. O Tiago jura que o escreveu. Para se defender, põe três detetores de IA à prova com o robô Tabi.\n\nA história do Tiago é fictícia. As folhas do exame são uma reconstituição. O teste é um único ensaio com três textos, não um estudo. Falta um dos nove resultados: os créditos grátis do GPTZero acabaram antes do texto escrito por uma pessoa.\n\nCapítulos:\n00:00 92% IA\n00:16 O teste\n00:41 Eça contra os detetores\n01:08 «Foste tu que escreveste isto?»\n01:26 A palavra escondida\n01:48 100% contra 0%\n02:14 O veredicto\n02:30 Como te defendes\n02:53 No dia seguinte\n\nFontes:\n· A palavra escondida no exame: TODAY / NBC, 28 jul. 2026. https://www.nbcnewyork.com/news/national-international/professor-catches-students-ai-cheating-hidden-word/6530985/\n· O aluno de Nova Iorque: decisão judicial de 28 jan. 2026. O tribunal não avaliou o detetor; os 0% são os resultados apresentados pelo aluno. https://www.nycourts.gov/reporter/3dseries/2026/2026_26021.htm\n· O ChatGPT não sabe se escreveu um texto: OpenAI. https://help.openai.com/pt-pt/articles/8313351\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/"
 }
