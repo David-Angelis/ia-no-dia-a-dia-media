@@ -28,7 +28,7 @@
 | 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
 | 2026-12-30 (qua, 18h00, só YouTube) | História da IA (Short yt-shorts) | – | Short do Ep. 3: a secretária de Weizenbaum e o efeito ELIZA (Tiago + Tabi, 3D, 25 s) |
 | 2026-12-26 (sáb) | Primeiros passos | – | Telemóvel novo: falar com a IA pelo microfone (Rosa, 3D, 24 s) |
-| 2026-12-27 (dom, 18h00 YouTube + 19h00) | História da IA | – | Ep. 3 ELIZA refeito em 3D (YouTube 18h00) + teaser 2D (19h00 Instagram, 19h15 Short) |
+| 2026-12-27 (dom, 18h00 YouTube + 19h00) | História da IA | – | Ep. 3 ELIZA, versão «futuro» reescrita (YouTube 18h00) + teaser vertical do mesmo cenário (19h00 Instagram, 19h15 Short) |
 | 2026-12-28 (seg, 12h30 jovens 3D) | Criar com IA | – | Música com IA para a avó, sem copiar a voz de um cantor (Tiago, 3D, cenário natal, 25 s; Suno, plano grátis) |
 | 2026-12-29 (ter, 12h30 jovens retro) | Alerta burla · IA (pedido do David) | – | «Modo burla» 2: falso suporte técnico, «Olá, sou o pai» (código), deepfake em videochamada (Tiago, jogo retro, 31 s) |
 | 2026-12-29 (ter, 19h00 adultos telemóvel) | Alerta burla · IA | – | Falso número de apoio ao cliente achado na internet pede app e código (Ana, telemóvel, 24 s) |
