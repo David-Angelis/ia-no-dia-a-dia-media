@@ -1,0 +1,87 @@
+{
+ "serie": "História da IA",
+ "numero": 3,
+ "titulo": "Teaser do Ep. 3 (futuro)",
+ "header": "HISTÓRIA DA IA · EP. 3",
+ "cenario": "futuro",
+ "vertical": true,
+ "music": 3,
+ "velocidade": 1.16,
+ "falas": [
+  {
+   "quem": "tabi",
+   "esq": "tiago",
+   "dir": "tabi",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "ANTES DA INTERNET",
+    "titulo": "1966",
+    "sub": "uma máquina que «ouvia»",
+    "holo": "eliza"
+   },
+   "texto": "O primeiro chatbot da história é de 1966. E algumas pessoas confiavam-lhe segredos."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Segredos? A um programa?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "grafico",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "ELIZA",
+    "sub": "MIT · Joseph Weizenbaum",
+    "holo": "computador"
+   },
+   "texto": "Chamava-se ELIZA, e foi criada no MIT por Joseph Weizenbaum."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "terminal",
+    "topo": "COMO FUNCIONAVA",
+    "chave": [
+     "triste"
+    ]
+   },
+   "terminal": [
+    [
+     "pessoa",
+     "Ando muito triste."
+    ],
+    [
+     "eliza",
+     "LAMENTO SABER QUE ANDAS TRISTE."
+    ]
+   ],
+   "texto": "Não percebia nada do que lia. Só procurava palavras-chave e devolvia-te as tuas próprias frases."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "alerta",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "O efeito ELIZA",
+    "sub": "parecer humano não é compreender",
+    "holo": "mascara"
+   },
+   "texto": "Mesmo assim, muita gente acreditou que ela compreendia. Uma lição que continua atual."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "EPISÓDIO 3 · JÁ NO YOUTUBE",
+    "titulo": "ELIZA",
+    "sub": "História da IA · @ia.no.dia.a.dia",
+    "holo": "eliza"
+   },
+   "texto": "O episódio completo já está no nosso canal de YouTube."
+  }
+ ],
+ "description": "\n\nCapítulos:\n\n\n"
+}

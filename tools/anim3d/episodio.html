@@ -21,6 +21,9 @@ canvas{position:absolute;inset:0}
 .fut #bal.dir{border-color:#D7FF3A;box-shadow:0 0 34px rgba(215,255,58,.3)}.fut #bal b{display:none}
 .fut #bal::before{content:attr(data-nome);position:absolute;top:-22px;left:36px;background:#5CE1FF;color:#0A1238;font-weight:800;font-size:24px;line-height:40px;padding:0 20px;border-radius:999px}
 .fut #bal.dir::before{left:auto;right:36px;background:#D7FF3A}
+.vert,html:has(.vert){width:1080px!important;height:1920px!important}
+.vert #hdr{top:84px;left:50%;transform:translateX(-50%);font-size:34px}.vert #bar{display:none}
+.vert #bal{left:70px!important;width:940px!important;bottom:300px;font-size:46px;line-height:58px}
 </style></head><body>
 <div id="hdr"></div><div id="bar"><i></i></div><div id="rot"></div><div id="bal"><span></span><b></b></div>
 <script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
@@ -28,7 +31,8 @@ canvas{position:absolute;inset:0}
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from './RoundedBoxGeometry.js';
 const TL = await (await fetch('tl.json')).json();
-const W = 1920, H = 1080, D = '#10204F', LIMA = '#D7FF3A', AZUL = '#2F5BFF';
+const VERT = !!TL.vertical; if (VERT) document.body.classList.add('vert');
+const W = VERT ? 1080 : 1920, H = VERT ? 1920 : 1080, D = '#10204F', LIMA = '#D7FF3A', AZUL = '#2F5BFF';
 const $ = id => document.getElementById(id);
 $('hdr').textContent = TL.header;
 const FUT = TL.cenario === 'futuro'; if (FUT) document.body.classList.add('fut');
@@ -237,7 +241,7 @@ const P = {}; for (const n of TL.elenco) { P[n] = n === 'tabi' ? tabi() : humano
 const cl = x => Math.max(0, Math.min(1, x)), ease = x => 1 - Math.pow(1 - cl(x), 3), lerp = (a, b, k) => a + (b - a) * k;
 const easeIO = x => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2 };
 const S = TL.segs, bal = $('bal'), balt = bal.querySelector('span');
-const XL = { esq: -3.55, dir: 3.55 }, ZP = 1.0;
+const XL = VERT ? { esq: -1.5, dir: 1.5 } : { esq: -3.55, dir: 3.55 }, ZP = VERT ? 2.2 : 1.0;
 function segEm(t) { let s = S[0]; for (const g of S) if (t >= g.t0 - .3) s = g; return s }
 function falaAtiva(t) { for (const g of S) if (g.quem && t >= g.t0 - .12 && t <= g.t1 + .2) return g; return null }
 const cacheImg = new Map(); let painelAtual = -1;

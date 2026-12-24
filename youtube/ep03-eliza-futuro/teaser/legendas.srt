@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:06,397
+O primeiro chatbot da história é de 1966. E algumas pessoas confiavam-lhe segredos.
+
+2
+00:00:06,747 --> 00:00:08,844
+Segredos? A um programa?
+
+3
+00:00:09,194 --> 00:00:14,600
+Chamava-se ELIZA, e foi criada no MIT por Joseph Weizenbaum.
+
+4
+00:00:14,950 --> 00:00:20,281
+Não percebia nada do que lia. Só procurava palavras-chave e devolvia-te as tuas próprias frases.
+
+5
+00:00:20,631 --> 00:00:25,324
+Mesmo assim, muita gente acreditou que ela compreendia. Uma lição que continua atual.
+
+6
+00:00:25,674 --> 00:00:27,951
+O episódio completo já está no nosso canal de YouTube.
+
