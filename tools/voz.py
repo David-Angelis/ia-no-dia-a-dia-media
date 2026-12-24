@@ -48,6 +48,7 @@ PRONUNCIA = {
     "Babbage": "Bábaje",
     "Dartmouth": "Dártmâth",
     "ChatGPT": "Tchat G P T",
+    "OpenAI": "Ópen Ei Ai",
     "Deep Blue": "Dip Blu",
     "AlphaGo": "Álfa Gô",
     "ImageNet": "Ímage Nét",

@@ -37,9 +37,10 @@ const W = VERT ? 1080 : 1920, H = VERT ? 1920 : 1080, D = '#10204F', LIMA = '#D7
 const $ = id => document.getElementById(id);
 $('hdr').textContent = TL.header;
 const FUT = TL.cenario === 'futuro'; if (FUT) document.body.classList.add('fut');
+const PROVA = TL.cenario === 'prova';   // serie «IA à prova»: mesmo estudio, paredes azul-noite
 
 const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-r.setSize(W, H); r.setPixelRatio(1); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.setSize(W, H); r.setPixelRatio(Math.min(1, devicePixelRatio)); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
 r.outputColorSpace = THREE.SRGBColorSpace;
 document.body.prepend(r.domElement);
 const sc = new THREE.Scene(); sc.background = new THREE.Color('#9DB0F0');
@@ -78,8 +79,8 @@ const madeira = tex(512, 512, (g, w, h) => {
 });
 madeira.wrapS = madeira.wrapT = THREE.RepeatWrapping; madeira.repeat.set(4, 3);
 const chao = new THREE.Mesh(new THREE.PlaneGeometry(30, 16), T('#FFFFFF', { map: madeira })); chao.rotation.x = -Math.PI / 2; chao.position.z = 3; chao.receiveShadow = true; sc.add(chao);
-const parede = new THREE.Mesh(new THREE.PlaneGeometry(30, 12), T('#8EA3EC')); parede.position.set(0, 6, -3); parede.receiveShadow = true; sc.add(parede);
-mk(rbox(30, .9, .12, .04), '#6F86DA', sc, [0, .45, -2.94], { linha: false });            // lambrim
+const parede = new THREE.Mesh(new THREE.PlaneGeometry(30, 12), T(PROVA ? '#3F55B8' : '#8EA3EC')); parede.position.set(0, 6, -3); parede.receiveShadow = true; sc.add(parede);
+mk(rbox(30, .9, .12, .04), PROVA ? '#2C3E94' : '#6F86DA', sc, [0, .45, -2.94], { linha: false });            // lambrim
 mk(rbox(30, .1, .16, .04), '#F3F0E8', sc, [0, .92, -2.92], { linha: false });
 const tapete = new THREE.Mesh(new THREE.CircleGeometry(4.2, 64), T('#D7FF3A')); tapete.rotation.x = -Math.PI / 2; tapete.scale.set(1.5, .55, 1); tapete.position.set(0, .012, 1.2); tapete.receiveShadow = true; sc.add(tapete);
 const tap2 = new THREE.Mesh(new THREE.RingGeometry(3.6, 3.9, 64), T('#B8E000')); tap2.rotation.x = -Math.PI / 2; tap2.scale.set(1.5, .55, 1); tap2.position.set(0, .015, 1.2); sc.add(tap2);
@@ -176,6 +177,12 @@ function humano(nome) {
   else if (nome === 'tiago') { mk(rbox(.5, .16, .06, .05), LIMA, torso, [0, .62, .36], { linha: .015 }); mk(new THREE.TorusGeometry(.3, .07, 10, 24, Math.PI), corpo, torso, [0, 1.0, -.05], { rot: [-.3, 0, 0], linha: .02 }) }
   if (nome === 'ana') mk(rbox(.34, .5, .06, .05), '#FFFFFF', torso, [0, .78, .35], { linha: .015 });
   if (nome === 'rosa') for (const y of [.8, .5]) mk(esfera(.05, 10), '#FFFFFF', torso, [0, y, .37], { linha: false });
+  let mochila = null;
+  if (nome === 'tiago') {
+    mochila = new THREE.Group(); torso.add(mochila); mochila.visible = false;
+    mk(rbox(.95, 1.05, .42, .16), LIMA, mochila, [0, .62, -.55], { linha: .03 });
+    for (const sx of [-1, 1]) mk(caps(.055, .62), '#B8E000', mochila, [sx * .3, .68, .37], { rot: [-.12, 0, 0], linha: .015 });
+  }
   const arms = bracos(torso, corpo, pele, 1.02, .55);
   const head = new THREE.Group(); head.position.y = 1.15; torso.add(head);
   const R = .62;
@@ -200,7 +207,7 @@ function humano(nome) {
     mk(esfera(.28), cm, face, [0, .62, -.35], { linha: .03 });
     for (const sx of [-1, 1]) mk(new THREE.TorusGeometry(.13, .025, 8, 24), D, face, [sx * .21, .06, R * .93], { linha: false });
   }
-  return { nome, root, torso, head, face, arms, legs, tronco, olhos, bc, alt: 2.95, ecra() { } };
+  return { nome, root, torso, head, face, arms, legs, tronco, olhos, bc, mochila, alt: 2.95, ecra() { } };
 }
 function tabi() {
   const root = new THREE.Group(); sc.add(root);
@@ -245,7 +252,7 @@ const S = TL.segs, bal = $('bal'), balt = bal.querySelector('span');
 const XL = VERT ? { esq: -1.5, dir: 1.5 } : { esq: -3.55, dir: 3.55 }, ZP = VERT ? 2.2 : 1.0;
 function segEm(t) { let s = S[0]; for (const g of S) if (t >= g.t0 - .3) s = g; return s }
 function falaAtiva(t) { for (const g of S) if (g.quem && t >= g.t0 - .12 && t <= g.t1 + .2) return g; return null }
-const cacheImg = new Map(); let painelAtual = -1;
+const cacheImg = new Map(); let painelAtual = -2;
 async function painel(id) {
   if (FUT) return;
   if (id === painelAtual) return; painelAtual = id;
@@ -267,16 +274,23 @@ function alvoCabeca(n, lado, t) {
 function alvoCam(t) {
   if (FUT) return CEN.plano(t);
   const g = segEm(t), fa = falaAtiva(t);
+  if (g && g.plano === 'geral') return [0, 2.95, 11.8, 0, 2.5, -1];
+  if (g && g.plano === 'perto') { const sx = g.lado === 'esq' ? -1 : 1; return [sx * 1.7, 2.75, 7.4, sx * 2.55, 2.3, 0] }
+  if (g && g.plano === 'ecra') return g.quem ? [0, EY - .3, 5.5, 0, EY - .58, EZ] : [0, EY, 3.7, 0, EY, EZ];
   if (g && !g.quem) return [0, EY + .1, 4.2, 0, EY, EZ];
   if (fa && fa.quem) { const sx = fa.lado === 'esq' ? -1 : 1; return [sx * .4, 2.85, 11.0, sx * .3, 2.5, -1] }
   return [0, 2.95, 11.8, 0, 2.5, -1];
 }
 window.setT = async t => {
   const g = segEm(t), fa = falaAtiva(t);
-  await painel(TL.pan[Math.min(TL.pan.length - 1, Math.floor(t * TL.pfps))]);
+  await painel(MINI && PROVA ? -1 : TL.pan[Math.min(TL.pan.length - 1, Math.floor(t * TL.pfps))]);
   // troca de painel: clarao branco rapido
   let ultimaTroca = -99; for (const q of TL.trocas) if (q <= t) ultimaTroca = q;
   if (FUT) CEN.update(t); else flash.material.opacity = t - ultimaTroca < .35 ? (1 - (t - ultimaTroca) / .35) * .8 : 0;
+  if (!FUT) {                                                   // clima «tenso»: luz baixa e vinheta
+    let c = 0; for (const s of S) if (s.clima === 'tenso') c = Math.max(c, Math.min(cl((t - s.t0 + .6) / .9), 1 - cl((t - s.t1 - .4) / .6)));
+    $('clima').style.opacity = c; hemi.intensity = 1.6 - .75 * c; sun.intensity = 2.4 - 1.3 * c;
+  }
   const olharEcra = t - ultimaTroca < 1.3 && ultimaTroca > 0;
   // personagens
   for (const n in P) {
@@ -309,6 +323,7 @@ window.setT = async t => {
     p.bc.set(b);
     if (p.ant) { p.ant.rotation.z = Math.sin(t * 5 + fase) * (fala ? .22 : .08); p.ant.rotation.x = Math.sin(t * 3.7) * .08 }
     if (n === 'tabi') p.ecra(g.ecra);
+    if (p.mochila) p.mochila.visible = !!g.mochila;
     // pernas (a andar so na entrada/saida)
     const anda = saltar || (kout > 0 && kout < 1); p.legs[0].rotation.x = anda ? Math.sin(t * 18) * .7 : 0; p.legs[1].rotation.x = -p.legs[0].rotation.x;
     // bracos: o do lado do ecra e o "interior" (lado -1 para quem esta a direita)
@@ -348,7 +363,7 @@ function mini(t) {
   if (!FUT) flash.material.opacity = 0;
   const ti = P.tiago, tb = P.tabi;
   if (FUT) CEN.update(t, true);
-  if (ti) { ti.root.position.set(FUT ? 1.15 : .7, 0, 1.6); ti.root.rotation.y = .25; ti.head.rotation.set(.05, .25, -.08); ti.bc.set(.75); for (const o of ti.olhos) o.scale.y = 1;
+  if (ti) { ti.root.position.set(FUT ? 1.15 : PROVA ? 1.0 : .7, 0, 1.6); ti.root.rotation.y = .25; ti.head.rotation.set(.05, .25, -.08); ti.bc.set(.75); for (const o of ti.olhos) o.scale.y = 1;
     ti.arms[0].rotation.set(-2.5, 0, -.3); ti.arms[1].rotation.set(-2.5, 0, .3); ti.torso.scale.set(1, 1, 1) }
   if (tb) { tb.root.position.set(FUT ? 3.6 : 3.3, FUT ? .15 : 0, 1.3); tb.root.rotation.y = -.3; tb.head.rotation.set(0, -.2, .08); tb.bc.set(0); for (const o of tb.olhos) o.scale.y = 1; tb.ecra('check');
     tb.arms[1].rotation.set(-.3, 0, 2.3); tb.arms[0].rotation.set(-.4, 0, -.3); tb.torso.scale.set(1, 1, 1) }

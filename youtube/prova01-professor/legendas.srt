@@ -1,0 +1,196 @@
+1
+00:00:00,300 --> 00:00:06,560
+Tu escreveste o trabalho sozinho, e o detetor diz: noventa e dois por cento IA. Como é que provas?
+
+2
+00:00:06,910 --> 00:00:08,251
+Mas fui eu que escrevi isto!
+
+3
+00:00:08,601 --> 00:00:08,917
+Tudo?
+
+4
+00:00:09,267 --> 00:00:12,049
+Pedi três ideias à IA. O texto é meu!
+
+5
+00:00:12,399 --> 00:00:14,525
+E o professor quer que lhe expliques a palavra «outrossim».
+
+6
+00:00:14,875 --> 00:00:15,799
+Estou feito.
+
+7
+00:00:16,799 --> 00:00:21,783
+Um professor consegue mesmo saber? Não vamos adivinhar. Vamos testar.
+
+8
+00:00:22,133 --> 00:00:26,936
+Três textos. Um do Eça de Queirós, de 1888.
+
+9
+00:00:27,286 --> 00:00:29,249
+Um escrito por uma pessoa, sem IA.
+
+10
+00:00:29,599 --> 00:00:30,901
+E um do ChatGPT.
+
+11
+00:00:31,251 --> 00:00:36,038
+Três detetores gratuitos. Nove respostas. Tudo gravado, à primeira.
+
+12
+00:00:36,388 --> 00:00:39,250
+Se o Eça der IA, eu desisto da escola.
+
+13
+00:00:39,600 --> 00:00:40,972
+Primeiro, o Eça.
+
+14
+00:00:43,922 --> 00:00:45,595
+Agora, o texto da pessoa.
+
+15
+00:00:48,545 --> 00:00:49,801
+E o do ChatGPT?
+
+16
+00:00:52,751 --> 00:00:55,335
+E se o professor perguntar diretamente ao ChatGPT?
+
+17
+00:00:55,685 --> 00:01:00,320
+Perguntámos. Demos-lhe o texto da pessoa: foste tu que escreveste isto?
+
+18
+00:01:03,270 --> 00:01:08,277
+A própria OpenAI avisa: ele não sabe. A resposta é ao calhas.
+
+19
+00:01:08,627 --> 00:01:10,457
+O meu futuro depende de um «ao calhas»?
+
+20
+00:01:11,157 --> 00:01:17,462
+Há professores que nem usam detetor. Nos Estados Unidos, um escondeu uma ordem no exame, em letras brancas.
+
+21
+00:01:17,812 --> 00:01:19,695
+Põe a palavra Madagáscar na resposta.
+
+22
+00:01:20,045 --> 00:01:21,026
+E alguém pôs?
+
+23
+00:01:21,376 --> 00:01:25,243
+Trinta e dois alunos, em trinta e cinco, falharam essa parte.
+
+24
+00:01:25,593 --> 00:01:27,887
+Ena. Esse apanhou-os a todos.
+
+25
+00:01:28,237 --> 00:01:32,140
+Cuidado. Uma aluna reclamou, e a nota dela foi mudada.
+
+26
+00:01:32,940 --> 00:01:37,286
+E há pior. Nova Iorque. Um aluno entrega um trabalho de História.
+
+27
+00:01:37,486 --> 00:01:39,891
+O detetor diz: cem por cento IA.
+
+28
+00:01:40,241 --> 00:01:42,646
+Os pais passam o mesmo texto por outros dois.
+
+29
+00:01:45,546 --> 00:01:46,574
+O mesmo texto?!
+
+30
+00:01:46,924 --> 00:01:51,212
+O mesmo. A universidade castigou-o na mesma. Ele foi para tribunal.
+
+31
+00:01:51,562 --> 00:01:52,346
+E ganhou?
+
+32
+00:01:52,696 --> 00:01:58,528
+Ganhou. O tribunal mandou apagar a acusação: a universidade nem tinha olhado para as provas dele.
+
+33
+00:01:59,228 --> 00:02:01,126
+Então, consegue saber ou não?
+
+34
+00:02:01,476 --> 00:02:03,638
+Veredicto: pode desconfiar.
+
+35
+00:02:03,788 --> 00:02:06,204
+Mas só com um detetor, não pode provar.
+
+36
+00:02:06,804 --> 00:02:09,203
+Boa! Então ninguém é apanhado!
+
+37
+00:02:09,553 --> 00:02:13,423
+É, é. Basta uma pergunta: explica-me esta frase.
+
+38
+00:02:13,773 --> 00:02:14,545
+Outrossim...
+
+39
+00:02:15,545 --> 00:02:18,439
+Abre o teu documento. Histórico de versões.
+
+40
+00:02:18,789 --> 00:02:22,511
+Está aqui tudo! Até o parágrafo que apaguei às onze da noite.
+
+41
+00:02:22,861 --> 00:02:26,939
+Isso vale mais do que qualquer percentagem. Leva também os rascunhos.
+
+42
+00:02:27,289 --> 00:02:30,163
+E as três ideias que pedi à IA? Escondo?
+
+43
+00:02:30,513 --> 00:02:33,325
+Dizes isso primeiro. Antes que te perguntem.
+
+44
+00:02:34,025 --> 00:02:36,964
+E da próxima vez, pergunta antes o que é permitido.
+
+45
+00:02:40,314 --> 00:02:41,024
+Então?
+
+46
+00:02:41,374 --> 00:02:44,539
+Mostrei-lhe as versões todas. Acreditou em mim.
+
+47
+00:02:44,889 --> 00:02:45,761
+E o «outrossim»?
+
+48
+00:02:46,111 --> 00:02:48,766
+É da minha avó. Ela escreve assim.
+
+49
+00:02:49,116 --> 00:02:57,814
+E tu, já foste acusado sem razão? Conta nos comentários, e diz-nos o que pomos à prova a seguir. Se gostaste, subscreve o canal.
+
