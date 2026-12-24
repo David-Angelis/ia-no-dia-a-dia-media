@@ -10,6 +10,7 @@ para quem fala ou para o ecra, camara que se aproxima de quem fala e entra no ec
 Uso: python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]
 Escreve episodio.mp4, legendas.srt, miniatura.png (3D) e a descricao com «Capítulos:» no JSON.
 "cenario": "futuro" no JSON troca o estudio por uma estacao orbital com hologramas 3D (tools/anim3d/futuro.js; campos "holo" e "chave" nos paineis).
+Por fala, no cenario «futuro»: "plano" (perto, geral, holo, ecra), "clima": "confissao" (luz baixa); em qualquer cenario: "pausa" (s de silencio depois), "gesto".
 "vertical": true (so com o cenario «futuro») gera em 9:16, para teasers; sem miniatura.
 stills: uma imagem por fala em /tmp/ep3d_stills/ (+ miniatura), para rever antes do render (~25 min por episodio de 3,5 min).
 Requer Node + Playwright (Chromium) e three.js (`cd tools/anim3d && npm install`, automatico).
@@ -57,7 +58,8 @@ def linha_temporal(spec):
         texto = voz.legenda(fl.get("texto", ""))
         falas.append(dict(estado, quem=fl.get("quem"), texto=texto, ini=t, dur=dur, audio=a, term=list(term),
                           rotulo=fl.get("rotulo"), novo=novo, gesto=fl.get("gesto") or (gesto(fl["quem"], texto, novo) if fl.get("quem") else None)))
-        t += dur + (0.35 if fl.get("quem") else 0.1)
+        falas[-1].update(clima=fl.get("clima"), plano=fl.get("plano"))
+        t += dur + fl.get("pausa", 0.35 if fl.get("quem") else 0.1)
     return falas, t + 1.2, caps, trocas
 
 
@@ -105,7 +107,7 @@ def main(path, modo="render"):
                      "rotulo": fl["rotulo"], "esq": fl["esq"], "dir": fl["dir"]})
         if futuro:
             t0p = next(f_["ini"] for f_ in falas if f_["painel"] is fl["painel"])
-            segs[-1].update(painel=fl["painel"], painelT0=t0p, term=fl["term"], novo=fl["novo"])
+            segs[-1].update(painel=fl["painel"], painelT0=t0p, term=fl["term"], novo=fl["novo"], clima=fl["clima"], plano=fl["plano"])
     pres = []
     for lado in ("esq", "dir"):
         cur = None

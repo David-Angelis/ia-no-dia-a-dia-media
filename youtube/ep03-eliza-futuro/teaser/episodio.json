@@ -10,68 +10,82 @@
  "falas": [
   {
    "quem": "tabi",
+   "texto": "Nos anos sessenta, uma secretária pediu ao chefe para sair da sala. Queria ficar sozinha com um programa.",
    "esq": "tiago",
    "dir": "tabi",
    "ecra": "onda",
    "painel": {
-    "tipo": "titulo",
-    "kicker": "ANTES DA INTERNET",
-    "titulo": "1966",
-    "sub": "uma máquina que «ouvia»",
-    "holo": "eliza"
-   },
-   "texto": "O primeiro chatbot da história é de 1966. E algumas pessoas confiavam-lhe segredos."
+    "tipo": "texto",
+    "titulo": "A secretária",
+    "sub": "MIT, anos 60",
+    "holo": "sala",
+    "sai": 2.2
+   }
   },
   {
    "quem": "tiago",
-   "texto": "Segredos? A um programa?"
+   "texto": "Que disparate. Comigo, isso nunca acontecia."
   },
   {
-   "quem": "tabi",
-   "ecra": "grafico",
-   "painel": {
-    "tipo": "texto",
-    "titulo": "ELIZA",
-    "sub": "MIT · Joseph Weizenbaum",
-    "holo": "computador"
-   },
-   "texto": "Chamava-se ELIZA, e foi criada no MIT por Joseph Weizenbaum."
-  },
-  {
-   "quem": "tabi",
-   "ecra": "onda",
-   "painel": {
-    "tipo": "terminal",
-    "topo": "COMO FUNCIONAVA",
-    "chave": [
-     "triste"
-    ]
-   },
+   "quem": "tiago",
+   "texto": "Olá. Só ando um bocado cansado.",
    "terminal": [
     [
      "pessoa",
-     "Ando muito triste."
-    ],
-    [
-     "eliza",
-     "LAMENTO SABER QUE ANDAS TRISTE."
+     "Olá. Só ando um bocado cansado."
     ]
    ],
-   "texto": "Não percebia nada do que lia. Só procurava palavras-chave e devolvia-te as tuas próprias frases."
-  },
-  {
-   "quem": "tabi",
-   "ecra": "alerta",
    "painel": {
-    "tipo": "texto",
-    "titulo": "O efeito ELIZA",
-    "sub": "parecer humano não é compreender",
-    "holo": "mascara"
+    "tipo": "terminal",
+    "topo": "SESSÃO COM ELIZA"
    },
-   "texto": "Mesmo assim, muita gente acreditou que ela compreendia. Uma lição que continua atual."
+   "rotulo": "Reconstituição em português"
+  },
+  {
+   "quem": null,
+   "dur": 2.4,
+   "terminal": [
+    [
+     "eliza",
+     "HÁ QUANTO TEMPO ANDAS CANSADO?"
+    ]
+   ],
+   "rotulo": "Reconstituição em português"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Desde que a minha mãe me liga todos os dias.",
+   "terminal": [
+    [
+     "pessoa",
+     "Desde que a minha mãe me liga todos os dias."
+    ]
+   ],
+   "clima": "confissao",
+   "gesto": "confessa"
+  },
+  {
+   "quem": null,
+   "dur": 2.4,
+   "terminal": [
+    [
+     "eliza",
+     "FALA-ME MAIS DA TUA FAMÍLIA."
+    ]
+   ],
+   "clima": "confissao"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Bem, é que... Tabi, podes sair um bocadinho?",
+   "clima": "confissao",
+   "plano": "perto",
+   "gesto": "confessa",
+   "pausa": 0.8
   },
   {
    "quem": "tabi",
+   "texto": "ELIZA, o primeiro chatbot da história. O episódio completo já está no nosso canal de YouTube.",
    "ecra": "check",
    "painel": {
     "tipo": "titulo",
@@ -79,8 +93,7 @@
     "titulo": "ELIZA",
     "sub": "História da IA · @ia.no.dia.a.dia",
     "holo": "eliza"
-   },
-   "texto": "O episódio completo já está no nosso canal de YouTube."
+   }
   }
  ],
  "description": "\n\nCapítulos:\n\n\n"

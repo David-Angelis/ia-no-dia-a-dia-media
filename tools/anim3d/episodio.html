@@ -22,10 +22,11 @@ canvas{position:absolute;inset:0}
 .fut #bal::before{content:attr(data-nome);position:absolute;top:-22px;left:36px;background:#5CE1FF;color:#0A1238;font-weight:800;font-size:24px;line-height:40px;padding:0 20px;border-radius:999px}
 .fut #bal.dir::before{left:auto;right:36px;background:#D7FF3A}
 .vert,html:has(.vert){width:1080px!important;height:1920px!important}
-.vert #hdr{top:84px;left:50%;transform:translateX(-50%);font-size:34px}.vert #bar{display:none}
+.vert #hdr{top:84px;left:50%;transform:translateX(-50%);font-size:34px}.vert #bar{display:none}.vert #rot{top:1650px}
 .vert #bal{left:70px!important;width:940px!important;bottom:300px;font-size:46px;line-height:58px}
+#clima{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 78% 84% at 50% 50%,rgba(5,6,30,.05) 30%,rgba(5,6,30,.72))}
 </style></head><body>
-<div id="hdr"></div><div id="bar"><i></i></div><div id="rot"></div><div id="bal"><span></span><b></b></div>
+<div id="clima"></div><div id="hdr"></div><div id="bar"><i></i></div><div id="rot"></div><div id="bal"><span></span><b></b></div>
 <script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
@@ -256,6 +257,7 @@ async function painel(id) {
 
 function trocaAntes(t) { let u = -99; for (const q of TL.trocas) if (q <= t) u = q; return u }
 function alvoCabeca(n, lado, t) {
+  if (FUT) { const g = segEm(t); if (!g.quem || (g.quem === n && g.term.some(x => x[2] >= g.t0 && x[2] <= g.t1))) return [-lado * .6, -.12] }   // a olhar para o que se escreve
   const fa = falaAtiva(t), u = trocaAntes(t), fase = n.length * 1.7;
   if (t - u < 1.3 && u > 0) return [-lado * .55, -.18];
   if (fa && fa.quem && fa.quem !== n) return [-lado * .35, Math.sin(t * 1.3 + fase) * .03];
@@ -319,6 +321,7 @@ window.setT = async t => {
     else if (gesto === 'explica') { A.rotation.set(-1.1 + w * .3, 0, si * -.5); B.rotation.set(-.5 + w2 * .35, 0, si * .3) }
     else if (gesto === 'pergunta') { A.rotation.set(-2.2, 0, si * -.9); B.rotation.set(0, 0, si * .25); p.head.rotation.z += si * -.12 }
     else if (gesto === 'espanto') { const k = Math.abs(w); A.rotation.set(-2.6 + k * .2, 0, si * -.35); B.rotation.set(-2.6 + k * .2, 0, si * .35) }
+    else if (gesto === 'confessa') { A.rotation.set(-1.0 + w2 * .08, 0, si * -.55); B.rotation.set(-1.0 - w2 * .08, 0, si * -.55); p.head.rotation.x += .16; p.head.rotation.z += .08 }
     else if (gesto === 'fala') { A.rotation.set(-1.0 + w * .35, 0, si * -.35) }
   }
   // camara: media dos alvos do ultimo segundo (deterministico, permite render em paralelo)
