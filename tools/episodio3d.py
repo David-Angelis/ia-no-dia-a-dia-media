@@ -9,6 +9,7 @@ para quem fala ou para o ecra, camara que se aproxima de quem fala e entra no ec
 
 Uso: python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]
 Escreve episodio.mp4, legendas.srt, miniatura.png (3D) e a descricao com «Capítulos:» no JSON.
+"cenario": "futuro" no JSON troca o estudio por uma estacao orbital com hologramas 3D (tools/anim3d/futuro.js; campos "holo" e "chave" nos paineis).
 stills: uma imagem por fala em /tmp/ep3d_stills/ (+ miniatura), para rever antes do render (~25 min por episodio de 3,5 min).
 Requer Node + Playwright (Chromium) e three.js (`cd tools/anim3d && npm install`, automatico).
 """
@@ -22,7 +23,7 @@ from anim3d import preparar_node, servidor, DIR3D
 FPS, PFPS = 30, 15
 AQUI = os.path.dirname(os.path.abspath(__file__))
 WORK = "/tmp/ep3d_work"
-PROCESSOS = 2
+PROCESSOS = 4 if (os.cpu_count() or 2) >= 4 else 2
 
 
 def gesto(quem, texto, painel_novo):
@@ -69,6 +70,10 @@ def main(path, modo="render"):
                      (os.path.join(DIR3D, "node_modules", "three", "examples", "jsm", "geometries", "RoundedBoxGeometry.js"), "RoundedBoxGeometry.js"),
                      (os.path.join(AQUI, "fonts", "Sora-800.ttf"), "Sora-800.ttf"), (os.path.join(AQUI, "fonts", "Sora-600.ttf"), "Sora-600.ttf")]:
         shutil.copy(src, f"{web}/{dst}")
+    futuro = spec.get("cenario") == "futuro"
+    if futuro:
+        shutil.copy(os.path.join(DIR3D, "futuro.js"), web)
+        for n in ("DejaVuSansMono", "DejaVuSansMono-Bold"): shutil.copy(os.path.join(AQUI, "fonts", n + ".ttf"), web)
 
     # painel: desenhado por episodio_anim a 15 imagens/s, imagens repetidas guardadas uma vez
     def fala_em(tt):
@@ -80,7 +85,7 @@ def main(path, modo="render"):
     ids, pan = {}, []
     for k in range(int(total * PFPS) + 1):
         tt = k / PFPS; fl = fala_em(tt)
-        if not fl["painel"]: pan.append(-1); continue
+        if futuro or not fl["painel"]: pan.append(-1); continue
         ini_p = next(f_["ini"] for f_ in falas if f_["painel"] is fl["painel"])
         im = Image.new("RGBA", (EA.W, EA.H), (0, 0, 0, 0))
         EA.painel(im, fl["painel"], max(0.0, tt - ini_p), tt, fl["term"])
@@ -96,6 +101,9 @@ def main(path, modo="render"):
         segs.append({"quem": fl["quem"], "t0": fl["ini"], "t1": fl["ini"] + fl["dur"], "texto": fl["texto"], "lado": lado,
                      "env": A.envelope(fl["audio"]).tolist() if fl["quem"] else [], "ecra": fl["ecra"], "gesto": fl["gesto"],
                      "rotulo": fl["rotulo"], "esq": fl["esq"], "dir": fl["dir"]})
+        if futuro:
+            t0p = next(f_["ini"] for f_ in falas if f_["painel"] is fl["painel"])
+            segs[-1].update(painel=fl["painel"], painelT0=t0p, term=fl["term"], novo=fl["novo"])
     pres = []
     for lado in ("esq", "dir"):
         cur = None
@@ -106,7 +114,7 @@ def main(path, modo="render"):
                 if cur: pres.append(cur)
         if cur: cur["t1"] = total + 5
     tl = {"dur": total, "header": spec["header"], "segs": segs, "presencas": pres, "elenco": sorted({p["nome"] for p in pres}),
-          "pan": pan, "pfps": PFPS, "trocas": trocas[1:]}
+          "pan": pan, "pfps": PFPS, "trocas": trocas[1:], "cenario": spec.get("cenario")}
     json.dump(tl, open(f"{web}/tl.json", "w"), ensure_ascii=False)
     print(f"painel: {len(ids)} imagens unicas; duracao {total:.1f} s")
 
@@ -157,14 +165,20 @@ def main(path, modo="render"):
             for c in range(len(txt)):
                 if txt[c] == " ": continue
                 i = int((ini + (fim - ini) * c / max(1, len(txt))) * 44100); pista[i:i + 260] += clique
+    if futuro:                                      # estacao orbital: zumbido baixo e um toque ascendente em cada holograma novo
+        tz = np.arange(len(pista)) / 44100
+        pista += (0.006 * np.sin(2 * np.pi * 55 * tz) + 0.004 * np.sin(2 * np.pi * 82.5 * tz) * (1 + 0.5 * np.sin(2 * np.pi * 0.13 * tz))).astype(np.float32)
+        tb = np.arange(int(0.5 * 44100)) / 44100; fr = 320 + 900 * (tb / 0.5) ** 1.6
+        toque = (np.sin(2 * np.pi * np.cumsum(fr) / 44100) * np.sin(np.pi * tb / 0.5) ** 2 * 0.07).astype(np.float32)
+        for tr in trocas[1:]: i = int((tr - 0.35) * 44100); pista[i:i + len(toque)] += toque
     with wave.open(f"{WORK}/voz.wav", "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(44100)
         w.writeframes((np.clip(pista, -1, 1) * 32767).astype(np.int16).tobytes())
     music.make(total, f"{WORK}/m.wav", spec.get("music", 0))
-    saida = os.path.join(pasta, "episodio.mp4")
+    saida = os.path.join(pasta, "episodio.mp4")   # «futuro»: debito limitado, o GitHub recusa ficheiros acima de 100 MB
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{out}/%05d.jpg", "-i", f"{WORK}/voz.wav", "-i", f"{WORK}/m.wav",
                     "-filter_complex", "[2:a]volume=0.08[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-tune", "animation", "-pix_fmt", "yuv420p",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", *(["-preset", "medium", "-crf", "22", "-maxrate", "3000k", "-bufsize", "9000k"] if futuro else ["-preset", "veryfast", "-crf", "19"]), "-tune", "animation", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{total:.2f}", saida + ".tmp.mp4"], check=True)
     os.replace(saida + ".tmp.mp4", saida)
     print(f"episodio.mp4 ({total:.0f}s) em {pasta}"); print("\n".join(linhas))
