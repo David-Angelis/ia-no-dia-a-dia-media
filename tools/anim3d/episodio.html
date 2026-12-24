@@ -14,6 +14,13 @@ canvas{position:absolute;inset:0}
 #bal.dir{background:#D7FF3A}#bal.esq{background:#fff}
 #bal.dir b{right:-78px;border-left:78px solid #10204F}#bal.dir b::after{left:-86px;border-left:66px solid #D7FF3A}
 #bal.esq b{left:-78px;border-right:78px solid #10204F}#bal.esq b::after{right:-86px;border-right:66px solid #fff}
+/* cenario «futuro»: legendas em vidro escuro, sem cauda, com o nome de quem fala */
+.fut #hdr{background:rgba(10,18,56,.72);color:#fff;border:2px solid #5CE1FF}.fut #bar{background:rgba(255,255,255,.25)}.fut #bar i{background:#D7FF3A}
+.fut #rot{background:rgba(10,18,56,.8);color:#D7FF3A;border:3px solid #D7FF3A}
+.fut #bal{left:400px;width:1120px;bottom:40px;padding:24px 40px 22px;border-radius:24px;font-size:40px;line-height:52px;color:#fff;background:rgba(10,18,56,.86);border:3px solid #5CE1FF;box-shadow:0 0 34px rgba(92,225,255,.35)}
+.fut #bal.dir{border-color:#D7FF3A;box-shadow:0 0 34px rgba(215,255,58,.3)}.fut #bal b{display:none}
+.fut #bal::before{content:attr(data-nome);position:absolute;top:-22px;left:36px;background:#5CE1FF;color:#0A1238;font-weight:800;font-size:24px;line-height:40px;padding:0 20px;border-radius:999px}
+.fut #bal.dir::before{left:auto;right:36px;background:#D7FF3A}
 </style></head><body>
 <div id="hdr"></div><div id="bar"><i></i></div><div id="rot"></div><div id="bal"><span></span><b></b></div>
 <script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
@@ -24,6 +31,7 @@ const TL = await (await fetch('tl.json')).json();
 const W = 1920, H = 1080, D = '#10204F', LIMA = '#D7FF3A', AZUL = '#2F5BFF';
 const $ = id => document.getElementById(id);
 $('hdr').textContent = TL.header;
+const FUT = TL.cenario === 'futuro'; if (FUT) document.body.classList.add('fut');
 
 const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 r.setSize(W, H); r.setPixelRatio(1); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -31,7 +39,7 @@ r.outputColorSpace = THREE.SRGBColorSpace;
 document.body.prepend(r.domElement);
 const sc = new THREE.Scene(); sc.background = new THREE.Color('#9DB0F0');
 const cam = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
-sc.add(new THREE.HemisphereLight('#FFFFFF', '#8A7FA8', 1.6));
+const hemi = new THREE.HemisphereLight('#FFFFFF', '#8A7FA8', 1.6); sc.add(hemi);
 const sun = new THREE.DirectionalLight('#FFF6E6', 2.4); sun.position.set(3, 9, 7); sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -9, right: 9, top: 8, bottom: -3 }); sun.shadow.bias = -0.0006; sc.add(sun);
 
@@ -56,6 +64,10 @@ const rbox = (w, h, d, rad) => new RoundedBoxGeometry(w, h, d, 5, rad);
 function tex(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t }
 
 // ---------- estudio ----------
+let ponteiro, ltex, lctx, flash, CEN = null;
+const EW = 5.9, EH = EW * 538 / 928, EY = 3.05, EZ = -2.62;
+if (FUT) CEN = await (await import('./futuro.js')).criar({ sc, TL, tex, r, hemi, sun });
+else {
 const madeira = tex(512, 512, (g, w, h) => {
   for (let i = 0; i < 8; i++) { g.fillStyle = i % 2 ? '#C98F5E' : '#D49A68'; g.fillRect(0, i * 64, w, 64); g.fillStyle = 'rgba(16,32,79,.22)'; g.fillRect(0, i * 64, w, 4); g.fillRect(((i * 173) % 380) + 60, i * 64, 4, 64) }
 });
@@ -68,12 +80,11 @@ const tapete = new THREE.Mesh(new THREE.CircleGeometry(4.2, 64), T('#D7FF3A')); 
 const tap2 = new THREE.Mesh(new THREE.RingGeometry(3.6, 3.9, 64), T('#B8E000')); tap2.rotation.x = -Math.PI / 2; tap2.scale.set(1.5, .55, 1); tap2.position.set(0, .015, 1.2); sc.add(tap2);
 
 // ecra grande na parede (o painel ilustrado do episodio)
-const EW = 5.9, EH = EW * 538 / 928, EY = 3.05, EZ = -2.62;
 mk(rbox(EW + .42, EH + .42, .26, .16), D, sc, [0, EY, EZ - .1], { linha: .05 });
 const lcan = document.createElement('canvas'); lcan.width = 928; lcan.height = 538;
-const lctx = lcan.getContext('2d'); const ltex = new THREE.CanvasTexture(lcan); ltex.colorSpace = THREE.SRGBColorSpace; ltex.anisotropy = 16;
+lctx = lcan.getContext('2d'); ltex = new THREE.CanvasTexture(lcan); ltex.colorSpace = THREE.SRGBColorSpace; ltex.anisotropy = 16;
 const ecra = new THREE.Mesh(new THREE.PlaneGeometry(EW, EH), new THREE.MeshBasicMaterial({ map: ltex, toneMapped: false })); ecra.position.set(0, EY, EZ + .04); sc.add(ecra);
-const flash = new THREE.Mesh(new THREE.PlaneGeometry(EW, EH), new THREE.MeshBasicMaterial({ color: '#FFFFFF', transparent: true, opacity: 0 })); flash.position.set(0, EY, EZ + .05); sc.add(flash);
+flash = new THREE.Mesh(new THREE.PlaneGeometry(EW, EH), new THREE.MeshBasicMaterial({ color: '#FFFFFF', transparent: true, opacity: 0 })); flash.position.set(0, EY, EZ + .05); sc.add(flash);
 for (const sx of [-1, 1]) mk(esfera(.09, 16), LIMA, sc, [sx * (EW / 2 + .05), EY + EH / 2 + .05, EZ + .06], { linha: .02 });
 
 // estante a esquerda
@@ -95,10 +106,12 @@ mk(new THREE.CylinderGeometry(.05, .05, 3, 12), D, sc, [4.6, 1.5, -2.3], { linha
 mk(new THREE.CylinderGeometry(.35, .6, .6, 24, 1, true), '#FFE08A', sc, [4.6, 3.15, -2.3], { linha: .02 });
 mk(new THREE.CylinderGeometry(.4, .4, .06, 24), D, sc, [4.6, .03, -2.3], { linha: false });
 const relogio = mk(new THREE.CylinderGeometry(.42, .42, .1, 32), '#FFFFFF', sc, [-4.3, 4.6, -2.85], { rot: [Math.PI / 2, 0, 0], linha: .04 });
-const ponteiro = mk(rbox(.05, .3, .03, .02), D, sc, [-4.3, 4.6, -2.78], { linha: false });
+ponteiro = mk(rbox(.05, .3, .03, .02), D, sc, [-4.3, 4.6, -2.78], { linha: false });
 // quadro com lampada
 mk(rbox(1.0, 1.25, .08, .05), '#FFFFFF', sc, [4.3, 4.6, -2.9], { linha: .03 });
 mk(esfera(.24), '#FFD34D', sc, [4.3, 4.7, -2.82], { esc: [1, 1.1, .4], linha: .02 });
+
+}
 
 // ---------- icones do ecra da barriga do Tabi ----------
 const ECRAS = {};
@@ -113,7 +126,7 @@ for (const e of ['grafico', 'onda', 'telefone', 'check', 'alerta']) ECRAS[e] = t
 
 // ---------- personagens (desenho animado) ----------
 const PELE = { tiago: '#C68A5E', ana: '#E8B88E', rosa: '#F2C9A0' };
-const ROUPA = { tiago: ['#3FA66B', '#2E3A66', '#FFFFFF', '#3A2618'], ana: ['#5B3FD9', '#2B2B3A', '#7A1F2B', '#4A2A1A'], rosa: ['#C0607A', '#5B5F78', '#2B2B3A', '#C9CDD8'] };
+const ROUPA = FUT ? { tiago: ['#EAF0FF', '#2F5BFF', '#D7FF3A', '#3A2618'], ana: ['#5B3FD9', '#2B2B3A', '#7A1F2B', '#4A2A1A'], rosa: ['#C0607A', '#5B5F78', '#2B2B3A', '#C9CDD8'] } : { tiago: ['#3FA66B', '#2E3A66', '#FFFFFF', '#3A2618'], ana: ['#5B3FD9', '#2B2B3A', '#7A1F2B', '#4A2A1A'], rosa: ['#C0607A', '#5B5F78', '#2B2B3A', '#C9CDD8'] };
 
 function bracos(root, cor, mao, ombroY, larg) {
   return [-1, 1].map(sx => {
@@ -154,7 +167,8 @@ function humano(nome) {
   const legs = pernas(root, calca, sapato, .24, .95);
   const torso = new THREE.Group(); torso.position.y = .95; root.add(torso);
   const tronco = mk(caps(.44, .5), corpo, torso, [0, .55, 0], { esc: [1.05, 1, .82] });
-  if (nome === 'tiago') { mk(rbox(.5, .16, .06, .05), LIMA, torso, [0, .62, .36], { linha: .015 }); mk(new THREE.TorusGeometry(.3, .07, 10, 24, Math.PI), corpo, torso, [0, 1.0, -.05], { rot: [-.3, 0, 0], linha: .02 }) }
+  if (FUT && nome === 'tiago') { mk(rbox(.5, .16, .06, .05), '#5CE1FF', torso, [0, .62, .36], { linha: .015 }); mk(new THREE.TorusGeometry(.32, .08, 10, 32), AZUL, torso, [0, 1.06, 0], { rot: [Math.PI / 2, 0, 0], linha: .02 }); mk(new THREE.TorusGeometry(.45, .05, 8, 32), LIMA, torso, [0, .22, 0], { rot: [Math.PI / 2, 0, 0], linha: false, esc: [1, .85, 1] }) }
+  else if (nome === 'tiago') { mk(rbox(.5, .16, .06, .05), LIMA, torso, [0, .62, .36], { linha: .015 }); mk(new THREE.TorusGeometry(.3, .07, 10, 24, Math.PI), corpo, torso, [0, 1.0, -.05], { rot: [-.3, 0, 0], linha: .02 }) }
   if (nome === 'ana') mk(rbox(.34, .5, .06, .05), '#FFFFFF', torso, [0, .78, .35], { linha: .015 });
   if (nome === 'rosa') for (const y of [.8, .5]) mk(esfera(.05, 10), '#FFFFFF', torso, [0, y, .37], { linha: false });
   const arms = bracos(torso, corpo, pele, 1.02, .55);
@@ -207,6 +221,12 @@ function tabi() {
   const ant = new THREE.Group(); ant.position.set(0, .54, 0); face.add(ant);
   mk(new THREE.CylinderGeometry(.04, .04, .4, 10), D, ant, [0, .2, 0], { linha: false });
   mk(esfera(.13, 20), T(LIMA, { emissive: '#B8E000', emissiveIntensity: .35 }), ant, [0, .45, 0], { linha: .025 });
+  if (FUT) {                                                    // no futuro o Tabi flutua: propulsor em vez de pernas
+    legs.forEach(l => l.visible = false);
+    mk(new THREE.CylinderGeometry(.34, .2, .24, 28), D, torso, [0, -.08, 0], { linha: .03 }); mk(new THREE.TorusGeometry(.3, .045, 10, 32), LIMA, torso, [0, -.16, 0], { rot: [Math.PI / 2, 0, 0], linha: false });
+    const jato = new THREE.MeshBasicMaterial({ color: '#5CE1FF', transparent: true, opacity: .55, blending: THREE.AdditiveBlending, depthWrite: false });
+    mk(new THREE.ConeGeometry(.2, .55, 24, 1, true), jato, torso, [0, -.46, 0], { rot: [Math.PI, 0, 0], linha: false, sombra: false }).name = 'jato';
+  }
   let atual = 'grafico';
   return { nome: 'tabi', root, torso, head, face, arms, legs, tronco, olhos, bc, ant, alt: 2.9,
     ecra(e) { if (e && e !== atual && ECRAS[e]) { atual = e; barriga.map = ECRAS[e]; barriga.needsUpdate = true } } };
@@ -222,6 +242,7 @@ function segEm(t) { let s = S[0]; for (const g of S) if (t >= g.t0 - .3) s = g; 
 function falaAtiva(t) { for (const g of S) if (g.quem && t >= g.t0 - .12 && t <= g.t1 + .2) return g; return null }
 const cacheImg = new Map(); let painelAtual = -1;
 async function painel(id) {
+  if (FUT) return;
   if (id === painelAtual) return; painelAtual = id;
   if (id < 0) { lctx.fillStyle = '#10204F'; lctx.fillRect(0, 0, 928, 538); ltex.needsUpdate = true; return }
   let im = cacheImg.get(id);
@@ -238,6 +259,7 @@ function alvoCabeca(n, lado, t) {
   return [0, 0];
 }
 function alvoCam(t) {
+  if (FUT) return CEN.plano(t);
   const g = segEm(t), fa = falaAtiva(t);
   if (g && !g.quem) return [0, EY + .1, 4.2, 0, EY, EZ];
   if (fa && fa.quem) { const sx = fa.lado === 'esq' ? -1 : 1; return [sx * .4, 2.85, 11.0, sx * .3, 2.5, -1] }
@@ -248,7 +270,7 @@ window.setT = async t => {
   await painel(TL.pan[Math.min(TL.pan.length - 1, Math.floor(t * TL.pfps))]);
   // troca de painel: clarao branco rapido
   let ultimaTroca = -99; for (const q of TL.trocas) if (q <= t) ultimaTroca = q;
-  flash.material.opacity = t - ultimaTroca < .35 ? (1 - (t - ultimaTroca) / .35) * .8 : 0;
+  if (FUT) CEN.update(t); else flash.material.opacity = t - ultimaTroca < .35 ? (1 - (t - ultimaTroca) / .35) * .8 : 0;
   const olharEcra = t - ultimaTroca < 1.3 && ultimaTroca > 0;
   // personagens
   for (const n in P) {
@@ -267,6 +289,7 @@ window.setT = async t => {
     const sq = fala ? b * .07 : 0, resp = Math.sin(t * 2.2 + fase) * .015;
     p.torso.scale.set(1 - sq * .4, 1 + sq + resp, 1 - sq * .4);
     p.root.position.y += fala ? Math.abs(Math.sin(t * 7 + fase)) * .05 * (b > .2 ? 1 : .3) : 0;
+    if (FUT && n === 'tabi') { p.root.position.y += .12 + Math.sin(t * 1.9) * .07; const j = p.torso.getObjectByName('jato'); j.scale.set(1, .85 + Math.sin(t * 31) * .12 + Math.sin(t * 17) * .08, 1) }
     // rodar o corpo para o centro; a cabeca olha para quem fala ou para o ecra
     const alvoCorpo = -lado * .32;
     p.root.rotation.y = saltar || kout > 0 ? -lado * 1.2 : alvoCorpo;
@@ -300,13 +323,13 @@ window.setT = async t => {
   for (let i = 0; i < 6; i++) c[i] /= ws;
   cam.position.set(c[0] + Math.sin(t * .23) * .25, c[1] + Math.sin(t * .31) * .06, c[2]);
   cam.lookAt(c[3], c[4], c[5]);
-  ponteiro.rotation.z = -t * .5;
+  if (ponteiro) ponteiro.rotation.z = -t * .5;
   // interface 2D: rotulo, barra, balao
   const rot = g && g.rotulo; $('rot').style.opacity = rot ? 1 : 0; if (rot) $('rot').textContent = rot;
   $('bar').firstElementChild.style.width = (300 * t / TL.dur) + 'px';
   if (fa) {
     const kk = ease((t - (fa.t0 - .12)) / .15);
-    bal.className = fa.lado; balt.textContent = fa.texto; bal.style.opacity = kk;
+    bal.className = fa.lado; bal.dataset.nome = fa.quem[0].toUpperCase() + fa.quem.slice(1); balt.textContent = fa.texto; bal.style.opacity = kk;
     bal.style.transform = `translateY(${(1 - kk) * 30}px) scale(${.92 + .08 * kk})`;
   } else bal.style.opacity = 0;
   if (MINI) mini(t);
@@ -315,11 +338,12 @@ window.setT = async t => {
 const MINI = location.search.includes('mini');
 function mini(t) {
   for (const id of ['hdr', 'bar', 'rot', 'bal']) $(id).style.display = 'none';
-  flash.material.opacity = 0;
+  if (!FUT) flash.material.opacity = 0;
   const ti = P.tiago, tb = P.tabi;
-  if (ti) { ti.root.position.set(.7, 0, 1.6); ti.root.rotation.y = .25; ti.head.rotation.set(.05, .25, -.08); ti.bc.set(.75); for (const o of ti.olhos) o.scale.y = 1;
+  if (FUT) CEN.update(t, true);
+  if (ti) { ti.root.position.set(FUT ? 1.15 : .7, 0, 1.6); ti.root.rotation.y = .25; ti.head.rotation.set(.05, .25, -.08); ti.bc.set(.75); for (const o of ti.olhos) o.scale.y = 1;
     ti.arms[0].rotation.set(-2.5, 0, -.3); ti.arms[1].rotation.set(-2.5, 0, .3); ti.torso.scale.set(1, 1, 1) }
-  if (tb) { tb.root.position.set(3.3, 0, 1.3); tb.root.rotation.y = -.3; tb.head.rotation.set(0, -.2, .08); tb.bc.set(0); for (const o of tb.olhos) o.scale.y = 1; tb.ecra('check');
+  if (tb) { tb.root.position.set(FUT ? 3.6 : 3.3, FUT ? .15 : 0, 1.3); tb.root.rotation.y = -.3; tb.head.rotation.set(0, -.2, .08); tb.bc.set(0); for (const o of tb.olhos) o.scale.y = 1; tb.ecra('check');
     tb.arms[1].rotation.set(-.3, 0, 2.3); tb.arms[0].rotation.set(-.4, 0, -.3); tb.torso.scale.set(1, 1, 1) }
   cam.position.set(.2, 2.9, 10.2); cam.lookAt(.2, 2.55, -1);
 }

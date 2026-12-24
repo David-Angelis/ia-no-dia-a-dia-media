@@ -18,6 +18,11 @@ Formato conversa (todos os episódios; obrigatório para os episódios novos): o
 ecrã grande na parede onde aparece o painel; a câmara aproxima-se de quem fala e entra no ecrã nas cenas sem voz. Escreve
 episodio.mp4, legendas.srt, miniatura.png (imagem 3D) e a descrição com «Capítulos:». `tools/episodio_anim.py` (2D) fica como alternativa.
 
+**Cenário «futuro» (proposta de 24/12/2026, `ep03-eliza-futuro`, à espera da escolha do David):** com `"cenario": "futuro"` no
+`episodio.json`, o mesmo episódio passa-se numa estação orbital, com ecrã holográfico e hologramas 3D (`tools/anim3d/futuro.js`).
+Nos painéis: `"holo"` (globo, computador, flores, sofa, mascara, livro, telefone, arquivo, neve, eliza) e, nos terminais, `"chave"`
+(palavras a destacar). Sem o campo, o estúdio habitual não muda.
+
 **Skills YouTube (OBRIGATÓRIAS em todos os episódios e Shorts a partir de agora, pedido do David; ver `README.md` e `tools/yt-skills/README.md`):**
 - Guião com o método yt-script: escrever 5 aberturas com as fórmulas de `tools/yt-skills/yt-script/hooks.json`, guardar as 2 melhores
   pelos 5 critérios (não pela nota do `hookscore.py`, que só lê inglês) e ficar com a mais forte. Os primeiros 15 s confirmam o título,
