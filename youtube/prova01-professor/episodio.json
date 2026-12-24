@@ -4,7 +4,7 @@
  "titulo": "Um professor consegue saber se usaste IA? Testámos",
  "header": "IA À PROVA · EP. 1",
  "cenario": "prova",
- "estado": "MAQUETE: Eça feito (0% IA nos três, gravado a 24/12/2026); GPTZero não testado no texto da pessoa (créditos grátis esgotados): mostrar «Não testado» no placar; no resto faltam as gravações reais do teste (painéis «captura» com ficheiro null e falas com id «resultado-…»). Não publicar.",
+ "estado": "MAQUETE: os 8 resultados dos detetores estão feitos (gravados a 24/12/2026); GPTZero não testado no texto da pessoa (créditos grátis esgotados). Falta a gravação da pergunta feita ao ChatGPT (fala com id «resultado-pergunta»). Não publicar.",
  "miniatura": {
   "linha1": "Fui eu que escrevi!",
   "linha2": "",
@@ -25,13 +25,6 @@
   "IA em português",
   "Portugal"
  ],
- "reacoes": {
-  "_nota": "Falas do Tiago já aprovadas, a inserir depois de cada resultado: A = o detetor engana-se, B = o detetor acerta",
-  "resultado-chatgpt": {
-   "A": "O único culpado escapou!",
-   "B": "Pronto. Esse foi apanhado."
-  }
- },
  "falas": [
   {
    "quem": "tabi",
@@ -355,15 +348,89 @@
    "plano": "ecra",
    "painel": {
     "tipo": "captura",
-    "ficheiro": null,
-    "nota": "O texto do ChatGPT"
-   }
+    "lista": [
+     [
+      "GPTZero",
+      "capturas/chatgpt-gptzero.png"
+     ],
+     [
+      "ZeroGPT",
+      "capturas/chatgpt-zerogpt.png"
+     ],
+     [
+      "QuillBot",
+      "capturas/chatgpt-quillbot.png"
+     ]
+    ]
+   },
+   "passo": 1,
+   "quando": 0.6
   },
   {
    "quem": null,
-   "dur": 2.5,
+   "dur": 1.6,
+   "plano": "ecra"
+  },
+  {
+   "quem": null,
+   "dur": 1.7,
    "plano": "ecra",
-   "id": "resultado-chatgpt"
+   "passo": 2,
+   "quando": 0
+  },
+  {
+   "quem": null,
+   "dur": 1.9,
+   "plano": "ecra",
+   "passo": 3,
+   "quando": 0
+  },
+  {
+   "quem": "tabi",
+   "texto": "Noventa e nove, noventa e seis e setenta e seis por cento IA.",
+   "plano": "ecra",
+   "painel": {
+    "tipo": "placar",
+    "colunas": [
+     "GPTZero",
+     "ZeroGPT",
+     "QuillBot"
+    ],
+    "linhas": [
+     [
+      "Eça de Queirós",
+      [
+       "Humano",
+       "Humano",
+       "Humano"
+      ]
+     ],
+     [
+      "Uma pessoa",
+      [
+       "Não testado",
+       "Humano",
+       "Humano"
+      ]
+     ],
+     [
+      "ChatGPT",
+      [
+       "99% IA",
+       "96% IA",
+       "76% IA"
+      ]
+     ]
+    ]
+   },
+   "passo": 3,
+   "id": "resultado-chatgpt",
+   "ecra": "alerta"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Pronto. Esse foi apanhado.",
+   "plano": "perto"
   },
   {
    "quem": "tiago",
@@ -739,5 +806,5 @@
    "quando": 0.15
   }
  ],
- "description": "O professor do Tiago diz que o trabalho dele é 92% IA. O Tiago jura que o escreveu. Para se defender, põe três detetores de IA à prova com o robô Tabi.\n\nA história do Tiago é fictícia. As folhas do exame são uma reconstituição. O teste é um único ensaio com três textos, não um estudo. Falta um dos nove resultados: os créditos grátis do GPTZero acabaram antes do texto escrito por uma pessoa.\n\nCapítulos:\n00:00 92% IA\n00:16 O teste\n00:41 Eça contra os detetores\n01:08 «Foste tu que escreveste isto?»\n01:26 A palavra escondida\n01:48 100% contra 0%\n02:14 O veredicto\n02:30 Como te defendes\n02:53 No dia seguinte\n\nFontes:\n· A palavra escondida no exame: TODAY / NBC, 28 jul. 2026. https://www.nbcnewyork.com/news/national-international/professor-catches-students-ai-cheating-hidden-word/6530985/\n· O aluno de Nova Iorque: decisão judicial de 28 jan. 2026. O tribunal não avaliou o detetor; os 0% são os resultados apresentados pelo aluno. https://www.nycourts.gov/reporter/3dseries/2026/2026_26021.htm\n· O ChatGPT não sabe se escreveu um texto: OpenAI. https://help.openai.com/pt-pt/articles/8313351\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/"
+ "description": "O professor do Tiago diz que o trabalho dele é 92% IA. O Tiago jura que o escreveu. Para se defender, põe três detetores de IA à prova com o robô Tabi.\n\nA história do Tiago é fictícia. As folhas do exame são uma reconstituição. O teste é um único ensaio com três textos, não um estudo. Falta um dos nove resultados: os créditos grátis do GPTZero acabaram antes do texto escrito por uma pessoa.\n\nCapítulos:\n00:00 92% IA\n00:16 O teste\n00:41 Eça contra os detetores\n01:17 «Foste tu que escreveste isto?»\n01:35 A palavra escondida\n01:57 100% contra 0%\n02:23 O veredicto\n02:40 Como te defendes\n03:02 No dia seguinte\n\nFontes:\n· A palavra escondida no exame: TODAY / NBC, 28 jul. 2026. https://www.nbcnewyork.com/news/national-international/professor-catches-students-ai-cheating-hidden-word/6530985/\n· O aluno de Nova Iorque: decisão judicial de 28 jan. 2026. O tribunal não avaliou o detetor; os 0% são os resultados apresentados pelo aluno. https://www.nycourts.gov/reporter/3dseries/2026/2026_26021.htm\n· O ChatGPT não sabe se escreveu um texto: OpenAI. https://help.openai.com/pt-pt/articles/8313351\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/"
 }
