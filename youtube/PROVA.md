@@ -11,4 +11,4 @@ Primeiro um piloto; a continuação decide-se pelos números dele (David, 24/12/
 
 | Ep. | Pergunta | Estado | Data prevista |
 |---|---|---|---|
-| 1 | Um professor consegue saber se usaste IA? (`prova01-professor`) | Testes gravados e montados (24/12/2026); vídeo final por aprovar pelo David | 2027-01-10 18:00 |
+| 1 | Um professor consegue saber se usaste IA? (`prova01-professor`) | Aprovado pelo David e programado no Buffer (24/12/2026); antes de sair, reler as orientações oficiais sobre IA nas escolas | 2027-01-10 18:00 |
