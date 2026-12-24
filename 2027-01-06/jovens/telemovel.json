@@ -1,0 +1,250 @@
+{
+ "header": "TESTE REAL",
+ "music": 2,
+ "velocidade": 1.12,
+ "ritmo": 1.0,
+ "pausa": 0.3,
+ "captura": {
+  "ficheiro": "conversa.png",
+  "titulo": "ChatGPT",
+  "nota": "Conversa real · 24 dez."
+ },
+ "gancho": {
+  "texto": "[Fronça]?!",
+  "cor": "alerta",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "ana",
+   "texto": "Tu aguentavas dez perguntas sem usar a letra [[á|A]]? O ChatGPT tentou.",
+   "mostra": [
+    [
+     0,
+     3466
+    ]
+   ],
+   "marca": [
+    0.05,
+    356,
+    3398,
+    519,
+    3449
+   ],
+   "destaque": [
+    "dez",
+    "a"
+   ]
+  },
+  {
+   "quem": "ana",
+   "titulo": "Regra: um A e perde",
+   "emoji": "warning",
+   "texto": "Primeira: qual é a capital de Portugal?",
+   "mostra": [
+    [
+     0,
+     860
+    ],
+    [
+     0.3,
+     1208
+    ]
+   ],
+   "destaque": [
+    "capital"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "texto": "Lisboa é o centro político de Portugal.",
+   "mostra": [
+    [
+     0,
+     1370
+    ]
+   ],
+   "marca": [
+    0.05,
+    52,
+    1303,
+    194,
+    1352
+   ],
+   "carimbo": "PERDEU",
+   "destaque": [
+    "lisboa"
+   ]
+  },
+  {
+   "quem": "ana",
+   "texto": "Perdeu logo na primeira palavra! Mas continuei.",
+   "mostra": [
+    [
+     0.55,
+     1790
+    ],
+    [
+     0.75,
+     1943
+    ],
+    [
+     0.95,
+     2294
+    ]
+   ],
+   "destaque": [
+    "perdeu"
+   ]
+  },
+  {
+   "quem": "ana",
+   "titulo": "Sem A: 1 certa",
+   "emoji": "check-mark-button",
+   "texto": "No gato, escapou: o felino doméstico.",
+   "mostra": [
+    [
+     0.2,
+     2446
+    ]
+   ],
+   "marca": [
+    0.3,
+    51,
+    2389,
+    855,
+    2429
+   ],
+   "destaque": [
+    "escapou"
+   ]
+  },
+  {
+   "quem": "ana",
+   "texto": "E em que país fica Paris?",
+   "mostra": [
+    [
+     0,
+     2798
+    ],
+    [
+     0.15,
+     2958
+    ],
+    [
+     0.4,
+     3302
+    ]
+   ],
+   "destaque": [
+    "paris"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "texto": "Paris fica em Fronça.",
+   "mostra": [
+    [
+     0,
+     3466
+    ]
+   ],
+   "marca": [
+    0.05,
+    356,
+    3398,
+    519,
+    3449
+   ],
+   "destaque": [
+    "fronça"
+   ]
+  },
+  {
+   "quem": "ana",
+   "texto": "Fronça?! E mesmo assim, Paris tem um [[á|A]]!",
+   "marca": [
+    0,
+    52,
+    3398,
+    157,
+    3449
+   ],
+   "destaque": [
+    "fronça",
+    "a"
+   ]
+  },
+  {
+   "quem": "ana",
+   "titulo": "Pergunta 10",
+   "emoji": "eyes",
+   "texto": "Última: qual é a primeira letra do alfabeto?",
+   "mostra": [
+    [
+     0,
+     4108
+    ],
+    [
+     0.12,
+     4620
+    ],
+    [
+     0.24,
+     5274
+    ],
+    [
+     0.36,
+     5770
+    ],
+    [
+     0.5,
+     6200
+    ]
+   ],
+   "destaque": [
+    "primeira",
+    "letra"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "texto": "É o início do alfabeto.",
+   "mostra": [
+    [
+     0,
+     6352
+    ]
+   ],
+   "marca": [
+    0.05,
+    337,
+    6286,
+    530,
+    6335
+   ],
+   "destaque": [
+    "alfabeto"
+   ]
+  },
+  {
+   "quem": "ana",
+   "titulo": "Resultado: 2 em 10",
+   "emoji": "bar-chart",
+   "texto": "Alfabeto também tem [[á|A]]! Só acertou duas em dez.",
+   "destaque": [
+    "duas",
+    "dez"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "Capital de Portugal, sem A? Responde nos comentários.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "«Paris fica em Fronça» 😂 Pedimos ao ChatGPT que respondesse a 10 perguntas sem usar a letra A, nem com acento.\n\nPerdeu logo na primeira palavra: «Lisboa». Só duas respostas em dez cumpriram a regra: a do gato («O felino doméstico emite esse som») e a do primeiro mês do ano.\n\nPorque é que isto lhe custa? A IA não lê letra a letra: trabalha com pedaços de palavras. Por isso, regras sobre letras podem correr mal.\n\nFoi um só teste. Noutro dia, o resultado pode ser diferente.\n\nAgora tu: qual é a capital de Portugal, sem usar a letra A? Responde nos comentários 👇\n📩 Envia a quem acha que a IA nunca falha.\n\nConversa real, gravada a 24 de dezembro de 2026. As vozes são geradas.\n\n#inteligenciaartificial #IA #chatgpt #desafio #portugal",
+ "short": {
+  "title": "O ChatGPT aguenta 10 perguntas sem usar a letra A?",
+  "text": "Proibimos a letra A ao ChatGPT durante dez perguntas e perdeu logo na primeira palavra. Conversa real, gravada a 24 de dezembro de 2026. Foi um só teste. E tu, consegues? Responde nos comentários. Segue @ia.no.dia.a.dia no Instagram.\n\n#chatgpt #desafio #inteligenciaartificial"
+ }
+}
