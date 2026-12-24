@@ -25,6 +25,7 @@
 | 2026-12-24 (qui, 19h00, TESTE «exemplos práticos» pedido pelo David) | IA no dia a dia | – | Mais 4 à mesa na consoada: foto do frigorífico + prompt para uma entrada em 30 min, com alergias (Ana + Rosa, telemóvel, 26 s; prompt pronto a copiar na legenda) |
 | 2026-12-28 (seg, 19h00 adultos telemóvel) | Cibersegurança | – | Conta bloqueada! SMS falso depois da falha da app do banco (CGD, dez. 2026) + plano B (2.º cartão e dinheiro) (Ana, telemóvel, 26 s). Inspirado num texto de opinião enviado pelo David |
 | 2027-01-04 (seg, 19h00) | IA no trabalho | – | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s), adiado do 24/12 |
+| 2027-01-04 (seg, 12h30 jovens 3D, PROPOSTA à espera da aprovação do David) | IA na escola | – | Apanhou 32! A palavra «Madagáscar» escondida num exame nos EUA (Tiago + Tabi, 3D, folha com texto escondido, 31 s) |
 | 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
 | 2026-12-30 (qua, 18h00, só YouTube) | História da IA (Short yt-shorts) | – | Short do Ep. 3: a secretária de Weizenbaum e o efeito ELIZA (Tiago + Tabi, 3D, 25 s) |
 | 2026-12-26 (sáb) | Primeiros passos | – | Telemóvel novo: falar com a IA pelo microfone (Rosa, 3D, 24 s) |
@@ -71,6 +72,7 @@ Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). S�
 | 2026-12-24 | [OIT via ONU News, 20 mai. 2025](https://brasil.un.org/pt-br/294685-oit-um-em-cada-quatro-empregos-corre-o-risco-de-ser-transformado-pela-ia-generativa) |
 | 2026-12-28 | [Suno, idade mínima](https://help.suno.com/en/articles/9720001), [Suno, plano grátis](https://help.suno.com/en/articles/9601601) |
 | 2026-12-30 | [Meta, ajuda: fraude e phishing](https://www.meta.com/pt-pt/help/policies/1273750300141929/), [OpenAI, Controlos de dados](https://help.openai.com/pt-pt/articles/7730893-controlos-de-dados-faq) |
+| 2027-01-04 (12h30) | [TODAY via NBC, 28 jul. 2026](https://www.nbcnewyork.com/news/national-international/professor-catches-students-ai-cheating-hidden-word/6530985/), [CNN Brasil, 29 jul. 2026](https://www.cnnbrasil.com.br/inteligencia-artificial/entenda-como-um-comando-oculto-entregou-alunos-que-usaram-ia/), [Notebookcheck (texto da ordem escondida)](https://www.notebookcheck.net/University-professor-catches-32-out-of-35-students-using-AI-on-midterm.1359518.0.html) |
 | 2026-12-21 | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [Leak, 12 dez. 2026](https://www.leak.pt/atencao-mensagens-encomendas-retidas-natal-esquema-limpa-contas) |
 
 ## Ideias ainda por usar

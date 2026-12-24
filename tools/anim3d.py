@@ -23,6 +23,10 @@ Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
            "coracao": true numa fala (normalmente o conselho mais util do Tabi): um coracao pulsa no ecra durante essa fala,
                     para lembrar o gosto sem o pedir por palavras.
            "gesto": "susto" da uma cara assustada (olhos grandes, boca aberta), tambem quando a personagem se cala.
+           "documento" (opcional numa fala): folha grande no ecra, com a personagem em baixo:
+                    {"titulo": "...", "nota": "Reconstituição", "linhas": ["texto", "#frase escondida"], "revela": [0.4, 0.9]}
+                    Uma linha com # e branca no branco ate um marcador lima a revelar entre essas fracoes da fala (sem "revela": ja revelada).
+                    Modelo: 2027-01-04/jovens/cena.json.
   "jogo" (opcional, Reels em formato jogo de video): {"vidas": 3}. Mostra no topo as vidas (coracoes) e a pontuacao (★).
            Em cada fala, opcional: "nivel": "NÍVEL 1" (bandeira grande ao comecar a fala, com som), "pontos": 100 (a pontuacao
            sobe com «+100», clarao lima e som de moeda), "vida": -1 (um coracao parte-se, clarao vermelho, «-1 VIDA», som de erro).
@@ -120,7 +124,7 @@ def linha_temporal(spec):
         if i == 0 and words: words[0]["t0"] = 0  # gancho visivel logo no 1.o quadro
         segs.append({"quem": q, "t0": t, "t1": t + d, "env": anim.envelope(a).tolist(), "words": words, "card": card,
                      "gesto": gesto, "telefone": list(estado["telefone"]), "chamada": fl.get("chamada") if isinstance(fl.get("chamada"), str) else ("CHAMADA" if fl.get("chamada") else None),
-                     "esq": estado["esq"], "dir": estado["dir"], "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None})
+                     "esq": estado["esq"], "dir": estado["dir"], "documento": fl.get("documento"), "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None})
         audios.append((t, a))
         t += d + pausa
     total = t + 2.2
@@ -140,7 +144,9 @@ def linha_temporal(spec):
         x = X["esq"] if s["quem"] == s["esq"] else X["dir"]
         ini = 0 if i == 0 else s["t0"] - 0.3
         fim = segs[i + 1]["t0"] - 0.3 if i + 1 < len(segs) else s["t1"] + 0.1
-        if s["gesto"] == "festa":
+        if s["documento"]:
+            seq = ["D"]
+        elif s["gesto"] == "festa":
             seq = ["W"]
         else:
             n = conta.get(s["quem"], 0); conta[s["quem"]] = n + 1
@@ -240,7 +246,7 @@ def main(path, modo="render"):
     music.make(tl["dur"], f"{WORK}/m.wav", spec.get("music", 0))
     dest = os.path.join(pasta, "reel.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{out}/%05d.jpg", "-i", f"{WORK}/voz.wav", "-i", f"{WORK}/m.wav",
-                    "-filter_complex", "[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
+                    "-filter_complex", "[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5,aresample=44100,alimiter=limit=0.8:level=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", dest], check=True)
     print("ok", dest, round(tl["dur"], 1), "s")

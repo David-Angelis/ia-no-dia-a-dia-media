@@ -16,6 +16,12 @@ canvas{position:absolute;inset:0}
 #msg i{display:block;font-style:normal;font-size:36px;color:#FF3B57;margin-bottom:10px}
 #msg span{font-size:56px;line-height:1.15}
 #cor{position:absolute;right:70px;top:860px;opacity:0;filter:drop-shadow(0 14px 20px rgba(0,0,0,.35))}
+#doc{position:absolute;left:70px;right:70px;top:420px;background:#fff;border-radius:34px;border:7px solid #10204F;padding:34px 44px 38px;color:#10204F;box-shadow:0 26px 60px rgba(11,19,48,.45);opacity:0;transform-origin:50% 100%}
+#doc i{display:flex;justify-content:space-between;font-style:normal;font-size:32px;letter-spacing:1px;color:#5A6796;border-bottom:5px solid #E3E8F7;padding-bottom:18px;margin-bottom:24px}
+#doc p{margin:0 0 20px;font-size:46px;line-height:1.24}
+#doc p:last-child{margin:0}
+#doc .oc{color:#fff}
+#doc .oc span{-webkit-box-decoration-break:clone;box-decoration-break:clone;border-radius:10px;padding:2px 6px}
 #hud{position:absolute;left:40px;right:40px;top:96px;display:none;justify-content:space-between;align-items:center;pointer-events:none}
 #vidas{display:flex;gap:6px}
 #vidas span{display:inline-block;filter:drop-shadow(0 6px 0 rgba(11,19,48,.55))}
@@ -28,7 +34,7 @@ canvas{position:absolute;inset:0}
 #end p{margin:0 60px 30px;font-size:92px;line-height:1.05;color:#fff;-webkit-text-stroke:18px #0B1330;paint-order:stroke fill}
 #end div{display:inline-block;background:#D7FF3A;color:#10204F;font-size:64px;padding:26px 48px;border-radius:40px;border:6px solid #10204F}
 #end small{display:block;margin:30px 60px 0;font-size:40px;color:#fff;-webkit-text-stroke:10px #0B1330;paint-order:stroke fill}
-</style></head><body><div id="vin"></div><div id="hdr"></div><div id="gan"></div><div id="msg"></div><div id="cor"></div><div id="card"></div><div id="cham"></div><div id="cap"></div><div id="flash"></div><div id="hud"><div id="vidas"></div><div id="score"></div></div><div id="lvl"><div></div></div><div id="plus"></div>
+</style></head><body><div id="vin"></div><div id="hdr"></div><div id="gan"></div><div id="msg"></div><div id="cor"></div><div id="doc"></div><div id="card"></div><div id="cham"></div><div id="cap"></div><div id="flash"></div><div id="hud"><div id="vidas"></div><div id="score"></div></div><div id="lvl"><div></div></div><div id="plus"></div>
 <div id="end"><p id="endt"></p><div id="endc"></div><small id="endf"></small></div>
 <script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
 <script type="module">
@@ -253,6 +259,7 @@ window.setT = t => {
     B: [[-sx * 1.6, 1.3, 5.4], [-sx * 1.35, 1.3, 4.8], [sx, 2.0, 0], 46],
     O: [[-sx * 2.5, 2.2, 5.0], [-sx * 2.2, 2.2, 4.5], [sx, 2.2, 0], 40],
     G: [[sx - sg * .25, 2.1, 4.6], [sx - sg * .35, 2.1, 3.9], [sx, 1.95, 0], 42],
+    D: [[sx * .75, 2.3, 6.9], [sx * .85, 2.3, 6.5], [sx * .95, 3.75, 0], 42],  // documento em cima, personagem em baixo
     W: [[.2, 2.2, 9.0], [-.2, 2.2, 9.8], [0, 1.45, 0], 42],
   }[sh.tipo];
   cam.position.set(lerp(PL[0][0], PL[1][0], k), lerp(PL[0][1], PL[1][1], k), lerp(PL[0][2], PL[1][2], k));
@@ -272,6 +279,16 @@ window.setT = t => {
   // cartao (titulo novo) e etiqueta de chamada
   if (g && g.card && (g === S[0] || t >= g.t0 - .1) && t <= g.t1 + .25) { const kk = g === S[0] ? 1 : ease((t - g.t0 + .1) / .2); card.style.opacity = 1; card.style.transform = `scale(${.6 + .4 * kk}) rotate(${(1 - kk) * -4}deg)`; card.innerHTML = g.card.emoji + '<span>' + g.card.titulo + '</span>' } else card.style.opacity = 0;
   if (g && g.chamada && t >= g.t0 - .1 && t <= g.t1) { cham.style.opacity = 1; cham.textContent = g.chamada } else cham.style.opacity = 0;
+  // documento: folha com uma frase escondida (branco no branco) que um marcador lima revela letra a letra
+  { const D = $('doc'), d = g && g.documento, i = S.indexOf(g), novo = d && !(i > 0 && S[i - 1].documento && S[i - 1].documento.titulo === d.titulo), on = d && t >= g.t0 - (novo ? .15 : .3) && t <= g.t1 + .3;
+    if (on) { const kk = novo ? ease((t - g.t0 + .15) / .28) : 1;
+      const [a, b] = d.revela || [0, 0], u = b > a ? cl(((t - g.t0) / (g.t1 - g.t0) - a) / (b - a)) : 1;
+      D.innerHTML = `<i><span>${d.titulo}</span><span>${d.nota || ''}</span></i>` + d.linhas.map(l => {
+        if (!l.startsWith('#')) return `<p>${l}</p>`;
+        const x = l.slice(1), n = Math.round(x.length * u);
+        return `<p class="oc"><span style="background:${n ? '#D7FF3A' : 'none'};color:#10204F">${x.slice(0, n)}</span>${x.slice(n)}</p>` }).join('');
+      D.style.opacity = kk; D.style.transform = `translateY(${(1 - kk) * 160}px) rotate(${(1 - kk) * 3 - .6}deg)`;
+    } else D.style.opacity = 0; }
   // legenda palavra a palavra
   let w = null; for (const s of S) for (const o of s.words) if (t >= o.t0 && t < o.t1 + (o === s.words.at(-1) ? .25 : 0)) w = o;
   if (w) { const kk = w.t0 <= 0 ? 1 : ease((t - w.t0) / .12); cap.innerHTML = `<span style="transform:scale(${.7 + .3 * kk});color:${w.hl ? '#D7FF3A' : '#fff'}">${w.w}</span>` } else cap.innerHTML = '';
