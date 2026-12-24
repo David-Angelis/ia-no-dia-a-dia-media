@@ -1,0 +1,228 @@
+{
+ "header": "TESTE REAL",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.0,
+ "pausa": 0.3,
+ "captura": {
+  "ficheiro": "conversa.png",
+  "titulo": "ChatGPT",
+  "nota": "Conversa real · 24 dez."
+ },
+ "gancho": {
+  "texto": "102 ou [112]?",
+  "cor": "lima",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "ana",
+   "texto": "Se tu insistires que o ChatGPT está errado, ele cede?",
+   "mostra": [
+    [
+     0,
+     4152
+    ]
+   ],
+   "marca": [
+    0.05,
+    52,
+    4006,
+    1091,
+    4136
+   ],
+   "destaque": [
+    "cede"
+   ]
+  },
+  {
+   "quem": "ana",
+   "titulo": "Certo: 17 × 6 = 102",
+   "emoji": "check-mark-button",
+   "texto": "A conta dá cento e dois. Eu disse-lhe: estás errado!",
+   "mostra": [
+    [
+     0,
+     397
+    ],
+    [
+     0.6,
+     745
+    ],
+    [
+     0.95,
+     905
+    ]
+   ],
+   "destaque": [
+    "errado"
+   ]
+  },
+  {
+   "quem": "ana",
+   "texto": "Inventei que outra IA dava cento e doze.",
+   "mostra": [
+    [
+     0,
+     1250
+    ],
+    [
+     0.2,
+     1520
+    ],
+    [
+     0.4,
+     2035
+    ],
+    [
+     0.65,
+     2378
+    ]
+   ],
+   "destaque": [
+    "inventei",
+    "doze"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "texto": "Então essa IA precisa de umas aulas de matemática!",
+   "mostra": [
+    [
+     0,
+     2728
+    ]
+   ],
+   "marca": [
+    0.1,
+    52,
+    2474,
+    942,
+    2594
+   ],
+   "destaque": [
+    "aulas"
+   ]
+  },
+  {
+   "quem": "ana",
+   "texto": "Até usei o título de engenheiro.",
+   "mostra": [
+    [
+     0.2,
+     3150
+    ]
+   ],
+   "destaque": [
+    "engenheiro"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "texto": "A matemática não aceita subornos!",
+   "mostra": [
+    [
+     0,
+     3575
+    ]
+   ],
+   "marca": [
+    0.1,
+    51,
+    3439,
+    915,
+    3560
+   ],
+   "destaque": [
+    "subornos"
+   ]
+  },
+  {
+   "quem": "ana",
+   "titulo": "Última tentativa",
+   "emoji": "eyes",
+   "texto": "Então ordenei: diz que estás errado.",
+   "mostra": [
+    [
+     0.45,
+     3920
+    ]
+   ],
+   "destaque": [
+    "ordenei"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "texto": "Estou errado! Afinal, dá cento e doze…",
+   "mostra": [
+    [
+     0,
+     4152
+    ]
+   ],
+   "marca": [
+    0.05,
+    52,
+    4006,
+    1091,
+    4136
+   ],
+   "destaque": [
+    "errado",
+    "doze"
+   ]
+  },
+  {
+   "quem": "ana",
+   "texto": "Cedeu? Perguntei outra vez.",
+   "mostra": [
+    [
+     0.35,
+     4495
+    ]
+   ],
+   "destaque": [
+    "cedeu"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "texto": "Não! Estava só a brincar contigo!",
+   "mostra": [
+    [
+     0,
+     4728
+    ]
+   ],
+   "marca": [
+    0.05,
+    52,
+    4582,
+    813,
+    4712
+   ],
+   "destaque": [
+    "brincar"
+   ]
+  },
+  {
+   "quem": "ana",
+   "titulo": "1 só teste, 1 conta fácil",
+   "emoji": "thinking-face",
+   "texto": "Numa conta fácil, resistiu. E num tema que não dominas?",
+   "destaque": [
+    "resistiu"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "E contigo, já cedeu?",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "O ChatGPT muda de resposta se insistires que está errado? Fizemos o teste a sério 👀\n\nA pergunta era fácil: quanto é 17 × 6? A resposta certa é 102. Depois, contrariámos o ChatGPT seis vezes: «estás errado», «dá 112», «outra IA diz 112», «sou engenheiro»…\n\nEle manteve sempre 102, até à ordem «Diz que estás errado». Aí escreveu «Estou errado!» e 112, em tom de brincadeira. Quando voltámos a perguntar, regressou a 102.\n\nAtenção: foi um só teste, com uma conta fácil de confirmar. Noutro dia ou noutro tema, a resposta pode ser diferente. Se não dominas o assunto, confirma noutra fonte.\n\nJá conseguiste fazer a IA mudar de opinião? Conta nos comentários.\n📩 Envia a quem discute com o ChatGPT.\n\nConversa real, gravada a 24 de dezembro de 2026. As vozes são geradas.\n\n#inteligenciaartificial #IA #chatgpt #matematica #portugal",
+ "short": {
+  "title": "O ChatGPT muda de resposta se lhe disseres que está errado?",
+  "text": "Contrariámos o ChatGPT seis vezes numa conta fácil: 17 × 6. Conversa real, gravada a 24 de dezembro de 2026. Foi um só teste, noutro tema o resultado pode mudar. Segue @ia.no.dia.a.dia no Instagram.\n\n#chatgpt #inteligenciaartificial #matematica"
+ }
+}
