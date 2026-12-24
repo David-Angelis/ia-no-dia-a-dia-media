@@ -25,7 +25,7 @@
 | 2026-12-24 (qui, 19h00, TESTE «exemplos práticos» pedido pelo David) | IA no dia a dia | – | Mais 4 à mesa na consoada: foto do frigorífico + prompt para uma entrada em 30 min, com alergias (Ana + Rosa, telemóvel, 26 s; prompt pronto a copiar na legenda) |
 | 2026-12-28 (seg, 19h00 adultos telemóvel) | Cibersegurança | – | Conta bloqueada! SMS falso depois da falha da app do banco (CGD, dez. 2026) + plano B (2.º cartão e dinheiro) (Ana, telemóvel, 26 s). Inspirado num texto de opinião enviado pelo David |
 | 2027-01-04 (seg, 19h00) | IA no trabalho | – | A IA vai tirar-me o emprego? (Ana, 3D, OIT, 25 s), adiado do 24/12 |
-| 2027-01-04 (seg, 12h30 jovens 3D, PROPOSTA à espera da aprovação do David) | IA na escola | – | Apanhou 32! A palavra «Madagáscar» escondida num exame nos EUA (Tiago + Tabi, 3D, folha com texto escondido, 31 s) |
+| 2027-01-04 (seg, 12h30 jovens 3D, aprovado pelo David e programado) | IA na escola | – | Apanhou 32! A palavra «Madagáscar» escondida num exame nos EUA (Tiago + Tabi, 3D, folha com texto escondido, 31 s) |
 | 2026-12-25 (sex) | Alerta burla · IA | – | Burla romântica com IA: videochamada falsa no Natal (Ana + burlão, 3D, 26 s) |
 | 2026-12-30 (qua, 18h00, só YouTube) | História da IA (Short yt-shorts) | – | Short do Ep. 3: a secretária de Weizenbaum e o efeito ELIZA (Tiago + Tabi, 3D, 25 s) |
 | 2026-12-26 (sáb) | Primeiros passos | – | Telemóvel novo: falar com a IA pelo microfone (Rosa, 3D, 24 s) |
