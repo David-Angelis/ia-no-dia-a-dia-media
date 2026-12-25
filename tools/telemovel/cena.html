@@ -23,6 +23,17 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Sora;b
 .ia{align-self:flex-start;background:#D7FF3A;color:#10204F;border-bottom-left-radius:10px;border:4px solid #10204F}
 .dots{letter-spacing:8px;color:#8A93B2;font-weight:800}
 #inp{position:absolute;left:24px;right:24px;bottom:22px;height:70px;border-radius:40px;background:#fff;border:2px solid rgba(16,32,79,.1);color:#9AA3BF;font-weight:600;font-size:30px;display:flex;align-items:center;padding-left:34px}
+/* modo captura: gravacao real do ecra, revelada mensagem a mensagem */
+.capt #phone{left:30px;width:1020px;height:1080px;top:440px}
+.capt #scr{background:#000}
+.capt #status{height:84px;align-items:center;color:#fff;background:#0E1430;font-size:30px}
+.capt #top,.capt #inp,.capt #msgs{display:none}
+#cpt{display:none;position:absolute;left:0;right:0;top:84px;bottom:0;overflow:hidden;background:#000}
+.capt #cpt{display:block}
+#rolo{position:absolute;left:0;top:0;width:100%;transform-origin:0 0}
+#rolo img{display:block;width:100%}
+#tapa{position:absolute;left:0;right:0;bottom:-2000px;background:#000}
+#marca{position:absolute;border:8px solid #D7FF3A;border-radius:24px;box-sizing:border-box;opacity:0}
 #stamp{position:absolute;left:50%;top:880px;transform:translate(-50%,-50%) rotate(-12deg);border:18px solid #FF3B57;color:#FF3B57;font-weight:800;font-size:170px;letter-spacing:10px;padding:0 50px;border-radius:30px;background:rgba(255,255,255,.88);opacity:0;z-index:5}
 #cap{position:absolute;left:0;right:0;top:1545px;text-align:center;font-weight:800;font-size:140px;color:#fff;-webkit-text-stroke:22px #0B1330;paint-order:stroke fill;letter-spacing:-2px;line-height:1;z-index:6}
 #cap span{display:inline-block}
@@ -33,7 +44,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Sora;b
 #end small{display:block;margin:34px 60px 0;font-weight:600;font-size:38px;color:#C9D2F5}
 </style></head><body><div id="bg"></div><div id="hdr"></div><div id="vin"></div><div id="gan"></div><div id="card"></div>
 <div id="phone"><div id="scr"><div id="status"><span>19:00</span><span>●●● 5G ▮</span></div>
-<div id="top"><div id="av"></div><div><div id="nm"></div><div id="nb"></div></div></div><div id="msgs"></div><div id="inp">Mensagem</div></div></div>
+<div id="top"><div id="av"></div><div><div id="nm"></div><div id="nb"></div></div></div><div id="cpt"><div id="rolo"><img id="cimg"><div id="tapa"></div><div id="marca"></div></div></div><div id="msgs"></div><div id="inp">Mensagem</div></div></div>
 <div id="stamp"></div><div id="cap"></div><div id="cor"></div><div id="end"><p id="endt"></p><div id="endc"></div><small id="endf"></small></div>
 <script type="module">
 const TL = await (await fetch('tl.json')).json();
@@ -42,10 +53,24 @@ const cl = x => Math.max(0, Math.min(1, x)), ease = x => 1 - Math.pow(1 - cl(x),
 const S = TL.segs;
 $('hdr').textContent = TL.header; $('endt').textContent = TL.fim.titulo; $('endc').textContent = TL.fim.cta;
 $('endf').textContent = TL.fim.fonte ? 'Fonte: ' + TL.fim.fonte : '';
+const CP = TL.captura;
+if (CP) { document.body.className = 'capt'; $('cimg').src = 'captura.png'; await $('cimg').decode();
+  $('status').innerHTML = '<span></span><span></span>'; $('status').firstChild.textContent = CP.titulo; $('status').lastChild.textContent = CP.nota || '' }
+function captura(t, g) {  // CP.mostra: [{t, y}] = ate que linha (px da imagem) a conversa esta visivel a partir de t
+  const k = $('cimg').clientWidth / $('cimg').naturalWidth, alto = $('cpt').clientHeight, R = CP.mostra;
+  let i = 0; for (let j = 0; j < R.length; j++) if (t >= R[j].t) i = j;
+  const topo = y => Math.max(0, y * k - alto + 40), u = ease((t - R[i].t) / .3), a = topo(R[i > 0 && R[i - 1].y < R[i].y ? i - 1 : i].y);  // para tras: corte seco
+  $('rolo').style.transform = `translateY(${-(a + (topo(R[i].y) - a) * u)}px)`;
+  $('tapa').style.top = R[i].y * k + 'px';
+  const m = $('marca'), q = g.marca && t >= g.marca.t && t <= g.t1 + .3;
+  m.style.opacity = q ? ease((t - g.marca.t) / .2) : 0;
+  if (q) { const [x0, y0, x1, y1] = g.marca.caixa; m.style.left = x0 * k - 14 + 'px'; m.style.top = y0 * k - 18 + 'px'; m.style.width = (x1 - x0) * k + 28 + 'px'; m.style.height = (y1 - y0) * k + 36 + 'px' }
+}
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 function segEm(t) { let s = S[0]; for (const g of S) if (t >= g.t0 - .3) s = g; return s }
 window.setT = t => {
   const g = segEm(t), app = g.ecra;
+  if (CP) captura(t, g);
   // cabecalho da app
   if (app === 'ia') { $('av').innerHTML = TL.tabi; $('av').style.background = '#D7FF3A'; $('nm').textContent = 'Assistente IA'; $('nb').textContent = 'a verificar a mensagem'; $('inp').textContent = 'Pergunta à IA…' }
   else { $('av').textContent = '?'; $('av').style.background = '#C9CFDD'; $('nm').textContent = TL.contacto; $('nb').textContent = TL.numero; $('inp').textContent = 'Mensagem' }
@@ -75,7 +100,7 @@ window.setT = t => {
   if (g.card && t >= g.t0 - .1 && t <= g.t1 + .25) { const k = ease((t - g.t0 + .1) / .2); c.style.opacity = 1; c.style.transform = `scale(${.6 + .4 * k})`; c.innerHTML = g.card.emoji + '<span>' + esc(g.card.titulo) + '</span>' } else c.style.opacity = 0;
   // carimbo: fica ate chegar uma bolha nova (ou ate ao fim)
   let st = null; for (const s of S) if (s.carimbo && t >= s.t1 - .5) st = s;
-  const nova = st && TL.bolhas.find(b => b.t > st.t1 - .5);
+  const nova = st && (CP ? CP.mostra : TL.bolhas).find(b => b.t > st.t1 - .5);
   if (st && nova && t >= nova.t) st = null;
   if (st) { const u = t - st.t1 + .5, k = ease(u / .15) * (nova ? Math.min(1, (nova.t - t) / .2) : 1); $('stamp').textContent = st.carimbo; $('stamp').style.opacity = k; $('stamp').style.transform = `translate(-50%,-50%) rotate(-12deg) scale(${1.8 - .8 * k})` } else $('stamp').style.opacity = 0;
   // legenda palavra a palavra
