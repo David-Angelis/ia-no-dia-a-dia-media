@@ -20,6 +20,7 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
 - `youtube/` : serie semanal «Historia da IA» (ver `youtube/SERIE.md`): episodio 16:9 + miniatura + teaser com voz
   - `python3 tools/youtube.py youtube/epNN-tema/episodio.json`
   - `python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]` : episodio em 3D estilo desenho animado (formato conversa, ver `youtube/SERIE.md`)
+  - série «IA à prova» (perguntas testadas a sério): `youtube/PROVA.md`
   - voz off PT-PT: `tools/voz.py` (requer `pip install piper-tts`; modelo em `tools/voice/`, voz "tugao", dados CC0)
 - `tools/yt-skills/` : skills YouTube (yt-script, yt-shorts, yt-retention, yt-edit), ver o README da pasta
 - `.claude/skills/` : skills de cinema, em inglês, copiadas de https://github.com/AustinZ21/cinematic-skills (commit 0e5b3fe, licença MIT), a pedido do David (24/12/2026)
