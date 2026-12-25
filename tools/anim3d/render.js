@@ -7,7 +7,7 @@ const [, , url, out, tempos, lw, lh, ini] = process.argv;
 const width = +(lw || 1080), height = +(lh || 1920), off = +(ini || 0);
 (async () => {
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
-  const p = await b.newPage({ viewport: { width, height } });
+  const p = await b.newPage({ viewport: { width, height }, deviceScaleFactor: +(process.env.ESCALA || 1) });
   p.on('pageerror', e => { console.log('ERRO', e.message); process.exitCode = 1; });
   p.on('console', m => { if (m.type() === 'error') console.log('consola:', m.text()); });
   await p.goto(url);
