@@ -1,0 +1,100 @@
+{
+ "serie": "História da IA",
+ "numero": 3,
+ "titulo": "Teaser do Ep. 3 (futuro)",
+ "header": "HISTÓRIA DA IA · EP. 3",
+ "cenario": "futuro",
+ "vertical": true,
+ "music": 3,
+ "velocidade": 1.16,
+ "falas": [
+  {
+   "quem": "tabi",
+   "texto": "Nos anos sessenta, uma secretária pediu ao chefe para sair da sala. Queria ficar sozinha com um programa.",
+   "esq": "tiago",
+   "dir": "tabi",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "A secretária",
+    "sub": "MIT, anos 60",
+    "holo": "sala",
+    "sai": 2.2
+   }
+  },
+  {
+   "quem": "tiago",
+   "texto": "Que disparate. Comigo, isso nunca acontecia."
+  },
+  {
+   "quem": "tiago",
+   "texto": "Olá. Só ando um bocado cansado.",
+   "terminal": [
+    [
+     "pessoa",
+     "Olá. Só ando um bocado cansado."
+    ]
+   ],
+   "painel": {
+    "tipo": "terminal",
+    "topo": "SESSÃO COM ELIZA"
+   },
+   "rotulo": "Reconstituição em português"
+  },
+  {
+   "quem": null,
+   "dur": 2.4,
+   "terminal": [
+    [
+     "eliza",
+     "HÁ QUANTO TEMPO ANDAS CANSADO?"
+    ]
+   ],
+   "rotulo": "Reconstituição em português"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Desde que a minha mãe me liga todos os dias.",
+   "terminal": [
+    [
+     "pessoa",
+     "Desde que a minha mãe me liga todos os dias."
+    ]
+   ],
+   "clima": "confissao",
+   "gesto": "confessa"
+  },
+  {
+   "quem": null,
+   "dur": 2.4,
+   "terminal": [
+    [
+     "eliza",
+     "FALA-ME MAIS DA TUA FAMÍLIA."
+    ]
+   ],
+   "clima": "confissao"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Bem, é que... Tabi, podes sair um bocadinho?",
+   "clima": "confissao",
+   "plano": "perto",
+   "gesto": "confessa",
+   "pausa": 0.8
+  },
+  {
+   "quem": "tabi",
+   "texto": "ELIZA, o primeiro chatbot da história. O episódio completo já está no nosso canal de YouTube.",
+   "ecra": "check",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "EPISÓDIO 3 · JÁ NO YOUTUBE",
+    "titulo": "ELIZA",
+    "sub": "História da IA · @ia.no.dia.a.dia",
+    "holo": "eliza"
+   }
+  }
+ ],
+ "description": "\n\nCapítulos:\n\n\n"
+}

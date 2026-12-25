@@ -18,7 +18,7 @@ Formato conversa (todos os episódios; obrigatório para os episódios novos): o
 ecrã grande na parede onde aparece o painel; a câmara aproxima-se de quem fala e entra no ecrã nas cenas sem voz. Escreve
 episodio.mp4, legendas.srt, miniatura.png (imagem 3D) e a descrição com «Capítulos:». `tools/episodio_anim.py` (2D) fica como alternativa.
 
-**Cenário «futuro» (proposta de 24/12/2026, `ep03-eliza-futuro`, à espera da escolha do David):** com `"cenario": "futuro"` no
+**Cenário «futuro» (24/12/2026, usado no Ep. 3, `ep03-eliza-futuro`):** com `"cenario": "futuro"` no
 `episodio.json`, o mesmo episódio passa-se numa estação orbital, com ecrã holográfico e hologramas 3D (`tools/anim3d/futuro.js`).
 Nos painéis: `"holo"` (globo, computador, flores, sofa, mascara, livro, telefone, arquivo, neve, eliza) e, nos terminais, `"chave"`
 (palavras a destacar). Sem o campo, o estúdio habitual não muda.
@@ -40,7 +40,7 @@ Regras: factos históricos verificáveis (datas, nomes, obras), sem citações i
 |---|---|---|---|
 | 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Programado no Buffer (`ep01-turing`, formato conversa) | 2026-12-13 18:00 |
 | 2 | 1956: o verão de Dartmouth em que a IA ganhou nome | Programado no Buffer (`ep02-dartmouth`, 3D desenho animado; teaser 2D programado para 20/12 às 19h00 e 19h15) | 2026-12-20 18:00 |
-| 3 | 1966: ELIZA, o primeiro chatbot | Programado no Buffer (`ep03-eliza`, refeito em 3D desenho animado; teaser 2D programado para 27/12 às 19h00 e 19h15) | 2026-12-27 18:00 |
+| 3 | 1966: ELIZA, o primeiro chatbot | Programado no Buffer (`ep03-eliza-futuro`, versão reescrita no cenário «futuro», escolhida pelo David a 24/12; teaser vertical do mesmo cenário a 27/12 às 19h00 e 19h15). Versão anterior em `ep03-eliza`, não publicada | 2026-12-27 18:00 |
 | 4 | Os invernos da IA: promessas a mais, dinheiro a menos | Por produzir | |
 | 5 | Anos 80: os sistemas especialistas | Por produzir | |
 | 6 | 1997: Deep Blue vence Kasparov | Por produzir | |

@@ -10,6 +10,8 @@ para quem fala ou para o ecra, camara que se aproxima de quem fala e entra no ec
 Uso: python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]
 Escreve episodio.mp4, legendas.srt, miniatura.png (3D) e a descricao com «Capítulos:» no JSON.
 "cenario": "futuro" no JSON troca o estudio por uma estacao orbital com hologramas 3D (tools/anim3d/futuro.js; campos "holo" e "chave" nos paineis).
+Por fala, no cenario «futuro»: "plano" (perto, geral, holo, ecra), "clima": "confissao" (luz baixa); em qualquer cenario: "pausa" (s de silencio depois), "gesto".
+"vertical": true (so com o cenario «futuro») gera em 9:16, para teasers; sem miniatura.
 stills: uma imagem por fala em /tmp/ep3d_stills/ (+ miniatura), para rever antes do render (~25 min por episodio de 3,5 min).
 Requer Node + Playwright (Chromium) e three.js (`cd tools/anim3d && npm install`, automatico).
 """
@@ -56,7 +58,8 @@ def linha_temporal(spec):
         texto = voz.legenda(fl.get("texto", ""))
         falas.append(dict(estado, quem=fl.get("quem"), texto=texto, ini=t, dur=dur, audio=a, term=list(term),
                           rotulo=fl.get("rotulo"), novo=novo, gesto=fl.get("gesto") or (gesto(fl["quem"], texto, novo) if fl.get("quem") else None)))
-        t += dur + (0.35 if fl.get("quem") else 0.1)
+        falas[-1].update(clima=fl.get("clima"), plano=fl.get("plano"))
+        t += dur + fl.get("pausa", 0.35 if fl.get("quem") else 0.1)
     return falas, t + 1.2, caps, trocas
 
 
@@ -70,7 +73,8 @@ def main(path, modo="render"):
                      (os.path.join(DIR3D, "node_modules", "three", "examples", "jsm", "geometries", "RoundedBoxGeometry.js"), "RoundedBoxGeometry.js"),
                      (os.path.join(AQUI, "fonts", "Sora-800.ttf"), "Sora-800.ttf"), (os.path.join(AQUI, "fonts", "Sora-600.ttf"), "Sora-600.ttf")]:
         shutil.copy(src, f"{web}/{dst}")
-    futuro = spec.get("cenario") == "futuro"
+    futuro = spec.get("cenario") == "futuro"; vertical = bool(spec.get("vertical"))
+    lw, lh = ("1080", "1920") if vertical else ("1920", "1080")
     if futuro:
         shutil.copy(os.path.join(DIR3D, "futuro.js"), web)
         for n in ("DejaVuSansMono", "DejaVuSansMono-Bold"): shutil.copy(os.path.join(AQUI, "fonts", n + ".ttf"), web)
@@ -103,7 +107,7 @@ def main(path, modo="render"):
                      "rotulo": fl["rotulo"], "esq": fl["esq"], "dir": fl["dir"]})
         if futuro:
             t0p = next(f_["ini"] for f_ in falas if f_["painel"] is fl["painel"])
-            segs[-1].update(painel=fl["painel"], painelT0=t0p, term=fl["term"], novo=fl["novo"])
+            segs[-1].update(painel=fl["painel"], painelT0=t0p, term=fl["term"], novo=fl["novo"], clima=fl["clima"], plano=fl["plano"])
     pres = []
     for lado in ("esq", "dir"):
         cur = None
@@ -114,7 +118,7 @@ def main(path, modo="render"):
                 if cur: pres.append(cur)
         if cur: cur["t1"] = total + 5
     tl = {"dur": total, "header": spec["header"], "segs": segs, "presencas": pres, "elenco": sorted({p["nome"] for p in pres}),
-          "pan": pan, "pfps": PFPS, "trocas": trocas[1:], "cenario": spec.get("cenario")}
+          "pan": pan, "pfps": PFPS, "trocas": trocas[1:], "cenario": spec.get("cenario"), "vertical": vertical}
     json.dump(tl, open(f"{web}/tl.json", "w"), ensure_ascii=False)
     print(f"painel: {len(ids)} imagens unicas; duracao {total:.1f} s")
 
@@ -137,8 +141,8 @@ def main(path, modo="render"):
             out = "/tmp/ep3d_stills"; shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
             ts = [max(0.05, s["t0"] + (s["t1"] - s["t0"]) * 0.7) for s in segs]
             json.dump(ts, open(f"{WORK}/t.json", "w"))
-            subprocess.run(["node", os.path.join(DIR3D, "render.js"), url, out, f"{WORK}/t.json", "1920", "1080"], check=True, cwd=DIR3D)
-            fazer_miniatura(spec, url, t_min, os.path.join(pasta, "miniatura.png"))
+            subprocess.run(["node", os.path.join(DIR3D, "render.js"), url, out, f"{WORK}/t.json", lw, lh], check=True, cwd=DIR3D)
+            if not vertical: fazer_miniatura(spec, url, t_min, os.path.join(pasta, "miniatura.png"))
             print("stills", len(ts), "->", out, "| duracao", round(total, 1)); print("\n".join(linhas)); return
         out = f"{WORK}/fr"; os.makedirs(out)
         ts = [i / FPS for i in range(int(total * FPS))]
@@ -146,9 +150,9 @@ def main(path, modo="render"):
         procs = []
         for j, (a, b) in enumerate(partes):
             json.dump(ts[a:b], open(f"{WORK}/t{j}.json", "w"))
-            procs.append(subprocess.Popen(["node", os.path.join(DIR3D, "render.js"), url, out, f"{WORK}/t{j}.json", "1920", "1080", str(a)], cwd=DIR3D))
+            procs.append(subprocess.Popen(["node", os.path.join(DIR3D, "render.js"), url, out, f"{WORK}/t{j}.json", lw, lh, str(a)], cwd=DIR3D))
         if any(p.wait() for p in procs): sys.exit("falhou o render 3D")
-        fazer_miniatura(spec, url, t_min, os.path.join(pasta, "miniatura.png"))
+        if not vertical: fazer_miniatura(spec, url, t_min, os.path.join(pasta, "miniatura.png"))
     finally:
         srv.shutdown()
 
