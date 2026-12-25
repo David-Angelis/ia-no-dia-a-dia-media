@@ -23,6 +23,10 @@ episodio.mp4, legendas.srt, miniatura.png (imagem 3D) e a descrição com «Cap�
 Nos painéis: `"holo"` (globo, computador, flores, sofa, mascara, livro, telefone, arquivo, neve, eliza) e, nos terminais, `"chave"`
 (palavras a destacar). Sem o campo, o estúdio habitual não muda.
 
+**Intro (aprovada pelo David a 25/12/2026, para os vídeos longos novos das duas séries, «História da IA» e «IA à prova»):** depois do render,
+gerar com `python3 tools/intro.py gerar <pasta>` e colar com `python3 tools/intro.py longo ...` entre duas falas, 5 a 10 s depois do início.
+Acertar +2,6 s nas legendas e nos capítulos depois do corte. Os vídeos já programados ficam como estão.
+
 **Skills YouTube (OBRIGATÓRIAS em todos os episódios e Shorts a partir de agora, pedido do David; ver `README.md` e `tools/yt-skills/README.md`):**
 - Guião com o método yt-script: escrever 5 aberturas com as fórmulas de `tools/yt-skills/yt-script/hooks.json`, guardar as 2 melhores
   pelos 5 critérios (não pela nota do `hookscore.py`, que só lê inglês) e ficar com a mais forte. Os primeiros 15 s confirmam o título,
