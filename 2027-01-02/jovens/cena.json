@@ -1,0 +1,34 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.2,
+ "pausa": 0.45,
+ "cenario": "festa",
+ "aderecos": {"tiago": ["panela"], "tabi": ["chapeu"]},
+ "tristes": ["tiago", "rosa"],
+ "gancho": {"texto": "A IA [garantiu]!", "cor": "alerta", "som": "impacto"},
+ "falas": [
+  {"quem": "tiago", "esq": "tiago", "dir": "tabi", "gesto": "susto", "som": "lata", "pausa": 0.75,
+   "texto": "Comi doze sardinhas à meia-noite. Por causa da IA!", "destaque": ["doze", "sardinhas"]},
+  {"quem": "tabi", "som": "fanfarra", "ritmo": 1.42, "texto": "É a tradição! Começou com o rei Dom Sardinho Primeiro.", "destaque": ["sardinho"],
+   "imagem": {"svg": "rei.svg", "titulo": "D. Sardinho I, 1703"}},
+  {"quem": "tiago", "gesto": "puxa", "som": "lata", "texto": "E a panela na cabeça?", "destaque": ["panela"]},
+  {"quem": "tabi", "medidor": [["CERTEZA", 100], ["VERDADE", 0]], "texto": "Ideia da rainha. Dá sorte até março!", "destaque": ["março"]},
+  {"quem": "rosa", "centro": "rosa", "texto": "São doze passas, filho! A panela é para fazer barulho!", "destaque": ["passas", "barulho"]},
+  {"quem": "tiago", "texto": "Tabi, esse rei existiu?"},
+  {"quem": "tabi", "som_fim": "falha", "pausa": 1.2, "texto": "Excelente pergunta! Não existiu. Inventei-o agora.", "destaque": ["não", "existiu", "inventei-o"],
+   "imagem": {"svg": "rei.svg", "titulo": "D. Sardinho I, 1703", "carimbo": "INVENTADO!", "quando": 0.62}},
+  {"quem": "tabi", "titulo": "Isto é uma alucinação", "emoji": "warning", "gesto": "explica",
+   "texto": "Chama-se alucinação. A IA inventa, cheia de certezas. Confirma sempre!", "destaque": ["inventa", "confirma"]},
+  {"quem": "tiago", "gesto": "puxa", "som": "lata", "ritmo": 1.45, "texto": "E como é que eu tiro a panela?!", "destaque": ["panela"]},
+  {"quem": "tabi", "medidor": [["CERTEZA", 100], ["VERDADE", 0]], "ritmo": 1.32, "texto": "Fácil! O rei Dom Sardinho Segundo...", "destaque": ["segundo"]},
+  {"quem": "rosa", "gesto": "susto", "som": "lata", "texto": "Tabi!"}
+ ],
+ "fim": {"titulo": "O que é que a IA já te inventou?", "cta": "Segue @ia.no.dia.a.dia"},
+ "caption": "Doze sardinhas à meia-noite, uma panela na cabeça e um rei que nunca existiu 👑🐟\n\nD. Sardinho I é invenção nossa, mas o problema é real: às vezes a IA inventa nomes, datas e até fontes, e diz tudo com a mesma segurança. Chama-se alucinação.\n\nPorque acontece? Segundo a OpenAI, os modelos são treinados e avaliados de uma forma que premeia mais um palpite do que um «não sei».\n\nAntes de acreditares:\n1. Pede-lhe a fonte e abre-a. A fonte também pode ser inventada.\n2. Procura o mesmo facto noutro sítio de confiança.\n3. Desconfia dos pormenores perfeitos: nomes, datas, números.\n\nQual foi a maior invenção que a IA já te contou? Conta nos comentários 👇\n📩 Envia a quem acredita em tudo o que a IA diz.\n\nFonte: OpenAI, «Why language models hallucinate».\n\n#inteligenciaartificial #IA #humor #anonovo #portugal",
+ "short": {
+  "title": "Porque é que a IA inventa coisas? As 12 sardinhas do Tiago",
+  "text": "O Tiago comeu doze sardinhas à meia-noite porque a IA inventou uma tradição, com rei e tudo. Chama-se alucinação: confirma sempre. Segue @ia.no.dia.a.dia no Instagram.\n\n#inteligenciaartificial #humor #anonovo"
+ }
+}

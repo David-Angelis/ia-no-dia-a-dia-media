@@ -7,7 +7,7 @@ Requer: Node + Playwright (Chromium) e three.js: `cd tools/anim3d && npm install
 Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
   "header", "music", "velocidade", "fim": {"titulo", "cta", "fonte"}
   "ritmo" (opcional, por defeito 1.0): multiplica a duração das vozes (1.12 = 12 % mais lento) ; "pausa" (por defeito 0.3 s) entre falas
-  "cenario": "sala" (defeito) | "cozinha" | "escritorio" | "natal" (sala com árvore de Natal, luzes, presentes e neve na janela; o Tabi põe um gorro de Pai Natal)
+  "cenario": "sala" (defeito) | "cozinha" | "escritorio" | "festa" (sala no dia a seguir a passagem de ano) | "natal" (sala com árvore de Natal, luzes, presentes e neve na janela; o Tabi põe um gorro de Pai Natal)
   "gorro" (opcional): true/false força o gorro de Pai Natal do Tabi noutro cenário (por defeito só no cenário natal)
   falas[]: "quem", "texto", "esq", "dir", "telefone", "chamada" (como em anim.py; esq/dir/telefone passam as falas seguintes)
            "titulo": quando uma fala TRAZ um titulo, aparece um cartao lima no topo durante essa fala (o gancho da 1.a fala
@@ -27,6 +27,11 @@ Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
                     {"titulo": "...", "nota": "Reconstituição", "linhas": ["texto", "#frase escondida"], "revela": [0.4, 0.9]}
                     Uma linha com # e branca no branco ate um marcador lima a revelar entre essas fracoes da fala (sem "revela": ja revelada).
                     Modelo: 2027-01-04/jovens/cena.json.
+           "centro": terceira personagem, atras e ao meio (passa as falas seguintes, como esq/dir).
+           "imagem": {"svg": "ficheiro.svg" (na pasta do cena.json), "titulo": "...", "nota": "...", "carimbo": "INVENTADO!" (opcional)}: quadro grande no ecra.
+           "medidor": [["CERTEZA", 100], ["VERDADE", 0]]: barras no topo, em vez do cartao.
+           "som": "lata" | "fanfarra" | "falha" antes da fala ; "som_fim": o mesmo, no fim ; "pausa": silencio (s) depois desta fala ; "ritmo": so para esta fala ; "gesto": "puxa" (maos na cabeca, a puxar a panela).
+  "aderecos" (opcional): {"tiago": ["panela"], "tabi": ["chapeu"]} ; "tristes": ["tiago"] (boca triste quando se cala). Modelo destes campos (e do cenario "festa"): 2027-01-02/jovens/cena.json.
   "jogo" (opcional, Reels em formato jogo de video): {"vidas": 3}. Mostra no topo as vidas (coracoes) e a pontuacao (★).
            Em cada fala, opcional: "nivel": "NÍVEL 1" (bandeira grande ao comecar a fala, com som), "pontos": 100 (a pontuacao
            sobe com «+100», clarao lima e som de moeda), "vida": -1 (um coracao parte-se, clarao vermelho, «-1 VIDA», som de erro).
@@ -44,7 +49,7 @@ FPS = 30
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DIR3D = os.path.join(AQUI, "anim3d")
 WORK = "/tmp/anim3d_work"
-X = {"esq": -1.15, "dir": 1.15}
+X = {"esq": -1.15, "dir": 1.15, "centro": 0}
 PARAGEM = {"para", "com", "uma", "que", "não", "nao", "dos", "das", "aos", "num", "numa", "teu", "tua", "isto", "isso", "mais", "como", "pelo", "pela"}
 
 
@@ -95,20 +100,20 @@ def tempos_palavras(a, ws, t, sr=44100):
     return out
 
 
-def linha_temporal(spec):
+def linha_temporal(spec, pasta="."):
     vel = spec.get("velocidade", 1.12)
     header = spec.get("header", "IA NO DIA A DIA")
     burla = "BURLA" in header.upper()
-    estado = {"esq": None, "dir": None, "telefone": []}
+    estado = {"esq": None, "dir": None, "centro": None, "telefone": []}
     ritmo, pausa = spec.get("ritmo", 1.0), spec.get("pausa", 0.3)  # ritmo > 1: vozes mais lentas ; pausa: silêncio entre falas
     segs, audios, t = [], [], 0.15
     for i, fl in enumerate(spec["falas"]):
-        mudou = segs and any(l in fl and fl[l] != estado[l] for l in ("esq", "dir"))
+        mudou = segs and any(l in fl and fl[l] != estado[l] for l in ("esq", "dir", "centro"))
         if mudou: t += 0.55  # tempo para a personagem nova entrar
         for k in estado:
             if k in fl: estado[k] = fl[k]
         q = fl["quem"]
-        a = anim.gerar_voz(q, fl["texto"], round(anim.VEL.get(q, vel) * ritmo, 3))
+        a = anim.gerar_voz(q, fl["texto"], round(anim.VEL.get(q, vel) * fl.get("ritmo", ritmo), 3))
         d = len(a) / 44100
         texto = voz.legenda(fl["texto"])
         card = None
@@ -124,13 +129,14 @@ def linha_temporal(spec):
         if i == 0 and words: words[0]["t0"] = 0  # gancho visivel logo no 1.o quadro
         segs.append({"quem": q, "t0": t, "t1": t + d, "env": anim.envelope(a).tolist(), "words": words, "card": card,
                      "gesto": gesto, "telefone": list(estado["telefone"]), "chamada": fl.get("chamada") if isinstance(fl.get("chamada"), str) else ("CHAMADA" if fl.get("chamada") else None),
-                     "esq": estado["esq"], "dir": estado["dir"], "documento": fl.get("documento"), "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None})
+                     "esq": estado["esq"], "dir": estado["dir"], "centro": estado["centro"], "documento": fl.get("documento"), "medidor": fl.get("medidor"), "som": fl.get("som"), "som_fim": fl.get("som_fim"),
+                     "imagem": dict(fl["imagem"], svg=open(os.path.join(pasta, fl["imagem"]["svg"])).read()) if fl.get("imagem") else None, "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None})
         audios.append((t, a))
-        t += d + pausa
+        t += d + fl.get("pausa", pausa)
     total = t + 2.2
     # presencas (quem esta em cada lado e quando)
     pres = []
-    for lado in ("esq", "dir"):
+    for lado in ("esq", "dir", "centro"):
         cur = None
         for i, s in enumerate(segs):
             if s[lado] != (cur and cur["nome"]):
@@ -141,10 +147,10 @@ def linha_temporal(spec):
     # planos de camara
     planos, conta = [], {}
     for i, s in enumerate(segs):
-        x = X["esq"] if s["quem"] == s["esq"] else X["dir"]
+        x = next((X[l] for l in ("esq", "centro") if s["quem"] == s[l]), X["dir"])
         ini = 0 if i == 0 else s["t0"] - 0.3
         fim = segs[i + 1]["t0"] - 0.3 if i + 1 < len(segs) else s["t1"] + 0.1
-        if s["documento"]:
+        if s["documento"] or s["imagem"]:
             seq = ["D"]
         elif s["gesto"] == "festa":
             seq = ["W"]
@@ -152,7 +158,7 @@ def linha_temporal(spec):
             n = conta.get(s["quem"], 0); conta[s["quem"]] = n + 1
             alt = ("A", "O") if s["quem"] == "tabi" else ("A", "B")
             seq = [alt[(n + j) % 2] for j in range(max(1, int(np.ceil((fim - ini) / 2.6))))]  # um corte, no maximo, a cada 2,6 s
-            if i == 0 and spec.get("gancho"): seq = ["G", "A"] if fim - ini > 1.8 else ["G"]
+            if i == 0 and spec.get("gancho"): g0 = "H" if "panela" in spec.get("aderecos", {}).get(s["quem"], []) else "G"; seq = [g0] if g0 == "H" or fim - ini <= 1.8 else ["G", "A"]
         passo = (fim - ini) / len(seq)
         for j, tp in enumerate(seq):
             planos.append({"t0": ini + j * passo, "t1": ini + (j + 1) * passo, "tipo": tp, "x": x})
@@ -170,7 +176,7 @@ def linha_temporal(spec):
         jogo = {"vidas": spec["jogo"].get("vidas", 3), "coracao": emoji.svg("red-heart", 74), "eventos": ev}
     elenco = sorted({p["nome"] for p in pres})
     tl = {"dur": total, "header": header, "cenario": spec.get("cenario", "sala"), "gorro": spec.get("gorro"), "fim": spec["fim"], "segs": segs, "gancho": spec.get("gancho"),
-          "presencas": pres, "planos": planos, "elenco": elenco, "jogo": jogo}
+          "presencas": pres, "planos": planos, "elenco": elenco, "aderecos": spec.get("aderecos", {}), "tristes": spec.get("tristes", []), "jogo": jogo}
     return tl, audios
 
 
@@ -199,6 +205,21 @@ def som_jogo(tipo, sr=44100):
     return np.concatenate([nota(f, d) for f, d in seq]).astype(np.float32)
 
 
+def som_comico(tipo, sr=44100):
+    """Efeitos comicos originais (sintetizados): panela, fanfarra, falhanco."""
+    def metal(f, d, vol):
+        t = np.arange(int(d * sr)) / sr
+        return vol * sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * q) for k, a, q in ((1, .5, 9), (2.76, .35, 12), (5.4, .25, 18), (8.9, .15, 26)))
+    def sopro(f0, f1, d, vol=.09):
+        t = np.arange(int(d * sr)) / sr; f = (f0 + (f1 - f0) * (t / d) ** 2) * (1 + .012 * np.sin(2 * np.pi * 6 * t))
+        fase = 2 * np.pi * np.cumsum(f) / sr
+        return vol * sum(np.sin(k * fase) / k for k in range(1, 7)) * np.minimum(1, t * 50) * np.minimum(1, (d - t) * 18)
+    if tipo == "lata": seq = [metal(620, .11, .34), metal(560, .6, .28)]
+    elif tipo == "fanfarra": seq = [sopro(392, 392, .11), sopro(523, 523, .11), sopro(659, 659, .11), sopro(784, 784, .42)]
+    else: seq = [sopro(311, 311, .24), sopro(294, 294, .24), sopro(262, 208, .62)]
+    return np.concatenate(seq).astype(np.float32)
+
+
 def servidor(pasta):
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a): pass
@@ -210,7 +231,7 @@ def servidor(pasta):
 def main(path, modo="render"):
     spec = json.load(open(path)); pasta = os.path.dirname(os.path.abspath(path))
     preparar_node()
-    tl, audios = linha_temporal(spec)
+    tl, audios = linha_temporal(spec, pasta)
     shutil.rmtree(f"{WORK}/web", ignore_errors=True); os.makedirs(f"{WORK}/web")
     shutil.copy(os.path.join(DIR3D, "cena.html"), f"{WORK}/web/index.html")
     shutil.copy(os.path.join(DIR3D, "node_modules", "three", "build", "three.module.js"), f"{WORK}/web/")
@@ -223,11 +244,14 @@ def main(path, modo="render"):
         ts = [i / FPS for i in range(int(tl["dur"] * FPS))]
         out = f"{WORK}/fr"
     shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
-    json.dump(ts, open(f"{WORK}/tempos.json", "w"))
     srv = servidor(f"{WORK}/web")
     try:
-        subprocess.run(["node", os.path.join(DIR3D, "render.js"), f"http://127.0.0.1:{srv.server_address[1]}/index.html", out, f"{WORK}/tempos.json"],
-                       check=True, cwd=DIR3D)
+        n = min(os.cpu_count() or 1, 4) if len(ts) > 40 else 1  # varios Chromium em paralelo, cada um com um bloco de quadros
+        passo, procs = -(-len(ts) // n), []
+        for k in range(n):
+            tp = f"{WORK}/tempos{k}.json"; json.dump(ts[k * passo:(k + 1) * passo], open(tp, "w"))
+            procs.append(subprocess.Popen(["node", os.path.join(DIR3D, "render.js"), f"http://127.0.0.1:{srv.server_address[1]}/index.html", out, tp, "1080", "1920", str(k * passo)], cwd=DIR3D))
+        if any([p.wait() for p in procs]): raise RuntimeError("render.js falhou")
     finally:
         srv.shutdown()
     if modo == "stills":
@@ -237,6 +261,12 @@ def main(path, modo="render"):
         i = int(t0 * sr); mix[i:i + len(a)] += a[: len(mix) - i]
     if spec.get("gancho"):
         fx = som_gancho(spec["gancho"].get("som", "impacto")); mix[:len(fx)] += fx[:len(mix)]
+    for s in tl["segs"]:
+        if s["som"]:
+            fx = som_comico(s["som"]); avanco = 0.72 if s["som"] == "fanfarra" else 0.2  # antes da voz, para nao a tapar
+            i = int(max(0, s["t0"] - avanco) * sr); mix[i:i + len(fx)] += fx[: max(0, len(mix) - i)]
+        if s["som_fim"]:
+            fx = som_comico(s["som_fim"]); i = int((s["t1"] + 0.05) * sr); mix[i:i + len(fx)] += fx[: max(0, len(mix) - i)]
     if tl.get("jogo"):
         for e in tl["jogo"]["eventos"]:
             fx = som_jogo("pontos" if e.get("pontos") else "vida" if e.get("vida") else "nivel")
