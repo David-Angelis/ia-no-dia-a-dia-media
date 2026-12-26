@@ -30,7 +30,7 @@ Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
            "centro": terceira personagem, atras e ao meio (passa as falas seguintes, como esq/dir).
            "imagem": {"svg": "ficheiro.svg" (na pasta do cena.json), "titulo": "...", "nota": "...", "carimbo": "INVENTADO!" (opcional)}: quadro grande no ecra.
            "medidor": [["CERTEZA", 100], ["VERDADE", 0]]: barras no topo, em vez do cartao.
-           "som": "lata" | "fanfarra" | "falha" antes da fala ; "som_fim": o mesmo, no fim ; "pausa": silencio (s) depois desta fala ; "gesto": "puxa" (maos na cabeca, a puxar a panela).
+           "som": "lata" | "fanfarra" | "falha" antes da fala ; "som_fim": o mesmo, no fim ; "pausa": silencio (s) depois desta fala ; "ritmo": so para esta fala ; "gesto": "puxa" (maos na cabeca, a puxar a panela).
   "aderecos" (opcional): {"tiago": ["panela"], "tabi": ["chapeu"]} ; "tristes": ["tiago"] (boca triste quando se cala). Modelo destes campos (e do cenario "festa"): 2027-01-02/jovens/cena.json.
   "jogo" (opcional, Reels em formato jogo de video): {"vidas": 3}. Mostra no topo as vidas (coracoes) e a pontuacao (★).
            Em cada fala, opcional: "nivel": "NÍVEL 1" (bandeira grande ao comecar a fala, com som), "pontos": 100 (a pontuacao
@@ -113,7 +113,7 @@ def linha_temporal(spec, pasta="."):
         for k in estado:
             if k in fl: estado[k] = fl[k]
         q = fl["quem"]
-        a = anim.gerar_voz(q, fl["texto"], round(anim.VEL.get(q, vel) * ritmo, 3))
+        a = anim.gerar_voz(q, fl["texto"], round(anim.VEL.get(q, vel) * fl.get("ritmo", ritmo), 3))
         d = len(a) / 44100
         texto = voz.legenda(fl["texto"])
         card = None
