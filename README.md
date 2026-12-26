@@ -26,6 +26,7 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
 - `.claude/skills/` : skills de cinema, em inglês, copiadas de https://github.com/AustinZ21/cinematic-skills (commit 0e5b3fe, licença MIT), a pedido do David (24/12/2026)
   - `shot-director` : planear, escrever e rever planos e movimentos de câmara (só texto, sem dependências)
   - `still-to-film` : transformar imagens fixas em vídeo com profundidade (requer PyTorch, Transformers, SciPy, OpenCV, FFmpeg e Node). ATENÇÃO: o modelo de profundidade por omissão (Depth Anything V2 Large) tem licença não comercial
+  - `controlo-voz` : skill própria, em português; compara a voz de um vídeo com o guião e mede a velocidade (requer faster-whisper e FFmpeg)
 - `TEMAS.md` : historico dos temas publicados, para nao repetir
 
 ## YouTube: skills obrigatórias (pedido do David, 23/12/2026)
