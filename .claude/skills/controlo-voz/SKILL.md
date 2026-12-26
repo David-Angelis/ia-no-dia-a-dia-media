@@ -44,6 +44,10 @@ A síntese varia de uma geração para outra: uma fala boa pode piorar quando é
 A velocidade sozinha não prevê a opinião do David: a versão que achou rápida é mais lenta do que Shorts que aprovou.
 Os 7 são um limite provisório; ajustá-lo quando houver mais opiniões. Juntar aqui cada vídeo sobre o qual ele se pronuncie.
 
+Nas doze sardinhas (versão 2), o David ouviu três falas assinaladas: confirmou o erro numa («Não.» soava a «bom»)
+e achou as outras duas claras («São doze passas, filho!» e «Fácil! O rei Dom Sardinho Segundo...»).
+Um «Não.» isolado sai mal com esta voz, mesmo mais devagar; «Não existiu.» foi bem transcrito pelos dois modelos.
+
 ## Limites
 
 - Não avalia o sotaque, o tom nem a graça. Uma palavra reconhecida pode soar mal: o ouvido do David decide.
