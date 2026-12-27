@@ -18,6 +18,7 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
   - `python3 tools/retro.py <pasta>/cena.json [stills]` : jogo de plataformas retro em pixel art original (o Tiago entra na televisão; inimigos = burlas); modelo: `exemplos/retro/cena.json`
   - Modo jogo (vidas, pontos, «NÍVEL», sons de 8 bits): campo `jogo` do `cena.json`; modelo: `exemplos/modo-jogo/cena.json`
   - Abertura de impacto: campo `gancho` do `cena.json` (texto gigante, vinheta, som, grande plano); modelos: `2026-12-19/cena.json` e `2026-12-21/cena.json`
+  - Primeira fala (regra aprovada pelo David, 27/12/2026): começar pela frase mais intrigante do Reel, o problema já a acontecer, e nunca pela resposta. O contexto vem na 2.ª fala. O som do gancho entra logo no primeiro segundo
   - `python3 tools/intro.py` : intro de 2,6 s dos vídeos longos do YouTube, depois do gancho (aprovada pelo David a 25/12/2026). Reels e Shorts ficam sem intro, logótipo ou assinatura
 - `youtube/` : serie semanal «Historia da IA» (ver `youtube/SERIE.md`): episodio 16:9 + miniatura + teaser com voz
   - `python3 tools/youtube.py youtube/epNN-tema/episodio.json`
