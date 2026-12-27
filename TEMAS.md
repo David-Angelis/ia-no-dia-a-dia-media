@@ -42,7 +42,7 @@
 | 2026-12-31 (qui, 19h00 adultos telemóvel) | Fim de ano | – | Mensagem de Ano Novo para o grupo da família: rascunho da IA + memória da avó (Rosa, telemóvel, 22 s) |
 | 2027-01-01 (sex, feriado, 12h30 jovens 3D) | Votos de Ano Novo | – | Feliz 2027: o Tiago acorda o Tabi, a avó Rosa adormeceu antes das passas, a resolução do Tabi é aprender a dançar (Tiago + Rosa + Tabi, 3D, cenário natal) |
 | 2027-01-01 (sex, feriado, 19h00 adultos telemóvel) | Alerta burla · IA | – | Quishing: mensagem de «empresa de portagens» com QR code para pagar 2,40 € e «último aviso»; a Ana pergunta à IA (Ana, telemóvel, 25 s) |
-| 2027-01-02 (sáb, 19h00 adultos telemóvel) | IA no dia a dia | – | Manual em alemão? Foto da página + «explica-me em português de Portugal», e confirmar a segurança no site da marca (Ana + Tabi, telemóvel, 28 s) |
+| 2027-01-02 (sáb, 19h00 adultos telemóvel) | IA no dia a dia | – | Não para de apitar! Manual em alemão: foto da página + «explica-me em português de Portugal», e confirmar a segurança no site da marca (Ana + Tabi, telemóvel, 28 s) |
 | 2027-01-03 (dom, 12h30 jovens 3D) | IA na escola | – | Amanhã há aulas e esqueci tudo! Resumo dos sumários + 5 perguntas sem espreitar (Tiago, 3D, cenário sala) |
 | 2027-01-03 (dom, 19h00 adultos telemóvel) | Primeiros passos | – | Para usar a IA tenho de pagar? Versões grátis (ChatGPT, Gemini) e «responde em português de Portugal» (Rosa + Ana, telemóvel, 26 s). Sem episódio YouTube neste domingo: Ep. 4 agendado para 17/01 |
 

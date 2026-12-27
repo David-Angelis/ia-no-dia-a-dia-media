@@ -8,9 +8,10 @@
  "numero": "online",
  "estado_ia": "a ler a foto",
  "gancho": {
-  "texto": "Manual em [alemão]?",
+  "texto": "Não para de [apitar]!",
   "cor": "alerta",
-  "som": "alarme"
+  "som": "alarme",
+  "volume": 0.4
  },
  "falas": [
   {
@@ -19,16 +20,16 @@
    "msgs": [
     [
      "eu",
-     "Comprei uma fritadeira de ar. O manual está todo em alemão!"
+     "Toquei em todos os botões da fritadeira nova. Agora apita sem parar 😅"
     ],
     [
      "eles",
-     "E tu sabes alemão?"
+     "E o manual, que diz?"
     ]
    ],
-   "texto": "Socorro! O manual está em alemão.",
+   "texto": "Socorro! Toquei em todos os botões e agora apita sem parar.",
    "destaque": [
-    "alemão"
+    "apitar"
    ]
   },
   {
@@ -36,10 +37,13 @@
    "msgs": [
     [
      "eu",
-     "Não. Toquei em todos os botões e agora apita sem parar 😅"
+     "Está todo em alemão!"
     ]
    ],
-   "texto": "Toquei em todos os botões. Agora não para de apitar!"
+   "texto": "E o manual está todo em alemão.",
+   "destaque": [
+    "alemão"
+   ]
   },
   {
    "quem": "tabi",
@@ -54,10 +58,10 @@
      "Explica-me isto em português de Portugal, passo a passo."
     ]
    ],
-   "titulo": "Tira uma foto à página",
+   "titulo": "Envia uma foto da página",
    "emoji": "camera",
    "coracao": true,
-   "texto": "Tira uma foto à página e pede a tradução em português.",
+   "texto": "Envia uma foto da página e pede a tradução em português.",
    "destaque": [
     "foto",
     "tradução"
