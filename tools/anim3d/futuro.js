@@ -1,8 +1,9 @@
 // Cenario «futuro» dos episodios 3D (campo "cenario": "futuro" no episodio.json).
 // Estacao orbital com a Terra a janela, ecra holografico e hologramas 3D no lugar dos paineis ilustrados.
 // Usado por episodio.html; tudo depende so do instante t (render em paralelo, sem estado).
-// Paineis: terminal ("chave": palavras a destacar), titulo, texto. "holo": globo, computador, flores, sofa,
-//   sala (a secretaria e o chefe que sai; "sai": segundos, por omissao na 2.a fala do painel), mascara, livro, telefone, arquivo, neve; o nucleo da ELIZA aparece nos terminais e com "holo": "eliza".
+// Paineis: terminal ("chave": palavras a destacar; "memoria": texto a direita; "nucleo": false esconde a ELIZA), "grande": true (texto enorme), "conta": [de, ate], titulo, texto. "holo": globo, computador, flores, sofa,
+//   sala (a secretaria e o chefe que sai; "sai": segundos, por omissao na 2.a fala do painel), mascara, livro, telefone, arquivo, neve,
+//   promessa ("capa"), moedas ("modo": derrete|gelo), mala ("modo": cheia|engolida|vazia), relatorio ("vistos": segundos de cada linha), freddy, relogio, tv, luzes, sombra, torradeira ("modo": queimada); o nucleo da ELIZA aparece nos terminais e com "holo": "eliza".
 import * as THREE from 'three';
 
 let EY = 3.75; const EZ = -2.6, EW = 7.2, EH = 3.9;
@@ -109,7 +110,7 @@ export async function criar({ sc, TL, tex, r, hemi, sun }) {
   function terminal(p, term, t) {
     g2.fillStyle = 'rgba(92,225,255,.16)'; g2.fillRect(12, 34, CW - 24, 62); g2.textBaseline = 'middle'; g2.textAlign = 'left';
     g2.font = '700 30px Mono'; g2.fillStyle = CIANO; g2.fillText(p.topo || 'TERMINAL', 56, 66);
-    g2.textAlign = 'right'; g2.fillStyle = 'rgba(200,225,255,.8)'; g2.fillText('MEMÓRIA 1966', CW - 56, 66); g2.textAlign = 'left';
+    g2.textAlign = 'right'; g2.fillStyle = 'rgba(200,225,255,.8)'; g2.fillText(p.memoria || 'MEMÓRIA 1966', CW - 56, 66); g2.textAlign = 'left';
     const ls = [], max = CW * .67;
     for (const [quem, txt, ini, fim] of term) {
       if (t < ini) continue; const n = t >= fim ? txt.length : Math.floor(txt.length * (t - ini) / Math.max(.01, fim - ini)), el = quem !== 'pessoa';
@@ -142,7 +143,8 @@ export async function criar({ sc, TL, tex, r, hemi, sun }) {
   function textos(p, u) {
     const comHolo = p.holo && p.holo !== 'neve', k = ease(u / .5), max = CW - 140; g2.textAlign = 'center'; g2.textBaseline = 'middle'; g2.globalAlpha = k;
     const bl = []; const junta = (s, f, c, e) => { if (!s) return; g2.font = f; for (const l of quebra(s, max)) bl.push([l, f, c, e]) };
-    junta(p.kicker, '800 38px Sora', LIMA, 66); junta(p.titulo || p.topo, `800 ${p.holo === 'eliza' ? 128 : comHolo ? 66 : 108}px Sora`, BRANCO, p.holo === 'eliza' ? 140 : comHolo ? 84 : 132); junta(p.sub, '600 40px Sora', CIANO, 58);
+    junta(p.kicker, '800 38px Sora', LIMA, 66); const tit = p.conta ? String(Math.round(p.conta[0] + (p.conta[1] - p.conta[0]) * ease((u - .3) / 2.2))) : p.titulo || p.topo;
+    junta(tit, `800 ${p.grande ? 250 : p.holo === 'eliza' ? 128 : comHolo ? 66 : 108}px Sora`, p.grande ? LIMA : BRANCO, p.grande ? 260 : p.holo === 'eliza' ? 140 : comHolo ? 84 : 132); junta(p.sub, '600 40px Sora', CIANO, 58);
     const alt = bl.reduce((a, b) => a + b[3], 0); let y = comHolo ? 48 : CH / 2 - alt / 2;
     for (const [l, f, c, e] of bl) { g2.font = f; g2.fillStyle = c; brilhar(c === BRANCO ? '#4FA8FF' : c, 18); g2.fillText(l, CW / 2, y + e / 2 + (1 - k) * 20); y += e }
     g2.shadowBlur = 0; g2.globalAlpha = 1;
@@ -249,6 +251,100 @@ export async function criar({ sc, TL, tex, r, hemi, sun }) {
     const pm = new THREE.PointsMaterial({ map: halo, size: .2, color: '#E8F6FF', transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }); const p = new THREE.Points(geo, pm); p.frustumCulled = false; g.add(p);
     H.neve.anim = t => { const a = geo.attributes.position; base.forEach(([x, y, z, v], i) => a.setXYZ(i, x + Math.sin(t * .8 + i) * .15, 2.6 - ((y + t * v) % 5), z)); a.needsUpdate = true };
   }
+  // ---------- Ep. 4: dinheiro, promessas e robos ----------
+  const cxa = (g, w, h, d, x, y, z, m = HC, l = TC) => ho(new THREE.BoxGeometry(w, h, d), m, g, [x, y, z], null, l);
+  const nota = tex(240, 110, c => { c.fillStyle = '#BFF03A'; c.fillRect(0, 0, 240, 110); c.strokeStyle = NOITE; c.lineWidth = 7; c.strokeRect(9, 9, 222, 92); c.beginPath(); c.arc(120, 55, 28, 0, 7); c.stroke(); c.fillStyle = NOITE; c.font = '800 38px Sora'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('$', 120, 57) });
+  { // livro com a promessa de 1960
+    const g = novo('promessa'); ho(new THREE.BoxGeometry(1.6, 2.0, .3), HB, g, [0, 0, 0], null, TC);
+    const capas = [['20', 'anos'], ['1960', '']].map(([a, b]) => tex(420, 540, c => { c.fillStyle = 'rgba(47,91,255,.75)'; c.fillRect(0, 0, 420, 540); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = LIMA; c.font = `800 ${b ? 210 : 150}px Sora`; c.fillText(a, 210, b ? 215 : 270); c.fillStyle = BRANCO; c.font = '800 84px Sora'; c.fillText(b, 210, 385) }));
+    const f = por(new THREE.PlaneGeometry(1.46, 1.86), basico('#FFFFFF', { map: capas[0], transparent: true }), g, [0, 0, .16]);
+    H.promessa.anim = (t, u, v, p) => { f.material.map = capas[p.capa || 0]; const k = p.capa ? ease(u / .7) : 1; g.rotation.y = Math.sin(t * .6) * .3 + (1 - k) * 4 };
+  }
+  { // pilha de moedas: derrete ou congela
+    const g = novo('moedas'), q = acaso(9), ms = [];
+    const ouro = basico('#FFD34D'), aro = basico('#C98A12'), geo = new THREE.CylinderGeometry(.3, .3, .11, 28), ag = new THREE.CylinderGeometry(.305, .305, .035, 28), alt = [5, 9, 13, 10, 6];
+    alt.forEach((n, c) => { for (let i = 0; i < n; i++) { const m = new THREE.Group(); g.add(m); por(geo, ouro, m); por(ag, aro, m); m.position.set((c - 2) * .66 + (q() - .5) * .06, -.95 + i * .135, (c % 2) * .2); m.userData = { y: m.position.y, i, c, r: q() }; ms.push(m) } });
+    const gelo = ho(new THREE.BoxGeometry(3.5, 2.1, 1.1), new THREE.MeshBasicMaterial({ color: '#A8E4FF', transparent: true, opacity: .32, depthWrite: false }), g, [0, -.02, .1], null, TB);
+    H.moedas.anim = (t, u, v, p) => { g.rotation.y = Math.sin(t * .5) * .2; const fz = p.modo === 'gelo'; gelo.visible = fz; gelo.scale.y = fz ? Math.max(.01, ease((u - .8) / 1.4)) : 1; gelo.position.y = -1.07 + 1.05 * gelo.scale.y;
+      ms.forEach(m => { const d = m.userData, n = alt[d.c], k = p.modo === 'derrete' ? cl((u - 1.2 - (n - d.i) * .28 - d.c * .12) / .5) : fz && d.i > 2 ? 1 : 0; m.visible = k < 1; m.position.y = d.y + k * .5; m.scale.setScalar(1 - k); m.rotation.y = k * 4 }) };
+  }
+  { // mala de dinheiro
+    const g = novo('mala'), c = new THREE.Group(); g.add(c); const HM = pele('#FFB45C', 1.6), TM = tr('#FFC77A');
+    cxa(c, 2.3, .55, 1.3, 0, -.6, 0, HM, TM); const tampa = new THREE.Group(); tampa.position.set(0, -.32, -.65); c.add(tampa); cxa(tampa, 2.3, 1.25, .16, 0, .62, 0, HM, TM);
+    por(new THREE.TorusGeometry(.22, .045, 8, 24, Math.PI), basico('#FFC77A'), c, [0, -.62, .68], [Math.PI / 2, 0, 0]);
+    const ns = []; for (let i = 0; i < 12; i++) { const n = por(new THREE.BoxGeometry(.62, .16, .36), [0, 1, 2, 3, 4, 5].map(f => basico(f === 2 || f === 4 ? '#FFFFFF' : '#7FA81E', f === 2 || f === 4 ? { map: nota } : {})), c, [(i % 3 - 1) * .7, -.42 + Math.floor(i / 6) * .18, (Math.floor(i / 3) % 2 - .5) * .46]); ns.push(n) }
+    const mosca = brilho('#FFFFFF', .2, .9, c, [0, 0, 0]);
+    H.mala.anim = (t, u, v, p) => { const m = p.modo || 'cheia', e = m === 'engolida' ? cl((u - 1.0) / 1.3) : 0; g.rotation.set(.32, Math.sin(t * .5) * .3, 0); ns.forEach(n => n.visible = m !== 'vazia');
+      tampa.rotation.x = m === 'vazia' ? 1.45 * ease((u - 2.6) / .7) - .25 : m === 'engolida' ? 1.45 * ease((u - .3) / .6) - .25 : -.25 + 1.45 * (1 - ease((u - .2) / .8));
+      c.position.set(0, e * e * 1.0, -e * e * 2.2); c.scale.setScalar(Math.max(.001, 1 - e * e)); c.rotation.z = e * e * 5;
+      mosca.visible = m === 'vazia'; mosca.position.set(Math.sin(t * 3) * .7, .15 + Math.sin(t * 5.3) * .25, .3) };
+  }
+  { // relatorio com tres conclusoes que se assinalam
+    const g = novo('relatorio'); const can2 = document.createElement('canvas'); can2.width = 760; can2.height = 520; const c = can2.getContext('2d'), tx = new THREE.CanvasTexture(can2); tx.colorSpace = THREE.SRGBColorSpace;
+    por(new THREE.PlaneGeometry(3.3, 2.26), basico('#FFFFFF', { map: tx, transparent: true }), g);
+    H.relatorio.anim = (t, u, v, p) => { g.rotation.y = Math.sin(t * .5) * .12; c.clearRect(0, 0, 760, 520); c.fillStyle = '#EEF3FF'; c.beginPath(); c.roundRect(6, 6, 748, 508, 22); c.fill(); c.textBaseline = 'middle'; c.textAlign = 'left';
+      c.fillStyle = '#2F5BFF'; c.fillRect(6, 40, 748, 78); c.fillStyle = BRANCO; c.font = '800 46px Sora'; c.fillText('RELATÓRIO · 1966', 44, 80);
+      if (!p.vistos) { c.fillStyle = '#9FB0E0'; for (let i = 0; i < 6; i++) c.fillRect(44, 166 + i * 54, (i % 3 === 2 ? 420 : 660) * ease((u - .3 - i * .22) / .5), 20) }
+      else ['Mais lenta', 'Mais cara', 'Menos exata'].forEach((s, i) => { const k = ease((u - p.vistos[i]) / .3), y = 190 + i * 115; c.strokeStyle = NOITE; c.lineWidth = 7; c.strokeRect(48, y - 32, 64, 64); c.globalAlpha = .28 + .72 * k; c.fillStyle = NOITE; c.font = '800 60px Sora'; c.fillText(s, 150, y + 2); c.globalAlpha = 1; if (k > 0) { c.strokeStyle = '#E8264A'; c.lineWidth = 15; c.lineCap = 'round'; c.beginPath(); c.moveTo(56, y - 24); c.lineTo(56 + 48 * k, y - 24 + 48 * k); c.moveTo(104, y - 24); c.lineTo(104 - 48 * k, y - 24 + 48 * k); c.stroke() } });
+      tx.needsUpdate = true };
+  }
+  { // Freddy: camaras, uma pinca e um carrinho de madeira por montar
+    const g = novo('freddy'); for (const x of [-1.75, 1.75]) cxa(g, .14, 2.3, .14, x, .05, -.3); cxa(g, 3.7, .16, .2, 0, 1.12, -.3); cxa(g, 4.0, .07, 1.5, 0, -1.1, 0, HB);
+    const br = new THREE.Group(); g.add(br); cxa(br, .34, .3, .3, 0, 1.12, 0, HL, TL_); const haste = por(new THREE.CylinderGeometry(.05, .05, 1, 12), basico(LIMA), br); const mao = new THREE.Group(); br.add(mao); cxa(mao, .46, .12, .24, 0, 0, 0, HL, TL_); const dd = [-1, 1].map(s => cxa(mao, .07, .34, .2, s * .2, -.2, 0, HL, TL_));
+    for (const s of [-1, 1]) { const o = new THREE.Group(); o.position.set(s * 1.3, .82, .1); g.add(o); cxa(o, .3, .22, .4, 0, 0, 0, HB); por(new THREE.SphereGeometry(.1, 16, 12), basico(BRANCO), o, [0, 0, .22]); por(new THREE.SphereGeometry(.05, 12, 8), basico(NOITE), o, [0, 0, .31]) }
+    const mad = basico('#FFB45C'), esc = basico('#7A4A16'); const corpo = new THREE.Group(); corpo.position.set(.55, -.72, .15); g.add(corpo); por(new THREE.BoxGeometry(1.1, .26, .5), mad, corpo); por(new THREE.BoxGeometry(.5, .28, .46), basico('#FFD08A'), corpo, [-.1, .27, 0]);
+    const rodas = [[-.34, .28], [.34, .28]].map(([x, z], i) => { const m = new THREE.Group(); g.add(m); por(new THREE.CylinderGeometry(.21, .21, .1, 28), esc, m, [0, 0, 0], [Math.PI / 2, 0, 0]); por(new THREE.CylinderGeometry(.08, .08, .12, 16), basico(LIMA), m, [0, 0, 0], [Math.PI / 2, 0, 0]); return { m, de: [-1.25 + i * .5, -.86, .35], para: [.55 + x, -.86, .45] } });
+    H.freddy.anim = (t, u) => { g.rotation.y = Math.sin(t * .4) * .14; let px = -.2, py = .35, fecha = 0; const lp = (a, b, k) => a + (b - a) * k, s = x => { x = cl(x); return x * x * (3 - 2 * x) };
+      rodas.forEach((r, i) => { const w = u - 3.4 - i * 2.4, sobe = s((w - .5) / .4), anda = s((w - .9) / .7), desce = s((w - 1.6) / .4), pega = w > .5; r.m.position.set(lp(r.de[0], r.para[0], anda), r.de[1] + (sobe - desce) * .75, lp(r.de[2], r.para[2], anda));
+        if (w > 0 && w < 2.3) { px = w < .5 ? lp(i ? .89 : -.2, r.de[0], s(w / .4)) : r.m.position.x; py = w < .5 ? lp(.35, -.5, s((w - .1) / .35)) : r.m.position.y + .36; fecha = pega && w < 2.05 ? 1 : 0 } else if (w >= 2.3) { px = r.para[0]; py = .35 } });
+      br.position.x = px; mao.position.y = py; haste.scale.y = Math.max(.01, 1.0 - py); haste.position.y = (1.0 + py) / 2; dd.forEach((d, i) => d.position.x = (i ? 1 : -1) * (.24 - .04 * fecha)) };
+  }
+  { // relogio que dispara: dezasseis horas
+    const g = novo('relogio'); por(new THREE.CircleGeometry(1.12, 64), basico('#101C5C', { transparent: true, opacity: .9 }), g); por(new THREE.RingGeometry(1.06, 1.18, 64), basico(CIANO), g, [0, 0, .01]);
+    for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; por(new THREE.BoxGeometry(.05, i % 3 ? .12 : .22, .02), basico(BRANCO), g, [Math.sin(a) * .92, Math.cos(a) * .92, .02], [0, 0, -a]) }
+    const pt = [[.5, .1, LIMA], [.8, .06, BRANCO]].map(([l, w, c]) => { const q = new THREE.Group(); q.position.z = .04; g.add(q); por(new THREE.BoxGeometry(w, l, .03), basico(c), q, [0, l / 2, 0]); return q });
+    H.relogio.anim = (t, u) => { const h = 16 * (1 - Math.pow(1 - cl((u - .2) / 2.4), 2)); pt[0].rotation.z = -h * Math.PI / 6; pt[1].rotation.z = -h * Math.PI * 2; g.rotation.y = Math.sin(t * .5) * .15 };
+  }
+  { // televisao antiga com um debate
+    const g = novo('tv'); cxa(g, 2.9, 2.0, .7, 0, -.05, -.2, pele('#FFB45C', 1.5), tr('#FFC77A')); por(new THREE.PlaneGeometry(2.1, 1.6), basico('#1B2A6E'), g, [-.25, -.05, .17]); for (const s of [-1, 1]) linha([new THREE.Vector3(0, .95, -.2), new THREE.Vector3(s * .5, 1.45, -.2)], TB, g); for (const y of [.35, -.1]) por(new THREE.CircleGeometry(.12, 20), basico(LIMA), g, [1.12, y, .17]);
+    const ps = [-1.0, -.42, .5].map((x, i) => { const p = new THREE.Group(); p.position.set(x, -.35, .19); g.add(p); const m = basico(['#C9D6FF', '#8FA6FF', '#FFFFFF'][i]); por(new THREE.CircleGeometry(.17, 24), m, p, [0, .42, 0]); por(new THREE.CircleGeometry(.3, 24, 0, Math.PI), m, p, [0, -.08, 0]); return p }); por(new THREE.PlaneGeometry(2.1, .3), basico('#0A1238'), g, [-.25, -.62, .2]);
+    const b = por(new THREE.PlaneGeometry(2.1, .06), luz(BRANCO, .25), g, [-.25, 0, .22]);
+    H.tv.anim = t => { g.rotation.y = Math.sin(t * .5) * .16; ps.forEach((p, i) => { const f = Math.floor(t / 1.1) % 3 === i; p.rotation.z = f ? Math.sin(t * 12) * .08 : 0; p.position.y = -.35 + (f ? Math.abs(Math.sin(t * 10)) * .05 : 0) }); b.position.y = .7 - (t * .5 % 1) * 1.4 };
+  }
+  { // luzes que se apagam ate ficarem tres
+    const g = novo('luzes'), ls = []; for (let i = 0; i < 12; i++) { const x = (i % 6 - 2.5) * .66, y = .45 - Math.floor(i / 6) * 1.0, m = basico(LIMA, { transparent: true }); por(new THREE.SphereGeometry(.2, 20, 14), m, g, [x, y, 0]); cxa(g, .18, .14, .18, x, y + .24, 0, HB); ls.push([m, brilho(LIMA, 1.0, .7, g, [x, y, .1])]) }
+    const ordem = [5, 0, 8, 11, 3, 6, 1, 10, 4]; H.luzes.anim = (t, u, v, p) => ls.forEach(([m, b], i) => { const o = ordem.indexOf(i), on = o < 0 ? 1 : 1 - cl((u - (p.apaga || 2) - o * .32) / .12); m.opacity = .12 + .88 * on; b.material.opacity = .7 * on });
+  }
+  { // maquina pequena, sombra gigante
+    const g = novo('sombra'); const s = new THREE.Shape([[-1.5, -1.05], [-1.5, .5], [-1.0, .5], [-1.0, 1.0], [-.55, 1.0], [-.55, .5], [.55, .5], [.55, 1.0], [1.0, 1.0], [1.0, .5], [1.5, .5], [1.5, -1.05]].map(q => new THREE.Vector2(...q)));
+    const so = por(new THREE.ShapeGeometry(s), basico('#7A2BFF', { transparent: true, opacity: .75 }), g, [0, 0, -.6]); const ol = [-1, 1].map(x => por(new THREE.CircleGeometry(.17, 20), basico('#FF5C8A'), so, [x * .5, 0, .02]));
+    const m = new THREE.Group(); m.position.set(0, -.8, .5); g.add(m); por(new THREE.BoxGeometry(.62, .46, .4), basico('#5CE1FF'), m); por(new THREE.PlaneGeometry(.42, .26), basico(NOITE), m, [0, .02, .21]); for (const x of [-1, 1]) { por(new THREE.CircleGeometry(.045, 14), basico(LIMA), m, [x * .1, .04, .22]); por(new THREE.BoxGeometry(.1, .14, .1), basico('#5CE1FF'), m, [x * .2, .3, 0]) }
+    H.sombra.anim = (t, u) => { const k = ease((u - 1.2) / 2.4); so.scale.setScalar(.3 + .8 * k); so.position.y = -.75 + .8 * k + Math.sin(t * 2) * .03; m.rotation.y = Math.sin(t * 1.4) * .3; ol.forEach(o => o.scale.y = t % 2.9 < .12 ? .1 : 1) };
+  }
+  { // torradeira (a do Tiago; «queimada»: a encomendada)
+    const g = novo('torradeira'); const co = basico('#DCE7FF'), re = new THREE.MeshToonMaterial({ color: '#C9D6FF', gradientMap: grad }), sh = new THREE.Shape(); const w = 1.0, h = .62, q = .3; sh.moveTo(-w, -h); sh.lineTo(w, -h); sh.lineTo(w, h - q); sh.quadraticCurveTo(w, h, w - q, h); sh.lineTo(-w + q, h); sh.quadraticCurveTo(-w, h, -w, h - q); sh.closePath();
+    const c = new THREE.Group(); c.position.y = -.35; g.add(c); const corpo = por(new THREE.ExtrudeGeometry(sh, { depth: .8, bevelEnabled: true, bevelSize: .05, bevelThickness: .05, bevelSegments: 3 }), re, c, [0, 0, -.4]); corpo.add(new THREE.LineSegments(new THREE.EdgesGeometry(corpo.geometry, 30), TC));
+    por(new THREE.BoxGeometry(1.4, .03, .16), basico(NOITE), c, [0, .68, .16]); por(new THREE.BoxGeometry(1.4, .03, .16), basico(NOITE), c, [0, .68, -.16]); por(new THREE.BoxGeometry(.12, .3, .16), basico(LIMA), c, [1.1, .05, 0]);
+    const olh = [-1, 1].map(x => { const o = new THREE.Group(); o.position.set(x * .34, .12, .47); c.add(o); por(new THREE.CircleGeometry(.17, 24), basico('#FFFFFF'), o); por(new THREE.CircleGeometry(.085, 20), basico(NOITE), o, [0, -.02, .01]); const s = por(new THREE.BoxGeometry(.42, .08, .02), basico(NOITE), o, [0, .16, .02], [0, 0, x * .42]); return o }); por(new THREE.TorusGeometry(.2, .035, 8, 24, Math.PI), basico(NOITE), c, [0, -.36, .47]);
+    const pao = [-.16, .16].map(z => { const s = new THREE.Shape(); s.moveTo(-.42, -.42); s.lineTo(.42, -.42); s.lineTo(.42, .22); s.absarc(.24, .26, .22, 0, Math.PI * .7); s.absarc(-.24, .26, .22, Math.PI * .3, Math.PI); s.closePath(); return por(new THREE.ExtrudeGeometry(s, { depth: .1, bevelEnabled: false }), basico('#E9A94F'), c, [0, .2, z - .05]) });
+    const fumo = Array.from({ length: 9 }, (_, i) => { const m = new THREE.Sprite(new THREE.SpriteMaterial({ map: halo, color: '#B9C2E0', transparent: true, opacity: 0, depthWrite: false })); c.add(m); return m });
+    H.torradeira.anim = (t, u, v, p) => { const mau = p.modo === 'queimada', s0 = p.salta ?? 1.2, k = cl((u - s0) / .55), j = Math.max(0, 1 - k), alt = u < s0 ? 0 : .5 + Math.sin(k * Math.PI) * .45; g.rotation.y = Math.sin(t * .6) * .3; c.rotation.z = u > s0 && u < s0 + .4 ? Math.sin(u * 60) * .04 * j : 0;
+      pao.forEach(m => { m.position.y = .2 + alt; m.material.color.set(mau ? '#241A1C' : '#E9A94F') }); olh.forEach(o => { o.scale.y = t % 3.1 < .12 ? .1 : 1 });
+      fumo.forEach((m, i) => { const f = ((u - s0) * .55 + i / 9) % 1; m.visible = mau && u > s0; m.position.set(Math.sin(i * 2 + t) * .3, .9 + f * 1.3, .2); m.scale.setScalar(.35 + f * .7); m.material.opacity = .5 * (1 - f) * cl((u - s0) * 2) }) };
+  }
+  // ---------- nevar dentro da estacao ----------
+  const neveEm = t => { let v = TL.segs[0].neve || 0; for (const s of TL.segs) v += ((s.neve || 0) - v) * ease((t - s.t0) / 1.6) * (t > s.t0 ? 1 : 0); return v };
+  const NV = 900, qn = acaso(41), fl = Array.from({ length: NV }, () => [(qn() - .5) * 17, qn() * 8, -2.4 + qn() * 7.5, .5 + qn() * .9, qn() * 6.3]);
+  const ng = new THREE.BufferGeometry(); ng.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NV * 3), 3));
+  const flocos = new THREE.Points(ng, new THREE.PointsMaterial({ map: halo, size: .27, color: '#FFFFFF', transparent: true, opacity: .95, depthWrite: false })); flocos.frustumCulled = false; sc.add(flocos);
+  const manto = por(new THREE.PlaneGeometry(30, V ? 24 : 10), new THREE.MeshToonMaterial({ color: '#E6F1FF', gradientMap: grad, transparent: true, opacity: 0 }), sc, [0, .045, V ? 8.4 : 1.4], [-Math.PI / 2, 0, 0]); manto.receiveShadow = true;
+  const montes = [[-6.6, -1.2, 1.5], [6.7, -1.3, 1.7], [-2.6, -2.7, 1.3], [2.4, -2.8, 1.5], [0, -2.9, 1.2], [-4.9, 2.9, .8], [5.0, 3.0, .9]].map(([x, z, s]) => { const m = por(new THREE.SphereGeometry(1, 28, 16), new THREE.MeshToonMaterial({ color: '#F1F7FF', gradientMap: grad }), sc, [x, 0, z]); m.userData.s = s; return m });
+  function nevar(t) {
+    const n = neveEm(t), a = ng.attributes.position; flocos.visible = n > .01; ng.setDrawRange(0, Math.round(NV * Math.min(1, n * n * .9 + n * .1)));
+    if (n > .01) { fl.forEach(([x, y, z, v, f], i) => a.setXYZ(i, x + Math.sin(t * .9 + f) * .35, ((y - t * v) % 8 + 8) % 8, z)); a.needsUpdate = true }
+    const c = cl((n - .52) / .4); manto.visible = c > 0; manto.material.opacity = c * .95; for (const m of montes) { m.visible = c > 0; const s = m.userData.s * (.4 + .6 * c); m.scale.set(s, s * .32 * c + .001, s * .7) }
+    return n;
+  }
   // nucleo da ELIZA: uma presenca abstrata (nunca um rosto: ELIZA nao tinha imagem)
   const nu = new THREE.Group(); sc.add(nu); const bola = por(new THREE.IcosahedronGeometry(.42, 1), HL, nu); bola.add(new THREE.LineSegments(new THREE.EdgesGeometry(bola.geometry, 1), TL_));
   const nb = brilho(LIMA, 2.2, .5, nu, [0, 0, 0]); const nc = por(new THREE.SphereGeometry(.17, 20, 14), basico('#FFFFFF'), nu);
@@ -282,18 +378,18 @@ export async function criar({ sc, TL, tex, r, hemi, sun }) {
   }
 
   return {
-    plano,
+    plano, neve: neveEm,
     update(t, mini) {
       const g = segEm(t), p = g.painel, u = Math.max(0, t - g.painelT0 + .3) + (g.painelT0 < .5 ? 1 : 0), k = ease((u + .02) / .6);
       moldura(t, u);
-      const cf = climaEm(t); vinheta.style.opacity = cf; hemi.intensity = 1.5 - .35 * cf; sun.intensity = 2 - .6 * cf;
+      const cf = climaEm(t); vinheta.style.opacity = cf; hemi.intensity = 1.5 - .35 * cf; sun.intensity = 2 - .6 * cf; const nv = nevar(t); hemi.color.set('#BFD0FF').lerp(new THREE.Color('#D8F0FF'), nv);
       if (p) { if (p.tipo === 'terminal') terminal(p, g.term, t); else if (!mini) textos(p, u) }
       linhas(t); et.needsUpdate = true;
       ecra.scale.set(1, .06 + .94 * ease(u / .35), 1); ecra.material.opacity = .55 + .45 * ease(u / .3);
       for (const m of mats) { if (m.uniforms) { m.uniforms.t.value = t; m.uniforms.a.value = k } else m.opacity = m.userData.op * k }
       const nome = p && p.holo;
-      for (const n in H) { const v = n === nome; H[n].g.visible = v; if (v) { H[n].g.position.y = (n === 'sofa' ? 2.86 : 3.08) + EY - 3.75; H[n].anim(t, u, p.sai ? u - p.sai : t - ((S.find(s => s.painelT0 === g.painelT0 && s.t0 > g.painelT0 + .1) || { t0: 1e9 }).t0)); H[n].g.scale.setScalar(n === 'neve' ? 1 : .72 + .28 * k) } }
-      const temNucleo = p && (p.tipo === 'terminal' || nome === 'eliza'); nu.visible = !!temNucleo;
+      for (const n in H) { const v = n === nome; H[n].g.visible = v; if (v) { H[n].g.position.y = (n === 'sofa' ? 2.86 : 3.08) + EY - 3.75; H[n].anim(t, u, p.sai ? u - p.sai : t - ((S.find(s => s.painelT0 === g.painelT0 && s.t0 > g.painelT0 + .1) || { t0: 1e9 }).t0), p); H[n].g.scale.setScalar(n === 'neve' ? 1 : .72 + .28 * k) } }
+      const temNucleo = p && p.nucleo !== false && (p.tipo === 'terminal' || nome === 'eliza'); nu.visible = !!temNucleo;
       if (temNucleo) {
         const f = p.tipo === 'terminal' ? vozEm(g.term, t) : .55 + .3 * Math.sin(t * 2.2);
         nu.position.set(...(nome === 'eliza' ? [0, EY - 1.2, -1.2] : [2.5, EY - .25, EZ + .55])); nu.scale.setScalar(nome === 'eliza' ? .95 * k : k);
