@@ -74,6 +74,7 @@ PRONUNCIA = {
     "Joseph Weizenbaum": "Djózef Váizenbaum",
     "Weizenbaum": "Váizenbaum",
     "ELIZA": "Elíza",
+    "Freddy": "Frédi",
     "Eliza Doolittle": "Elíza Dúlitel",
     "Bernard Shaw": "Bérnard Xó",
     "Carl Rogers": "Carl Ródjers",

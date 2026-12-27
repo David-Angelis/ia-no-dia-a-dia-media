@@ -1,0 +1,573 @@
+{
+ "serie": "História da IA",
+ "numero": 4,
+ "titulo": "Prometeram uma IA capaz de tudo. Depois, o dinheiro desapareceu",
+ "header": "HISTÓRIA DA IA · EP. 4",
+ "miniatura": {
+  "linha1": "A IA ficou",
+  "linha2": "sem dinheiro",
+  "destaque": "1973"
+ },
+ "music": 3,
+ "velocidade": 1.12,
+ "cenario": "futuro",
+ "intro": "Em 1960, um cientista previu que, em vinte anos, as máquinas seriam capazes de fazer todo o trabalho de uma pessoa. Muito antes do fim do prazo, o dinheiro para a IA começou a desaparecer. O Tiago vai perceber porquê: hoje, quem paga é ele.\n\nA conversa com a máquina de 1954 é uma reconstituição em português. A frase em russo é verdadeira; a da torradeira é inventada.\n\nFontes: W. J. Hutchins, sobre a demonstração de 1954 e o relatório de 1966; IEEE Spectrum, sobre o robô Freddy; Quote Investigator, sobre a previsão de Herbert Simon.",
+ "fim": "Voz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/",
+ "tags": [
+  "inteligência artificial",
+  "história da IA",
+  "inverno da IA",
+  "tradução automática",
+  "robô Freddy",
+  "Herbert Simon",
+  "IA em português",
+  "Portugal"
+ ],
+ "aberturas": {
+  "formulas": "yt-script, 5 opções; o David escolheu a 1 (26/12/2026)",
+  "1": "Tudo o que tu fazes, uma máquina vai conseguir fazer daqui a vinte anos. Esta promessa é de 1960.",
+  "2": "Antes de acreditares na próxima demonstração de IA, vê o que aconteceu a esta, em 1954.",
+  "3": "Davas o teu dinheiro a esta máquina? Em 1954, ela já traduzia russo sozinha.",
+  "4": "Vinte milhões de dólares depois, a máquina ainda traduzia pior do que uma pessoa.",
+  "5": "Este robô de 1973 montava um carrinho sozinho. Só demorava dezasseis horas."
+ },
+ "falas": [
+  {
+   "quem": "tabi",
+   "texto": "Tudo o que tu fazes, uma máquina vai conseguir fazer daqui a vinte anos.",
+   "capitulo": "A promessa",
+   "esq": "tiago",
+   "dir": "tabi",
+   "ecra": "onda",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Uma promessa",
+    "sub": "",
+    "holo": "promessa",
+    "capa": 0
+   },
+   "plano": "holo"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Tudo?! E eu ainda nem acabei de pagar o carro!",
+   "plano": "perto",
+   "gesto": "espanto"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Calma. Esta promessa é de [[mil novecentos e sessenta|1960]].",
+   "ritmo": 1.12,
+   "painel": {
+    "tipo": "texto",
+    "titulo": "A data da promessa",
+    "sub": "",
+    "holo": "promessa",
+    "capa": 1
+   },
+   "plano": "holo",
+   "pausa": 0.6
+  },
+  {
+   "quem": "tiago",
+   "texto": "Mil novecentos e sessenta? Então esse prazo já passou.",
+   "ritmo": 1.2,
+   "painel": {
+    "tipo": "texto",
+    "titulo": "",
+    "sub": "o fim do prazo",
+    "grande": true,
+    "conta": [
+     1960,
+     1980
+    ]
+   },
+   "plano": "holo"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Passou. E muito antes do fim do prazo, o dinheiro da IA começou a desaparecer.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "O dinheiro da IA",
+    "sub": "",
+    "holo": "moedas",
+    "modo": "derrete"
+   }
+  },
+  {
+   "quem": "tiago",
+   "texto": "Desapareceu como?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Eu mostro-te. Hoje, pagas tu.",
+   "ritmo": 1.1,
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "HISTÓRIA DA IA · EPISÓDIO 4",
+    "titulo": "Os invernos da IA",
+    "holo": "mala"
+   },
+   "plano": "holo",
+   "ecra": "check"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Nova Iorque, [[mil novecentos e cinquenta e quatro|1954]]. Um computador, uma frase em russo. E a operadora não sabe uma palavra de russo.",
+   "capitulo": "A demonstração",
+   "painel": {
+    "tipo": "terminal",
+    "topo": "TRADUTOR · IBM 701",
+    "memoria": "NOVA IORQUE, 1954",
+    "nucleo": false
+   },
+   "rotulo": "Reconstituição em português",
+   "ecra": "onda"
+  },
+  {
+   "quem": null,
+   "dur": 3.6,
+   "terminal": [
+    [
+     "pessoa",
+     "MI PYERYEDAYEM MISLYI POSRYEDSTVOM RYECHYI."
+    ]
+   ],
+   "rotulo": "Reconstituição em português"
+  },
+  {
+   "quem": null,
+   "dur": 3.4,
+   "terminal": [
+    [
+     "maquina",
+     "TRANSMITIMOS PENSAMENTOS POR MEIO DA FALA."
+    ]
+   ],
+   "rotulo": "Reconstituição em português",
+   "plano": "ecra"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Ela traduziu aquilo sozinha?!",
+   "gesto": "espanto",
+   "plano": "perto"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Sozinha. E um professor prevê: em cinco anos, ou até em três, está resolvido.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "5 anos, ou até 3",
+    "sub": "a previsão de 1954"
+   }
+  },
+  {
+   "quem": "tiago",
+   "texto": "Três anos? Toma. Leva a mala toda!",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "O investimento do Tiago",
+    "sub": "",
+    "holo": "mala"
+   },
+   "plano": "holo"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Não queres fazer perguntas primeiro?",
+   "plano": "perto",
+   "ecra": "alerta"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Para quê? Eu vi com os meus olhos!",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "O investimento do Tiago",
+    "sub": "",
+    "holo": "mala",
+    "modo": "engolida"
+   },
+   "plano": "holo",
+   "pausa": 0.6
+  },
+  {
+   "quem": "tiago",
+   "texto": "Agora uma frase minha. A minha torradeira odeia-me.",
+   "ritmo": 1.2,
+   "capitulo": "A torradeira",
+   "painel": {
+    "tipo": "terminal",
+    "topo": "TRADUTOR · IBM 701",
+    "memoria": "NOVA IORQUE, 1954",
+    "nucleo": false,
+    "chave": [
+     "torradeira"
+    ]
+   },
+   "terminal": [
+    [
+     "pessoa",
+     "A minha torradeira odeia-me."
+    ]
+   ],
+   "rotulo": "Reconstituição em português"
+  },
+  {
+   "quem": null,
+   "dur": 3.2,
+   "terminal": [
+    [
+     "maquina",
+     "TORRADEIRA: PALAVRA DESCONHECIDA."
+    ]
+   ],
+   "rotulo": "Reconstituição em português",
+   "plano": "ecra"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Espera. Quantas palavras é que ela sabe?",
+   "plano": "perto"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Duzentas e cinquenta.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "250",
+    "sub": "palavras",
+    "grande": true
+   },
+   "plano": "holo",
+   "ecra": "grafico"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Duzentas e cinquenta mil?",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "250 000 ?",
+    "sub": ""
+   },
+   "plano": "perto"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Duzentas e cinquenta. E as frases da demonstração foram escolhidas a dedo.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "250",
+    "sub": "palavras, e frases escolhidas a dedo",
+    "grande": true
+   },
+   "plano": "holo"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Então quero a minha mala de volta.",
+   "ritmo": 1.25,
+   "plano": "perto",
+   "neve": 0.18,
+   "pausa": 0.8
+  },
+  {
+   "quem": "tabi",
+   "texto": "Foi o que pensou o governo americano. Doze anos depois, um relatório fez as contas.",
+   "capitulo": "A primeira neve",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Estados Unidos",
+    "sub": "",
+    "holo": "relatorio"
+   },
+   "neve": 0.25,
+   "ecra": "alerta"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Vinte milhões de dólares gastos. E a máquina era mais lenta, mais cara e menos exata do que uma pessoa.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "20 milhões de dólares",
+    "sub": "",
+    "holo": "relatorio",
+    "vistos": [
+     4.0,
+     4.7,
+     5.3
+    ]
+   },
+   "plano": "holo",
+   "rotulo": "Valor indicado no relatório"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Mais cara do que uma pessoa?!",
+   "plano": "perto",
+   "gesto": "espanto"
+  },
+  {
+   "quem": "tabi",
+   "texto": "O dinheiro para a tradução automática ficou quase a zero.",
+   "ritmo": 1.1,
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Tradução automática",
+    "sub": "",
+    "holo": "moedas",
+    "modo": "gelo"
+   },
+   "neve": 0.38,
+   "plano": "holo"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Mas ainda há robôs, não há? Um robô, isso sim, é o futuro!",
+   "plano": "geral"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Conhece o Freddy. É um robô. [[Mil novecentos e setenta e três|1973]], na Escócia. Tem câmaras e uma mão. Monta um carrinho, peça a peça.",
+   "capitulo": "O robô Freddy",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Freddy, Escócia, 1973",
+    "sub": "",
+    "holo": "freddy"
+   },
+   "plano": "holo",
+   "neve": 0.3,
+   "ecra": "onda"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Este sim! Toma o resto do dinheiro. Quanto tempo demora?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Dezasseis horas.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "16 horas",
+    "sub": "",
+    "holo": "relogio"
+   },
+   "plano": "holo",
+   "pausa": 1.6
+  },
+  {
+   "quem": "tiago",
+   "texto": "A minha sobrinha faz isso em cinco minutos. E ainda perde uma roda.",
+   "plano": "perto",
+   "gesto": "fala"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Nesse ano, sai um relatório que arrasa os robôs inteligentes. Vão discutir para a televisão, e mostram um filme do Freddy.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "BBC, 1973",
+    "sub": "",
+    "holo": "tv"
+   },
+   "neve": 0.45,
+   "ecra": "alerta"
+  },
+  {
+   "quem": "tiago",
+   "texto": "E o Freddy convenceu-os?"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Não convenceu. O dinheiro foi cortado. No laboratório do Freddy, ficaram três pessoas.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "O laboratório do Freddy",
+    "sub": "",
+    "holo": "luzes",
+    "apaga": 1.8
+   },
+   "plano": "holo",
+   "neve": 0.65,
+   "pausa": 1.0
+  },
+  {
+   "quem": "tiago",
+   "texto": "Que frio! Quem desligou o aquecimento?",
+   "ritmo": 1.15,
+   "capitulo": "O inverno da IA",
+   "neve": 1,
+   "plano": "geral",
+   "gesto": "frio",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Inverno da IA",
+    "sub": "",
+    "miniatura": true
+   },
+   "ecra": "grafico"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Chama-se inverno da IA. Prometem de mais, toda a gente se desilude, e ninguém quer pagar.",
+   "plano": "geral"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Então a máquina era uma aldrabice?",
+   "ritmo": 1.22,
+   "plano": "perto",
+   "gesto": "frio"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Nada disso. Ela traduziu mesmo aquelas frases. A promessa é que era muito maior do que a máquina.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "A máquina e a promessa",
+    "sub": "",
+    "holo": "sombra"
+   },
+   "plano": "holo"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Perguntaste como desapareceu o dinheiro. Foi assim.",
+   "ritmo": 1.18,
+   "painel": {
+    "tipo": "texto",
+    "titulo": "A mala do Tiago",
+    "sub": "",
+    "holo": "mala",
+    "modo": "vazia"
+   },
+   "plano": "holo",
+   "pausa": 1.1
+  },
+  {
+   "quem": "tiago",
+   "texto": "E hoje? Pode voltar a nevar?",
+   "capitulo": "E hoje?",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Hoje",
+    "sub": "",
+    "holo": "telefone"
+   },
+   "neve": 0.7,
+   "gesto": "frio"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Pode. Ninguém sabe se vai acontecer. Mas podes proteger a tua mala.",
+   "neve": 0.5,
+   "plano": "geral",
+   "ecra": "check"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Mas como?",
+   "plano": "perto"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Quando te mostrarem uma IA fantástica, não te fiques pela demonstração. Testa-a com uma frase tua.",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "Testa a IA",
+    "sub": "com uma frase tua"
+   },
+   "neve": 0.3,
+   "plano": "geral"
+  },
+  {
+   "quem": "tiago",
+   "texto": "Por exemplo, a da torradeira?",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "A frase do Tiago",
+    "sub": "",
+    "holo": "torradeira"
+   },
+   "plano": "holo"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Exatamente a da torradeira.",
+   "ritmo": 1.15,
+   "neve": 0.12,
+   "pausa": 0.8,
+   "plano": "perto"
+  },
+  {
+   "quem": "tabi",
+   "texto": "No próximo episódio, os anos 80: a IA volta a dar muito dinheiro. E volta a nevar. Se gostaste, deixa um gosto, subscreve o canal e ativa o sino.",
+   "capitulo": "Próximo episódio",
+   "painel": {
+    "tipo": "titulo",
+    "kicker": "PRÓXIMO EPISÓDIO",
+    "titulo": "A febre dos anos 80",
+    "sub": "Subscreve o canal · @ia.no.dia.a.dia"
+   },
+   "neve": 0,
+   "plano": "geral"
+  },
+  {
+   "quem": null,
+   "dur": 3.4,
+   "painel": {
+    "tipo": "texto",
+    "titulo": "1 torradeira com IA",
+    "sub": "PAGO: 1 MALA DE DINHEIRO",
+    "holo": "torradeira",
+    "salta": 99
+   },
+   "plano": "holo",
+   "rotulo": "Encomenda entregue"
+  },
+  {
+   "quem": "tabi",
+   "texto": "Tiago...",
+   "plano": "perto",
+   "ecra": "alerta",
+   "pausa": 0.5
+  },
+  {
+   "quem": "tiago",
+   "texto": "Eu vi a demonstração!",
+   "painel": {
+    "tipo": "texto",
+    "titulo": "1 torradeira com IA",
+    "sub": "PAGO: 1 MALA DE DINHEIRO",
+    "holo": "torradeira",
+    "modo": "queimada",
+    "salta": 0.9
+   },
+   "plano": "geral",
+   "gesto": "espanto",
+   "pausa": 1.6
+  }
+ ],
+ "description": "Em 1960, um cientista previu que, em vinte anos, as máquinas seriam capazes de fazer todo o trabalho de uma pessoa. Muito antes do fim do prazo, o dinheiro para a IA começou a desaparecer. O Tiago vai perceber porquê: hoje, quem paga é ele.\n\nA conversa com a máquina de 1954 é uma reconstituição em português. A frase em russo é verdadeira; a da torradeira é inventada.\n\nFontes: W. J. Hutchins, sobre a demonstração de 1954 e o relatório de 1966; IEEE Spectrum, sobre o robô Freddy; Quote Investigator, sobre a previsão de Herbert Simon.\n\nCapítulos:\n00:00 A promessa\n00:30 A demonstração\n01:04 A torradeira\n01:25 A primeira neve\n01:46 O robô Freddy\n02:25 O inverno da IA\n02:47 E hoje?\n03:06 Próximo episódio\n\nVoz sintética (voz open source em português de Portugal). Conteúdo criado com a ajuda de IA.\n\nSegue também @ia.no.dia.a.dia no Instagram: uma dica de IA por dia.\nhttps://www.instagram.com/ia.no.dia.a.dia/",
+ "intro_corte": 12.77,
+ "shorts_candidatos": [
+  {
+   "tempo": "00:29-01:24",
+   "original": "Nova Iorque, 1954. Um computador, uma frase em russo.",
+   "nova": "Esta máquina traduzia russo em 1954. Só sabia duzentas e cinquenta palavras."
+  },
+  {
+   "tempo": "01:46-02:07",
+   "original": "Conhece o Freddy. É um robô.",
+   "nova": "Este robô montava um carrinho sozinho. Adivinha quanto tempo demorava."
+  },
+  {
+   "tempo": "02:47-03:06",
+   "original": "E hoje? Pode voltar a nevar?",
+   "nova": "Antes de pagares por uma IA, faz-lhe esta pergunta."
+  }
+ ]
+}

@@ -23,6 +23,10 @@ episodio.mp4, legendas.srt, miniatura.png (imagem 3D) e a descrição com «Cap�
 Nos painéis: `"holo"` (globo, computador, flores, sofa, mascara, livro, telefone, arquivo, neve, eliza) e, nos terminais, `"chave"`
 (palavras a destacar). Sem o campo, o estúdio habitual não muda.
 
+**Novidades do Ep. 4 (27/12/2026):** `"neve"` (0 a 1, por fala) faz nevar na estação; `"ritmo"` (por fala) abranda a voz de uma só fala; hologramas novos
+(`promessa`, `moedas`, `mala`, `relatorio`, `freddy`, `relogio`, `tv`, `luzes`, `sombra`, `torradeira`). Ver o topo de `tools/anim3d/futuro.js`.
+Controlar as vozes antes do render (só o áudio) evita refazer 15 minutos de vídeo.
+
 **Intro (aprovada pelo David a 25/12/2026, para os vídeos longos novos das duas séries, «História da IA» e «IA à prova»):** depois do render,
 gerar com `python3 tools/intro.py gerar <pasta>` e colar com `python3 tools/intro.py longo ...` entre duas falas, 5 a 10 s depois do início.
 Acertar +2,6 s nas legendas e nos capítulos depois do corte. Os vídeos já programados ficam como estão.
@@ -45,7 +49,7 @@ Regras: factos históricos verificáveis (datas, nomes, obras), sem citações i
 | 1 | Podem as máquinas pensar? Ada Lovelace e Alan Turing (1843–1954) | Programado no Buffer (`ep01-turing`, formato conversa) | 2026-12-13 18:00 |
 | 2 | 1956: o verão de Dartmouth em que a IA ganhou nome | Programado no Buffer (`ep02-dartmouth`, 3D desenho animado; teaser 2D programado para 20/12 às 19h00 e 19h15) | 2026-12-20 18:00 |
 | 3 | 1966: ELIZA, o primeiro chatbot | Programado no Buffer (`ep03-eliza-futuro`, versão reescrita no cenário «futuro», escolhida pelo David a 24/12; teaser vertical do mesmo cenário a 27/12 às 19h00 e 19h15). Versão anterior em `ep03-eliza`, não publicada | 2026-12-27 18:00 |
-| 4 | Os invernos da IA: promessas a mais, dinheiro a menos | Por produzir | |
+| 4 | Os invernos da IA: promessas a mais, dinheiro a menos | Vídeo feito (`ep04-invernos`, cenário «futuro», com intro), aprovado; agendado no Buffer (YouTube) para 17/01/2027 às 18:00; teaser vertical feito, à espera da aprovação do David | |
 | 5 | Anos 80: os sistemas especialistas | Por produzir | |
 | 6 | 1997: Deep Blue vence Kasparov | Por produzir | |
 | 7 | Anos 2000: a internet e a aprendizagem automática | Por produzir | |
