@@ -9,6 +9,7 @@ Campos do telemovel.json:
   "header", "music" (0..3), "velocidade", "fim": {"titulo", "cta", "fonte"}
   "ritmo" (opcional, defeito 1.0): multiplica a duração das vozes (1.08 = 8 % mais lento) ; "pausa" (defeito 0.3 s) entre falas
   "contacto": nome no topo da conversa (ex. «Filho (número novo)»), "numero": texto pequeno por baixo
+  "estado_ia" (opcional): texto pequeno na app de IA (defeito «a verificar a mensagem»)
   "gancho": {"texto": "[Novo] número, mãe?" (até 22 letras, [palavra] a lima), "cor": "alerta" | "lima", "som": "impacto" | "sms" | "alarme"}
   falas[]: "quem": voz (tabi, rosa, tiago, ana, burlao), "texto": o que se ouve (e se lê nas legendas)
            "ecra": "chat" (por defeito) | "ia" (app de IA com o Tabi) ; herdado pelas falas seguintes
@@ -58,7 +59,7 @@ def linha_temporal(spec):
     total = t + 2.2
     tabi = personagens.svg("tabi", ecra="onda").replace("<svg ", '<svg width="74" height="94" ', 1)
     return {"dur": total, "header": spec.get("header", "IA NO DIA A DIA"), "fim": spec["fim"], "gancho": spec.get("gancho"),
-            "contacto": spec.get("contacto", "Desconhecido"), "numero": spec.get("numero", ""), "segs": segs,
+            "contacto": spec.get("contacto", "Desconhecido"), "numero": spec.get("numero", ""), "estado_ia": spec.get("estado_ia", "a verificar a mensagem"), "segs": segs,
             "bolhas": bolhas, "tabi": tabi, "captura": dict(spec["captura"], mostra=mostra) if spec.get("captura") else None}, audios
 
 

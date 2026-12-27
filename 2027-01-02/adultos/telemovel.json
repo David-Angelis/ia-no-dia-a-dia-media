@@ -1,41 +1,45 @@
 {
- "header": "PROTEGE-TE",
+ "header": "IA NO DIA A DIA",
  "music": 1,
  "velocidade": 1.12,
- "ritmo": 1.08,
+ "ritmo": 1.16,
  "pausa": 0.45,
- "contacto": "Mãe",
+ "contacto": "Rita (amiga)",
  "numero": "online",
+ "estado_ia": "a ler a foto",
  "gancho": {
-  "texto": "Fotos dos [netos]?",
-  "cor": "lima",
-  "som": "sms"
+  "texto": "Manual em [alemão]?",
+  "cor": "alerta",
+  "som": "alarme"
  },
  "falas": [
   {
-   "quem": "rosa",
+   "quem": "ana",
    "ecra": "chat",
    "msgs": [
     [
-     "eles",
-     "Vou pôr as fotos dos meninos no Natal no Facebook."
+     "eu",
+     "Comprei uma fritadeira de ar. O manual está todo em alemão!"
     ],
     [
      "eles",
-     "Públicas, para toda a gente ver!"
+     "E tu sabes alemão?"
     ]
    ],
-   "texto": "Fotos dos netos para toda a gente ver!"
+   "texto": "Socorro! O manual está em alemão.",
+   "destaque": [
+    "alemão"
+   ]
   },
   {
    "quem": "ana",
    "msgs": [
     [
      "eu",
-     "Mãe, espera! Deixa-me ver uma coisa."
+     "Não. Toquei em todos os botões e agora apita sem parar 😅"
     ]
    ],
-   "texto": "Espera, mãe! Públicas, para toda a gente?"
+   "texto": "Toquei em todos os botões. Agora não para de apitar!"
   },
   {
    "quem": "tabi",
@@ -43,74 +47,90 @@
    "msgs": [
     [
      "eu",
-     "A minha mãe quer pôr fotos dos netos em público. Há problema?"
+     "📷 Foto da página 4"
     ],
     [
-     "ia",
-     "Uma foto pública pode ser copiada, e até alterada com IA."
-    ],
-    [
-     "ia",
-     "Pergunta primeiro aos pais e partilha só com a família."
+     "eu",
+     "Explica-me isto em português de Portugal, passo a passo."
     ]
    ],
-   "titulo": "Primeiro, pergunta aos pais",
-   "emoji": "framed-picture",
+   "titulo": "Tira uma foto à página",
+   "emoji": "camera",
    "coracao": true,
-   "texto": "Fotos públicas podem ser copiadas e alteradas com IA. Pergunta aos pais.",
+   "texto": "Tira uma foto à página e pede a tradução em português.",
    "destaque": [
-    "copiadas",
-    "pais"
+    "foto",
+    "tradução"
    ]
   },
   {
-   "quem": "rosa",
-   "ecra": "chat",
+   "quem": "ana",
    "msgs": [
     [
-     "eles",
-     "E a do mais novo com a bata da escola e o nome bordado?"
+     "eu",
+     "E porque é que apita?"
     ]
    ],
-   "texto": "E a da bata da escola, com o nome?"
+   "texto": "E a máquina está a apitar porquê?"
   },
   {
    "quem": "tabi",
-   "ecra": "ia",
-   "carimbo": "SÓ FAMÍLIA",
    "msgs": [
     [
      "ia",
-     "Essa fica no grupo da família. Sem nome, escola nem localização."
+     "A página diz «Schublade schließen»: fechar a gaveta."
+    ],
+    [
+     "ia",
+     "Empurra a gaveta até ao fim e volta a ligar."
     ]
    ],
-   "titulo": "Sem nome, escola nem local",
-   "emoji": "locked",
-   "texto": "Essa fica na família. Sem nome, escola nem localização.",
+   "titulo": "Falta fechar a gaveta",
+   "emoji": "light-bulb",
+   "texto": "Está aqui na página: a gaveta não ficou bem fechada.",
    "destaque": [
-    "localização"
+    "gaveta"
    ]
   },
   {
-   "quem": "rosa",
+   "quem": "tabi",
+   "msgs": [
+    [
+     "ia",
+     "Posso enganar-me. Confirma os avisos de segurança no site da marca."
+    ]
+   ],
+   "titulo": "Confirma no site da marca",
+   "emoji": "warning",
+   "texto": "Mas eu também me engano. Confirma tudo no site da marca.",
+   "destaque": [
+    "confirma"
+   ]
+  },
+  {
+   "quem": "ana",
    "ecra": "chat",
    "msgs": [
     [
+     "eu",
+     "Já não apita! Batatas prontas 🍟"
+    ],
+    [
      "eles",
-     "Então mando no grupo. E a melhor vai para o frigorífico!"
+     "Vou já para aí!"
     ]
    ],
-   "texto": "Então mando no grupo. E a melhor vai para o frigorífico!"
+   "texto": "Já tenho batatas! E já sei dizer gaveta em alemão."
   }
  ],
  "fim": {
-  "titulo": "Envia aos avós da família.",
+  "titulo": "Guarda para o próximo manual.",
   "cta": "Segue @ia.no.dia.a.dia",
-  "fonte": "CGD Saldo Positivo · ONU, jan. 2026"
+  "fonte": "OpenAI, ajuda (dez. 2026)"
  },
- "caption": "Posso publicar as fotos dos netos nas redes sociais? Pergunta primeiro aos pais.\n\nDepois do Natal, a mãe da Ana queria pôr as fotos dos netos no Facebook, públicas, para toda a gente ver. Entre elas estava uma do mais novo com a bata da escola e o nome bordado. A intenção é boa, mas uma foto pública pode ser guardada e usada por quem não conheces, e hoje é fácil alterá-la com IA. Em janeiro de 2026, várias agências da ONU alertaram para imagens falsas de crianças reais feitas com IA.\n\nO que fazer:\n1. Pergunta primeiro aos pais se se importam, e mais tarde às próprias crianças.\n2. Partilha no grupo da família ou só com amigos próximos, em vez de em público.\n3. Evita fotos com o nome, a escola, a morada ou a localização, e desliga a localização da câmara.\n4. Na dúvida, não publiques. Uma foto impressa no frigorífico também conta.\n\nQual foi a melhor foto destas festas lá em casa?\n📩 Envia aos avós da tua família.\n\nFontes: Caixa Geral de Depósitos, Saldo Positivo, «Sharenting: os perigos»; declaração conjunta de agências da ONU, via ONU News (jan. 2026).\n\n#inteligenciaartificial #IA #privacidade #familia #portugal",
+ "caption": "Manual de instruções numa língua que não percebes? Tira uma foto e pergunta à IA.\n\nA Ana comprou uma fritadeira de ar e o manual vinha todo em alemão. Tocou em todos os botões e a máquina começou a apitar. Uma foto da página certa chegou para perceber o que faltava: fechar bem a gaveta.\n\nComo fazer:\n1. Tira uma foto nítida à página, com boa luz e uma página de cada vez. Letras muito pequenas ou tremidas dão erros.\n2. Envia a foto à app de IA e escreve: «Explica-me esta página em português de Portugal, passo a passo. Se não conseguires ler alguma parte, diz-me.»\n3. Pergunta o que não percebeste, por exemplo: «Porque é que está a apitar?»\n4. Confirma os avisos de segurança (eletricidade, calor, gás) no site oficial da marca, onde muitas vezes há o manual em português. A IA pode enganar-se.\n\nO ChatGPT aceita fotos também no plano grátis, com limites de utilização.\n\nQual foi o manual mais difícil que já te calhou?\n📩 Envia a quem nunca lê as instruções.\n\nHistória inventada para o exemplo. Fonte: OpenAI, página de ajuda sobre imagens no ChatGPT, consultada em dezembro de 2026.\n\n#inteligenciaartificial #IA #dicas #tecnologia #portugal",
  "short": {
-  "title": "Posso publicar fotos dos netos nas redes sociais?",
-  "text": "A avó Rosa queria pôr as fotos dos netos em público. O Tabi explica porque convém perguntar aos pais e partilhar só com a família. Segue @ia.no.dia.a.dia no Instagram.\n\n#privacidade #familia #inteligenciaartificial"
+  "title": "Manual de instruções em alemão? Traduz com a IA e uma foto",
+  "text": "A fritadeira da Ana só fala alemão e não para de apitar. O Tabi mostra como perceber qualquer manual com uma foto. Segue @ia.no.dia.a.dia no Instagram.\n\n#dicas #tecnologia #inteligenciaartificial"
  }
 }

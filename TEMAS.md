@@ -42,7 +42,7 @@
 | 2026-12-31 (qui, 19h00 adultos telemóvel) | Fim de ano | – | Mensagem de Ano Novo para o grupo da família: rascunho da IA + memória da avó (Rosa, telemóvel, 22 s) |
 | 2027-01-01 (sex, feriado, 12h30 jovens 3D) | Votos de Ano Novo | – | Feliz 2027: o Tiago acorda o Tabi, a avó Rosa adormeceu antes das passas, a resolução do Tabi é aprender a dançar (Tiago + Rosa + Tabi, 3D, cenário natal) |
 | 2027-01-01 (sex, feriado, 19h00 adultos telemóvel) | Alerta burla · IA | – | Quishing: mensagem de «empresa de portagens» com QR code para pagar 2,40 € e «último aviso»; a Ana pergunta à IA (Ana, telemóvel, 25 s) |
-| 2027-01-02 (sáb, 19h00 adultos telemóvel) | Protege-te | – | Fotos dos netos em público? Perguntar aos pais, partilhar só na família, sem nome, escola nem localização (Rosa + Ana, telemóvel, 25 s) |
+| 2027-01-02 (sáb, 19h00 adultos telemóvel) | IA no dia a dia | – | Manual em alemão? Foto da página + «explica-me em português de Portugal», e confirmar a segurança no site da marca (Ana + Tabi, telemóvel, 28 s) |
 | 2027-01-03 (dom, 12h30 jovens 3D) | IA na escola | – | Amanhã há aulas e esqueci tudo! Resumo dos sumários + 5 perguntas sem espreitar (Tiago, 3D, cenário sala) |
 | 2027-01-03 (dom, 19h00 adultos telemóvel) | Primeiros passos | – | Para usar a IA tenho de pagar? Versões grátis (ChatGPT, Gemini) e «responde em português de Portugal» (Rosa + Ana, telemóvel, 26 s). Sem episódio YouTube neste domingo: Ep. 4 agendado para 17/01 |
 
@@ -83,7 +83,7 @@ Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). S�
 | 2026-12-30 | [Meta, ajuda: fraude e phishing](https://www.meta.com/pt-pt/help/policies/1273750300141929/), [OpenAI, Controlos de dados](https://help.openai.com/pt-pt/articles/7730893-controlos-de-dados-faq) |
 | 2027-01-02 | [OpenAI, Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/), [Idealista (12 passas, tachos e panelas)](https://www.idealista.pt/news/node/73202) |
 | 2027-01-04 (12h30) | [TODAY via NBC, 28 jul. 2026](https://www.nbcnewyork.com/news/national-international/professor-catches-students-ai-cheating-hidden-word/6530985/), [CNN Brasil, 29 jul. 2026](https://www.cnnbrasil.com.br/inteligencia-artificial/entenda-como-um-comando-oculto-entregou-alunos-que-usaram-ia/), [Notebookcheck (texto da ordem escondida)](https://www.notebookcheck.net/University-professor-catches-32-out-of-35-students-using-AI-on-midterm.1359518.0.html) |
-| 2027-01-02 (19h00) | [CGD Saldo Positivo, «Sharenting: os perigos»](https://www.cgd.pt/Site/Saldo-Positivo/formacao-e-tecnologia/Pages/sharenting-perigos.aspx), [ONU News, 26 jan. 2026 (declaração conjunta sobre IA e crianças)](https://news.un.org/pt/story/2026/01/1852176) |
+| 2027-01-02 (19h00) | [OpenAI, ajuda: imagens no ChatGPT](https://help.openai.com/pt-pt/articles/8400551-chatgpt-image-inputs-faq) |
 | 2027-01-03 (12h30) | [ComparaJá, calendário escolar 2026/27](https://www.comparaja.pt/blog/calendario-escolar), [RFM, 16 dez. 2026](https://rfm.pt/atualidade/21101/ferias-de-natal-comecam-hoje-quantos-dias-de-descanso-tem-os-alunos-e-quando-voltam-as-aulas) |
 | 2027-01-03 (19h00) | [ChatGPT, planos](https://chatgpt.com/pricing/), [Gemini, planos](https://gemini.google/subscriptions/) |
 | 2026-12-21 | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [Leak, 12 dez. 2026](https://www.leak.pt/atencao-mensagens-encomendas-retidas-natal-esquema-limpa-contas) |
