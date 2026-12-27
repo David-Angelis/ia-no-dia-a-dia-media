@@ -58,3 +58,5 @@ Regras: factos históricos verificáveis (datas, nomes, obras), sem citações i
 | 10 | 2017: os Transformers e «Attention Is All You Need» | Por produzir | |
 | 11 | 2022: ChatGPT e a IA generativa chegam a toda a gente | Por produzir | |
 | 12 | A IA hoje, e o que vem a seguir | Por produzir | |
+
+Nota (27/12/2026): domingo 03/01/2027 sem episódio longo (Ep. 4 agendado para 17/01 e «IA à prova #1» para 10/01, para não publicar o Ep. 5 antes do Ep. 4); nesse dia, Reels normais às 12h30 e 19h00.

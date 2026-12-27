@@ -1,0 +1,77 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "cenario": "natal",
+ "gancho": {
+  "texto": "[Feliz] 2027!",
+  "cor": "lima",
+  "som": "impacto"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "dir": "tabi",
+   "gesto": "festa",
+   "texto": "Tabi, acorda! Já é 2027!",
+   "destaque": [
+    "2027"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "texto": "Robôs não dormem. Contei os segundos todos até à meia-noite."
+  },
+  {
+   "quem": "rosa",
+   "esq": "rosa",
+   "gesto": "susto",
+   "texto": "E eu adormeci antes das passas!",
+   "destaque": [
+    "passas"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Obrigado a ti!",
+   "emoji": "red-heart",
+   "coracao": true,
+   "texto": "Obrigado por aprenderes connosco. Este ano, aprendemos mais juntos.",
+   "destaque": [
+    "juntos"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "texto": "E qual é a tua resolução, Tabi?"
+  },
+  {
+   "quem": "tabi",
+   "gesto": "festa",
+   "texto": "Explicar ainda melhor. E aprender a dançar!",
+   "destaque": [
+    "dançar"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Feliz 2027!",
+   "emoji": "party-popper",
+   "texto": "Bom ano para ti e para os teus!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem queres desejar bom ano.",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "caption": "Feliz 2027 de toda a equipa do IA no Dia a Dia.\n\nO Tiago acordou o Tabi para lhe dizer que já era Ano Novo. O Tabi não tinha dormido, claro, e a avó Rosa adormeceu antes das passas. Foi um ano normal, portanto.\n\nHoje não há dicas. Obrigado a quem acompanhou, comentou e partilhou com os seus em 2026. Em janeiro voltamos com mais perguntas sobre IA, respondidas com calma.\n\nO que gostavas de aprender sobre IA este ano?\n📩 Envia a quem queres desejar um bom ano.\n\n#inteligenciaartificial #IA #anonovo #feliz2027 #portugal",
+ "short": {
+  "title": "Feliz 2027! A resolução de Ano Novo do robô Tabi",
+  "text": "O Tiago, a avó Rosa e o Tabi desejam-te um bom ano. Segue @ia.no.dia.a.dia no Instagram.\n\n#anonovo #feliz2027 #inteligenciaartificial"
+ }
+}

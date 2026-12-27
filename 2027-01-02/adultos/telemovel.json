@@ -1,0 +1,116 @@
+{
+ "header": "PROTEGE-TE",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "Mãe",
+ "numero": "online",
+ "gancho": {
+  "texto": "Fotos dos [netos]?",
+  "cor": "lima",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Vou pôr as fotos dos meninos no Natal no Facebook."
+    ],
+    [
+     "eles",
+     "Públicas, para toda a gente ver!"
+    ]
+   ],
+   "texto": "Fotos dos netos para toda a gente ver!"
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eu",
+     "Mãe, espera! Deixa-me ver uma coisa."
+    ]
+   ],
+   "texto": "Espera, mãe! Públicas, para toda a gente?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "eu",
+     "A minha mãe quer pôr fotos dos netos em público. Há problema?"
+    ],
+    [
+     "ia",
+     "Uma foto pública pode ser copiada, e até alterada com IA."
+    ],
+    [
+     "ia",
+     "Pergunta primeiro aos pais e partilha só com a família."
+    ]
+   ],
+   "titulo": "Primeiro, pergunta aos pais",
+   "emoji": "framed-picture",
+   "coracao": true,
+   "texto": "Fotos públicas podem ser copiadas e alteradas com IA. Pergunta aos pais.",
+   "destaque": [
+    "copiadas",
+    "pais"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "E a do mais novo com a bata da escola e o nome bordado?"
+    ]
+   ],
+   "texto": "E a da bata da escola, com o nome?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "carimbo": "SÓ FAMÍLIA",
+   "msgs": [
+    [
+     "ia",
+     "Essa fica no grupo da família. Sem nome, escola nem localização."
+    ]
+   ],
+   "titulo": "Sem nome, escola nem local",
+   "emoji": "locked",
+   "texto": "Essa fica na família. Sem nome, escola nem localização.",
+   "destaque": [
+    "localização"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Então mando no grupo. E a melhor vai para o frigorífico!"
+    ]
+   ],
+   "texto": "Então mando no grupo. E a melhor vai para o frigorífico!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia aos avós da família.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "CGD Saldo Positivo · ONU, jan. 2026"
+ },
+ "caption": "Posso publicar as fotos dos netos nas redes sociais? Pergunta primeiro aos pais.\n\nDepois do Natal, a mãe da Ana queria pôr as fotos dos netos no Facebook, públicas, para toda a gente ver. Entre elas estava uma do mais novo com a bata da escola e o nome bordado. A intenção é boa, mas uma foto pública pode ser guardada e usada por quem não conheces, e hoje é fácil alterá-la com IA. Em janeiro de 2026, várias agências da ONU alertaram para imagens falsas de crianças reais feitas com IA.\n\nO que fazer:\n1. Pergunta primeiro aos pais se se importam, e mais tarde às próprias crianças.\n2. Partilha no grupo da família ou só com amigos próximos, em vez de em público.\n3. Evita fotos com o nome, a escola, a morada ou a localização, e desliga a localização da câmara.\n4. Na dúvida, não publiques. Uma foto impressa no frigorífico também conta.\n\nQual foi a melhor foto destas festas lá em casa?\n📩 Envia aos avós da tua família.\n\nFontes: Caixa Geral de Depósitos, Saldo Positivo, «Sharenting: os perigos»; declaração conjunta de agências da ONU, via ONU News (jan. 2026).\n\n#inteligenciaartificial #IA #privacidade #familia #portugal",
+ "short": {
+  "title": "Posso publicar fotos dos netos nas redes sociais?",
+  "text": "A avó Rosa queria pôr as fotos dos netos em público. O Tabi explica porque convém perguntar aos pais e partilhar só com a família. Segue @ia.no.dia.a.dia no Instagram.\n\n#privacidade #familia #inteligenciaartificial"
+ }
+}

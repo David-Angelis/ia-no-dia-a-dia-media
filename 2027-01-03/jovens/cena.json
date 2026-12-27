@@ -1,0 +1,84 @@
+{
+ "header": "IA NA ESCOLA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "cenario": "sala",
+ "gancho": {
+  "texto": "Amanhã há [aulas]!",
+  "cor": "alerta",
+  "som": "alarme"
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "dir": "tabi",
+   "gesto": "susto",
+   "texto": "Amanhã há aulas e esqueci tudo!",
+   "destaque": [
+    "esqueci"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "onda",
+   "texto": "Calma! Ainda tens hoje. Vamos acordar a matéria."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "telefone",
+   "titulo": "Passo 1: resume os sumários",
+   "emoji": "spiral-notepad",
+   "texto": "Cola os sumários do caderno e pede um resumo curto.",
+   "destaque": [
+    "sumários"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "texto": "Equações! Eu sabia isto antes do Natal!",
+   "destaque": [
+    "equações"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "Passo 2: sem espreitar",
+   "emoji": "red-question-mark",
+   "coracao": true,
+   "texto": "Depois pede cinco perguntas e responde sem espreitar.",
+   "destaque": [
+    "cinco",
+    "espreitar"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "festa",
+   "texto": "Quatro em cinco! O meu cérebro voltou das férias!",
+   "destaque": [
+    "quatro"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ecra": "check",
+   "titulo": "15 minutos chegam",
+   "emoji": "stopwatch",
+   "texto": "A que falhaste revês primeiro. Bom regresso!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia à tua turma.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "Calendário escolar 2026/27"
+ },
+ "caption": "As aulas recomeçam amanhã e esqueceste a matéria? Quinze minutos com a IA ajudam.\n\nO 2.º período começa na segunda-feira, 4 de janeiro. O Tiago lembrou-se disso no domingo à tarde e achou que já não se lembrava de nada. Não era bem assim, só precisava de acordar a matéria.\n\nComo fazer:\n1. Cola na IA os sumários ou o índice do caderno e pede: «Faz-me um resumo curto do que dei no 1.º período, em pontos.»\n2. Depois pede cinco perguntas sobre esse resumo e responde sem espreitar. No fim, pede a correção.\n3. Revê primeiro o que falhaste, com o livro ou os apontamentos ao lado. A IA também se engana, e o livro manda.\n\nA IA ajuda-te a lembrar, mas quem tem de saber a matéria és tu.\n\nQual é a disciplina que mais te custa recomeçar?\n📩 Envia à tua turma.\n\nFonte: calendário escolar 2026/2027 (2.º período de 4 de janeiro a 19 de março), via ComparaJá e RFM.\n\n#inteligenciaartificial #IA #escola #estudar #portugal",
+ "short": {
+  "title": "Esqueceste a matéria nas férias? Revê com a IA em 15 minutos",
+  "text": "Amanhã há aulas e o Tiago esqueceu tudo. O Tabi mostra como rever com a IA sem fazer batota. Segue @ia.no.dia.a.dia no Instagram.\n\n#escola #estudar #inteligenciaartificial"
+ }
+}
