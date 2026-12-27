@@ -18,7 +18,7 @@ canvas{position:absolute;inset:0}
 .fut #hdr{background:rgba(10,18,56,.72);color:#fff;border:2px solid #5CE1FF}.fut #bar{background:rgba(255,255,255,.25)}.fut #bar i{background:#D7FF3A}
 .fut #rot{background:rgba(10,18,56,.8);color:#D7FF3A;border:3px solid #D7FF3A}
 .fut #bal{left:400px;width:1120px;bottom:40px;padding:24px 40px 22px;border-radius:24px;font-size:40px;line-height:52px;color:#fff;background:rgba(10,18,56,.86);border:3px solid #5CE1FF;box-shadow:0 0 34px rgba(92,225,255,.35)}
-.fut #bal.dir{border-color:#D7FF3A;box-shadow:0 0 34px rgba(215,255,58,.3)}.fut #bal b{display:none}
+.fut #bal.dir{border-color:#D7FF3A;box-shadow:0 0 34px rgba(215,255,58,.3)}.fut #bal b{display:none}.fut #bal span{display:block;text-wrap:balance}
 .fut #bal::before{content:attr(data-nome);position:absolute;top:-22px;left:36px;background:#5CE1FF;color:#0A1238;font-weight:800;font-size:24px;line-height:40px;padding:0 20px;border-radius:999px}
 .fut #bal.dir::before{left:auto;right:36px;background:#D7FF3A}
 .vert,html:has(.vert){width:1080px!important;height:1920px!important}
@@ -243,7 +243,8 @@ function tabi() {
   return { nome: 'tabi', root, torso, head, face, arms, legs, tronco, olhos, bc, ant, alt: 2.9,
     ecra(e) { if (e && e !== atual && ECRAS[e]) { atual = e; barriga.map = ECRAS[e]; barriga.needsUpdate = true } } };
 }
-const P = {}; for (const n of TL.elenco) { P[n] = n === 'tabi' ? tabi() : humano(n); P[n].root.visible = false }
+const GORRO = {};                                                // neve acumulada na cabeca (cenario «futuro», campo "neve")
+const P = {}; for (const n of TL.elenco) { P[n] = n === 'tabi' ? tabi() : humano(n); P[n].root.visible = false; if (FUT) { const g = new THREE.Group(); P[n].face.add(g); g.position.set(0, n === 'tabi' ? .52 : .63, n === 'tabi' ? 0 : -.05); const q = n === 'tabi' ? 1.15 : 1; for (const [x, z, s] of [[0, 0, .34], [-.27, .06, .24], [.28, .04, .25], [.05, .24, .22]]) mk(esfera(s * q, 20), '#F4FAFF', g, [x * q, 0, z * q], { esc: [1, .55, 1], linha: .02 }); GORRO[n] = g } }
 
 // ---------- tempo ----------
 const cl = x => Math.max(0, Math.min(1, x)), ease = x => 1 - Math.pow(1 - cl(x), 3), lerp = (a, b, k) => a + (b - a) * k;
@@ -337,7 +338,10 @@ window.setT = async t => {
     else if (gesto === 'pergunta') { A.rotation.set(-2.2, 0, si * -.9); B.rotation.set(0, 0, si * .25); p.head.rotation.z += si * -.12 }
     else if (gesto === 'espanto') { const k = Math.abs(w); A.rotation.set(-2.6 + k * .2, 0, si * -.35); B.rotation.set(-2.6 + k * .2, 0, si * .35) }
     else if (gesto === 'confessa') { A.rotation.set(-1.0 + w2 * .08, 0, si * -.55); B.rotation.set(-1.0 - w2 * .08, 0, si * -.55); p.head.rotation.x += .16; p.head.rotation.z += .08 }
-    else if (gesto === 'fala') { A.rotation.set(-1.0 + w * .35, 0, si * -.35) }
+    const fr = FUT ? CEN.neve(t) : 0; if (GORRO[n]) { const q = cl((fr - .45) / .5); GORRO[n].visible = q > 0; GORRO[n].scale.set(.5 + .5 * q, Math.max(.01, q), .5 + .5 * q) }
+    if (fr > .6 && n !== 'tabi' && (gesto === 'frio' || !fala)) { A.rotation.set(-1.25, 0, si * -.75); B.rotation.set(-1.25, 0, si * -.75) }
+    if (fr > .6 && n !== 'tabi') { p.root.position.x += Math.sin(t * 47) * .014; p.head.rotation.z += Math.sin(t * 41) * .012 }
+    if (gesto === 'fala') { A.rotation.set(-1.0 + w * .35, 0, si * -.35) }
   }
   // camara: media dos alvos do ultimo segundo (deterministico, permite render em paralelo)
   const c = [0, 0, 0, 0, 0, 0]; let ws = 0;
@@ -351,7 +355,7 @@ window.setT = async t => {
   $('bar').firstElementChild.style.width = (300 * t / TL.dur) + 'px';
   if (fa) {
     const kk = ease((t - (fa.t0 - .12)) / .15);
-    bal.className = fa.lado; bal.dataset.nome = fa.quem[0].toUpperCase() + fa.quem.slice(1); balt.textContent = fa.texto; bal.style.opacity = kk;
+    bal.className = fa.lado; bal.dataset.nome = fa.quem[0].toUpperCase() + fa.quem.slice(1); balt.textContent = fa.texto.replace(/(\S)-(\S)/g, '$1\u2060-\u2060$2'); bal.style.opacity = kk;
     bal.style.transform = `translateY(${(1 - kk) * 30}px) scale(${.92 + .08 * kk})`;
   } else bal.style.opacity = 0;
   if (MINI) mini(t);

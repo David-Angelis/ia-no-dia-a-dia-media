@@ -13,10 +13,12 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
   - `python3 tools/reel.py AAAA-MM-DD/reel.json` (`stills` como 2.o argumento para pre-visualizar)
   - `python3 tools/anim.py AAAA-MM-DD/cena.json` : Reel animado 2D (Tabi + personagens)
   - `python3 tools/anim3d.py AAAA-MM-DD/cena.json` : o mesmo `cena.json` em 3D (personagens em blocos, legendas grandes palavra a palavra, cartoes «Passo»); requer Node + `npm install` em `tools/anim3d` (automatico)
+  - Humor: cenário `festa`, adereços (panela, chapéu), quadro com carimbo, medidor certeza/verdade e efeitos cómicos no `anim3d.py`; modelo: `2027-01-02/jovens/cena.json`
   - `python3 tools/telemovel.py <pasta>/telemovel.json [stills]` : formato «ecrã de telemóvel» para o público adulto (mensagens, app de IA, carimbo); modelo: `exemplos/telemovel/telemovel.json`
   - `python3 tools/retro.py <pasta>/cena.json [stills]` : jogo de plataformas retro em pixel art original (o Tiago entra na televisão; inimigos = burlas); modelo: `exemplos/retro/cena.json`
   - Modo jogo (vidas, pontos, «NÍVEL», sons de 8 bits): campo `jogo` do `cena.json`; modelo: `exemplos/modo-jogo/cena.json`
   - Abertura de impacto: campo `gancho` do `cena.json` (texto gigante, vinheta, som, grande plano); modelos: `2026-12-19/cena.json` e `2026-12-21/cena.json`
+  - `python3 tools/intro.py` : intro de 2,6 s dos vídeos longos do YouTube, depois do gancho (aprovada pelo David a 25/12/2026). Reels e Shorts ficam sem intro, logótipo ou assinatura
 - `youtube/` : serie semanal «Historia da IA» (ver `youtube/SERIE.md`): episodio 16:9 + miniatura + teaser com voz
   - `python3 tools/youtube.py youtube/epNN-tema/episodio.json`
   - `python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]` : episodio em 3D estilo desenho animado (formato conversa, ver `youtube/SERIE.md`)
@@ -26,6 +28,7 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
 - `.claude/skills/` : skills de cinema, em inglês, copiadas de https://github.com/AustinZ21/cinematic-skills (commit 0e5b3fe, licença MIT), a pedido do David (24/12/2026)
   - `shot-director` : planear, escrever e rever planos e movimentos de câmara (só texto, sem dependências)
   - `still-to-film` : transformar imagens fixas em vídeo com profundidade (requer PyTorch, Transformers, SciPy, OpenCV, FFmpeg e Node). ATENÇÃO: o modelo de profundidade por omissão (Depth Anything V2 Large) tem licença não comercial
+  - `controlo-voz` : skill própria, em português; compara a voz de um vídeo com o guião e mede a velocidade (requer faster-whisper e FFmpeg)
 - `TEMAS.md` : historico dos temas publicados, para nao repetir
 
 ## YouTube: skills obrigatórias (pedido do David, 23/12/2026)

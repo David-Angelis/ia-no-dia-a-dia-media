@@ -10,6 +10,9 @@ para quem fala ou para o ecra, camara que se aproxima de quem fala e entra no ec
 Uso: python3 tools/episodio3d.py youtube/epNN-tema/episodio.json [stills]
 Escreve episodio.mp4, legendas.srt, miniatura.png (3D) e a descricao com «Capítulos:» no JSON.
 "cenario": "futuro" no JSON troca o estudio por uma estacao orbital com hologramas 3D (tools/anim3d/futuro.js; campos "holo" e "chave" nos paineis).
+"ritmo" (por fala): multiplica a velocidade da voz (1.2 = mais devagar).
+"neve" (0 a 1; por fala, no cenario «futuro», fica ate ser trocado): neva dentro da estacao, com gelo no chao e a personagem a tremer acima de 0.6.
+"miniatura": true num painel escolhe-o para a imagem da miniatura (por omissao, o primeiro painel de titulo).
 Por fala, no cenario «futuro»: "plano" (perto, geral, holo, ecra), "clima": "confissao" (luz baixa); em qualquer cenario: "pausa" (s de silencio depois), "gesto".
 Paineis da serie «IA à prova» (mensagens, placar, folha, duelo...): ver tools/paineis_prova.py. Por fala: "passo": N mostra os N primeiros
 elementos do painel e "quando": fracao da fala em que isso acontece (0.1 por omissao). No estudio normal: "plano" (ecra, perto, geral),
@@ -42,14 +45,14 @@ def gesto(quem, texto, painel_novo):
 
 def linha_temporal(spec):
     vel = spec.get("velocidade", 1.12)
-    estado = {"esq": None, "dir": None, "ecra": "grafico", "painel": None}
+    estado = {"esq": None, "dir": None, "ecra": "grafico", "painel": None, "neve": 0}
     falas, t, term, caps, trocas, passos = [], 0.3, [], [], [], []
     for fl in spec["falas"]:
         if falas and any(l in fl and fl[l] != estado[l] for l in ("esq", "dir")): t += 0.6
         for k in estado:
             if k in fl: estado[k] = fl[k]
         if fl.get("quem"):
-            a = A.gerar_voz(fl["quem"], fl["texto"], A.VEL.get(fl["quem"], vel)); dur = len(a) / 44100
+            a = A.gerar_voz(fl["quem"], fl["texto"], A.VEL.get(fl["quem"], vel) * fl.get("ritmo", 1)); dur = len(a) / 44100
         else:
             a = np.zeros(1, np.float32); dur = fl.get("dur", 3.0)
         novo = "painel" in fl
@@ -113,7 +116,7 @@ def main(path, modo="render"):
                      "rotulo": fl["rotulo"], "esq": fl["esq"], "dir": fl["dir"], "plano": fl["plano"], "clima": fl["clima"], "mochila": fl["mochila"]})
         if futuro:
             t0p = next(f_["ini"] for f_ in falas if f_["painel"] is fl["painel"])
-            segs[-1].update(painel=fl["painel"], painelT0=t0p, term=fl["term"], novo=fl["novo"])
+            segs[-1].update(painel=fl["painel"], painelT0=t0p, term=fl["term"], novo=fl["novo"], clima=fl["clima"], plano=fl["plano"], neve=fl["neve"])
     pres = []
     for lado in ("esq", "dir"):
         cur = None
@@ -141,6 +144,7 @@ def main(path, modo="render"):
     # instante para a miniatura: a fala mais longa do Tabi
     # miniatura: quadro sem interface, com o painel do titulo do episodio no ecra
     t_min = next((fl["ini"] + 1.0 for fl in falas if fl["painel"] and fl["painel"].get("tipo") in ("titulo", "ano") and fl["novo"]), 2.0)
+    t_min = next((fl["ini"] + fl["dur"] * 0.6 for fl in falas if fl["painel"] and fl["painel"].get("miniatura")), t_min)
     srv = servidor(web); url = f"http://127.0.0.1:{srv.server_address[1]}/index.html"
     try:
         if modo == "stills":
