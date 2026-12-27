@@ -9,7 +9,8 @@ Campos do telemovel.json:
   "header", "music" (0..3), "velocidade", "fim": {"titulo", "cta", "fonte"}
   "ritmo" (opcional, defeito 1.0): multiplica a duração das vozes (1.08 = 8 % mais lento) ; "pausa" (defeito 0.3 s) entre falas
   "contacto": nome no topo da conversa (ex. «Filho (número novo)»), "numero": texto pequeno por baixo
-  "gancho": {"texto": "[Novo] número, mãe?" (até 22 letras, [palavra] a lima), "cor": "alerta" | "lima", "som": "impacto" | "sms" | "alarme"}
+  "estado_ia" (opcional): texto pequeno na app de IA (defeito «a verificar a mensagem»)
+  "gancho": {"texto": "[Novo] número, mãe?" (até 22 letras, [palavra] a lima), "cor": "alerta" | "lima", "som": "impacto" | "sms" | "alarme", "volume": 0.4 (opcional, defeito 1: baixar se o som tapar a 1.ª palavra)}
   falas[]: "quem": voz (tabi, rosa, tiago, ana, burlao), "texto": o que se ouve (e se lê nas legendas)
            "ecra": "chat" (por defeito) | "ia" (app de IA com o Tabi) ; herdado pelas falas seguintes
            "msgs": [["eles" | "eu" | "ia", "texto da bolha"], ...] bolhas que aparecem durante a fala
@@ -58,7 +59,7 @@ def linha_temporal(spec):
     total = t + 2.2
     tabi = personagens.svg("tabi", ecra="onda").replace("<svg ", '<svg width="74" height="94" ', 1)
     return {"dur": total, "header": spec.get("header", "IA NO DIA A DIA"), "fim": spec["fim"], "gancho": spec.get("gancho"),
-            "contacto": spec.get("contacto", "Desconhecido"), "numero": spec.get("numero", ""), "segs": segs,
+            "contacto": spec.get("contacto", "Desconhecido"), "numero": spec.get("numero", ""), "estado_ia": spec.get("estado_ia", "a verificar a mensagem"), "segs": segs,
             "bolhas": bolhas, "tabi": tabi, "captura": dict(spec["captura"], mostra=mostra) if spec.get("captura") else None}, audios
 
 
@@ -99,7 +100,7 @@ def main(path, modo="render"):
         if b["t"] > 0.2: junta(b["t"], blip())
     for m in (tl["captura"] or {}).get("mostra", []):
         if m["t"] > 0.2: junta(m["t"], blip())
-    if spec.get("gancho"): junta(0, anim3d.som_gancho(spec["gancho"].get("som", "impacto")))
+    if spec.get("gancho"): junta(0, anim3d.som_gancho(spec["gancho"].get("som", "impacto")) * spec["gancho"].get("volume", 1))
     with wave.open(f"{WORK}/voz.wav", "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
     music.make(tl["dur"], f"{WORK}/m.wav", spec.get("music", 0))

@@ -72,7 +72,7 @@ window.setT = t => {
   const g = segEm(t), app = g.ecra;
   if (CP) captura(t, g);
   // cabecalho da app
-  if (app === 'ia') { $('av').innerHTML = TL.tabi; $('av').style.background = '#D7FF3A'; $('nm').textContent = 'Assistente IA'; $('nb').textContent = 'a verificar a mensagem'; $('inp').textContent = 'Pergunta à IA…' }
+  if (app === 'ia') { $('av').innerHTML = TL.tabi; $('av').style.background = '#D7FF3A'; $('nm').textContent = 'Assistente IA'; $('nb').textContent = TL.estado_ia; $('inp').textContent = 'Pergunta à IA…' }
   else { $('av').textContent = '?'; $('av').style.background = '#C9CFDD'; $('nm').textContent = TL.contacto; $('nb').textContent = TL.numero; $('inp').textContent = 'Mensagem' }
   // bolhas da app atual
   const vis = TL.bolhas.filter(b => b.app === app && b.t <= t).slice(-5);

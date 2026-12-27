@@ -1,0 +1,136 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.16,
+ "pausa": 0.45,
+ "contacto": "Rita (amiga)",
+ "numero": "online",
+ "estado_ia": "a ler a foto",
+ "gancho": {
+  "texto": "Manual em [alemão]?",
+  "cor": "alerta",
+  "som": "alarme"
+ },
+ "falas": [
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eu",
+     "Comprei uma fritadeira de ar. O manual está todo em alemão!"
+    ],
+    [
+     "eles",
+     "E tu sabes alemão?"
+    ]
+   ],
+   "texto": "Socorro! O manual está em alemão.",
+   "destaque": [
+    "alemão"
+   ]
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eu",
+     "Não. Toquei em todos os botões e agora apita sem parar 😅"
+    ]
+   ],
+   "texto": "Toquei em todos os botões. Agora não para de apitar!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "eu",
+     "📷 Foto da página 4"
+    ],
+    [
+     "eu",
+     "Explica-me isto em português de Portugal, passo a passo."
+    ]
+   ],
+   "titulo": "Tira uma foto à página",
+   "emoji": "camera",
+   "coracao": true,
+   "texto": "Tira uma foto à página e pede a tradução em português.",
+   "destaque": [
+    "foto",
+    "tradução"
+   ]
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eu",
+     "E porque é que apita?"
+    ]
+   ],
+   "texto": "E a máquina está a apitar porquê?"
+  },
+  {
+   "quem": "tabi",
+   "msgs": [
+    [
+     "ia",
+     "A página diz «Schublade schließen»: fechar a gaveta."
+    ],
+    [
+     "ia",
+     "Empurra a gaveta até ao fim e volta a ligar."
+    ]
+   ],
+   "titulo": "Falta fechar a gaveta",
+   "emoji": "light-bulb",
+   "texto": "Está aqui na página: a gaveta não ficou bem fechada.",
+   "destaque": [
+    "gaveta"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "msgs": [
+    [
+     "ia",
+     "Posso enganar-me. Confirma os avisos de segurança no site da marca."
+    ]
+   ],
+   "titulo": "Confirma no site da marca",
+   "emoji": "warning",
+   "texto": "Mas eu também me engano. Confirma tudo no site da marca.",
+   "destaque": [
+    "confirma"
+   ]
+  },
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eu",
+     "Já não apita! Batatas prontas 🍟"
+    ],
+    [
+     "eles",
+     "Vou já para aí!"
+    ]
+   ],
+   "texto": "Já tenho batatas! E já sei dizer gaveta em alemão."
+  }
+ ],
+ "fim": {
+  "titulo": "Guarda para o próximo manual.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "OpenAI, ajuda (dez. 2026)"
+ },
+ "caption": "Manual de instruções numa língua que não percebes? Tira uma foto e pergunta à IA.\n\nA Ana comprou uma fritadeira de ar e o manual vinha todo em alemão. Tocou em todos os botões e a máquina começou a apitar. Uma foto da página certa chegou para perceber o que faltava: fechar bem a gaveta.\n\nComo fazer:\n1. Tira uma foto nítida à página, com boa luz e uma página de cada vez. Letras muito pequenas ou tremidas dão erros.\n2. Envia a foto à app de IA e escreve: «Explica-me esta página em português de Portugal, passo a passo. Se não conseguires ler alguma parte, diz-me.»\n3. Pergunta o que não percebeste, por exemplo: «Porque é que está a apitar?»\n4. Confirma os avisos de segurança (eletricidade, calor, gás) no site oficial da marca, onde muitas vezes há o manual em português. A IA pode enganar-se.\n\nO ChatGPT aceita fotos também no plano grátis, com limites de utilização.\n\nQual foi o manual mais difícil que já te calhou?\n📩 Envia a quem nunca lê as instruções.\n\nHistória inventada para o exemplo. Fonte: OpenAI, página de ajuda sobre imagens no ChatGPT, consultada em dezembro de 2026.\n\n#inteligenciaartificial #IA #dicas #tecnologia #portugal",
+ "short": {
+  "title": "Manual de instruções em alemão? Traduz com a IA e uma foto",
+  "text": "A fritadeira da Ana só fala alemão e não para de apitar. O Tabi mostra como perceber qualquer manual com uma foto. Segue @ia.no.dia.a.dia no Instagram.\n\n#dicas #tecnologia #inteligenciaartificial"
+ }
+}

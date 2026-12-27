@@ -40,6 +40,11 @@
 | 2026-12-30 (qua, 19h00 adultos telemóvel) | Protege-te | – | A IA aprende com o que lhe contas? Desligar o treino e não colar NIF/morada (Rosa + Ana, telemóvel, 25 s) |
 | 2026-12-31 (qui, 12h30 jovens 3D) | Fim de ano | – | Resoluções 2027: 100 livros? Um plano pequeno com a IA (Tiago, 3D, cenário natal, 25 s) |
 | 2026-12-31 (qui, 19h00 adultos telemóvel) | Fim de ano | – | Mensagem de Ano Novo para o grupo da família: rascunho da IA + memória da avó (Rosa, telemóvel, 22 s) |
+| 2027-01-01 (sex, feriado, 12h30 jovens 3D) | Votos de Ano Novo | – | Feliz 2027: o Tiago acorda o Tabi, a avó Rosa adormeceu antes das passas, a resolução do Tabi é aprender a dançar (Tiago + Rosa + Tabi, 3D, cenário natal) |
+| 2027-01-01 (sex, feriado, 19h00 adultos telemóvel) | Alerta burla · IA | – | Quishing: mensagem de «empresa de portagens» com QR code para pagar 2,40 € e «último aviso»; a Ana pergunta à IA (Ana, telemóvel, 25 s) |
+| 2027-01-02 (sáb, 19h00 adultos telemóvel) | IA no dia a dia | – | Manual em alemão? Foto da página + «explica-me em português de Portugal», e confirmar a segurança no site da marca (Ana + Tabi, telemóvel, 28 s) |
+| 2027-01-03 (dom, 12h30 jovens 3D) | IA na escola | – | Amanhã há aulas e esqueci tudo! Resumo dos sumários + 5 perguntas sem espreitar (Tiago, 3D, cenário sala) |
+| 2027-01-03 (dom, 19h00 adultos telemóvel) | Primeiros passos | – | Para usar a IA tenho de pagar? Versões grátis (ChatGPT, Gemini) e «responde em português de Portugal» (Rosa + Ana, telemóvel, 26 s). Sem episódio YouTube neste domingo: Ep. 4 agendado para 17/01 |
 
 Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). Só Reels a partir daí.
 
@@ -64,6 +69,7 @@ Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). S�
 | 2026-12-28 | SMS falso «conta bloqueada devido ao ataque informático» depois da falha da app da CGD + plano B (2.º cartão, dinheiro, notificações, 2FA), Reel telemóvel | [Comunicado CGD via CM Jornal, 21 dez. 2026](https://www.cmjornal.pt/economia/amp/caixa-anuncia-reposicao-gradual-dos-servicos-e-lamenta-constrangimentos-apos-ciberataque) |
 | 2026-12-29 | Jogo retro «Modo burla» 2 (12h30 jovens): falso suporte técnico, «Olá, sou o pai» a pedir o código, deepfake em videochamada | [Google, alerta de fraudes de dez. 2026 (10 dez.)](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/), [GNR via IOL, jun. 2026](https://www.iol.pt/seguranca/burla/gnr-avisa-para-novo-metodo-de-burla-que-imita-vozes-de-familiares-tenha-atencao-a-isto/20260626/6a3e5d4fd34e28842c859ca4), [Meta, ajuda: fraude e phishing](https://www.meta.com/pt-pt/help/policies/1273750300141929/) |
 | 2026-12-29 | Falsos números de apoio ao cliente publicados em fóruns e páginas (companhias aéreas, bancos) que pedem app de acesso remoto e código, Reel telemóvel 19h00 | [Google, alerta de fraudes de dez. 2026 (10 dez.)](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/) |
+| 2027-01-01 | Quishing: mensagem de perfil falso de empresa (portagem em atraso) com QR code para pagar, Reel telemóvel 19h00 | [Google, alerta de fraudes de dez. 2026 (10 dez.)](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/), [GNR via RFM, 2026 (quishing)](https://rfm.pt/atualidade/22642/gnr-alerta-para-nova-burla-que-pode-esvaziar-a-tua-conta-bancaria-em-segundos-ve-como-evitar-perder-dinheiro) |
 | (exemplo, não publicado) | «Olá mãe»: falso filho com número novo a pedir dinheiro (exemplos/telemovel), não repetir como alerta | [GNR via IOL, jun. 2026](https://www.iol.pt/seguranca/burla/gnr-avisa-para-novo-metodo-de-burla-que-imita-vozes-de-familiares-tenha-atencao-a-isto/20260626/6a3e5d4fd34e28842c859ca4) |
 
 ## Fontes de outros posts
@@ -77,6 +83,9 @@ Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). S�
 | 2026-12-30 | [Meta, ajuda: fraude e phishing](https://www.meta.com/pt-pt/help/policies/1273750300141929/), [OpenAI, Controlos de dados](https://help.openai.com/pt-pt/articles/7730893-controlos-de-dados-faq) |
 | 2027-01-02 | [OpenAI, Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/), [Idealista (12 passas, tachos e panelas)](https://www.idealista.pt/news/node/73202) |
 | 2027-01-04 (12h30) | [TODAY via NBC, 28 jul. 2026](https://www.nbcnewyork.com/news/national-international/professor-catches-students-ai-cheating-hidden-word/6530985/), [CNN Brasil, 29 jul. 2026](https://www.cnnbrasil.com.br/inteligencia-artificial/entenda-como-um-comando-oculto-entregou-alunos-que-usaram-ia/), [Notebookcheck (texto da ordem escondida)](https://www.notebookcheck.net/University-professor-catches-32-out-of-35-students-using-AI-on-midterm.1359518.0.html) |
+| 2027-01-02 (19h00) | [OpenAI, ajuda: imagens no ChatGPT](https://help.openai.com/pt-pt/articles/8400551-chatgpt-image-inputs-faq) |
+| 2027-01-03 (12h30) | [ComparaJá, calendário escolar 2026/27](https://www.comparaja.pt/blog/calendario-escolar), [RFM, 16 dez. 2026](https://rfm.pt/atualidade/21101/ferias-de-natal-comecam-hoje-quantos-dias-de-descanso-tem-os-alunos-e-quando-voltam-as-aulas) |
+| 2027-01-03 (19h00) | [ChatGPT, planos](https://chatgpt.com/pricing/), [Gemini, planos](https://gemini.google/subscriptions/) |
 | 2026-12-21 | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [Leak, 12 dez. 2026](https://www.leak.pt/atencao-mensagens-encomendas-retidas-natal-esquema-limpa-contas) |
 
 ## Ideias ainda por usar
@@ -92,8 +101,6 @@ Criar com a IA (o tema que mais cresce nas pesquisas em Portugal; sempre com um 
 - Editar fotos com IA: o que fica falso e porque convém dizer que foi editada
 
 Primeiros passos (público 45-65 e avós):
-- Que IA usar e quanto custa: há versões grátis?
-- A IA percebe português de Portugal?
 - 3 coisas que a IA faz bem e 3 que faz mal
 - Pedir à IA para ler uma letra pequena (foto de um folheto ou receita), sem fotos de documentos pessoais
 
@@ -114,14 +121,11 @@ Trabalho:
 - Phishing escrito por IA: emails falsos cada vez mais perfeitos
 - IA na escola: preparar uma apresentação oral sem copiar (a IA faz perguntas, tu respondes)
 - IA na escola: verificar uma fonte para um trabalho
-- IA na escola: preparar o regresso às aulas em janeiro (quiz da matéria do 1.º período)
-- Alerta burla: QR codes maliciosos em mensagens de falsas empresas (relatório Google, dez. 2026)
 - IA na escola: regras da IA nos trabalhos de casa, para combinar em família
 - Protege-te: chaves de acesso (passkeys) e autenticação em 2 passos explicadas à avó
 - Protege-te: atualizações do telemóvel, porque importam
 - IA na escola: resumir um livro sem fazer batota (ler primeiro, discutir depois)
 - IA na escola: recuperar a matéria nas férias, plano de 15 minutos por dia
-- Protege-te: as fotos dos filhos nas redes e as imagens feitas por IA
 - Alerta burla: deepfake em videochamada a fingir ser familiar ou chefe (procurar alerta oficial recente)
 - IA no trabalho (próximos temas): folhas de cálculo/Excel, relatórios, apresentações, repetir o phishing no email do trabalho
 - Pedir à IA para simplificar uma carta das Finanças ou da Segurança Social (sem dados pessoais)
@@ -129,6 +133,10 @@ Trabalho:
 - Alerta burla: pagamentos sem contacto desviados (código enviado por SMS adicionado à carteira digital do burlão) (Google, dez. 2026)
 - Protege-te jovens: conversas temporárias e o que a IA guarda sobre ti
 - Jovens: o código do WhatsApp que nunca se dá (verificação em dois passos no WhatsApp)
+- Alerta burla: SMS falso de BPI/CGD com «débito de 630,50 € na Worten» e número para ligar (Cidadãos pela Cibersegurança via Postal, 27 dez. 2026), só com um ângulo IA (colar na IA antes de ligar)
+- Alerta burla: fraude do CEO com voz clonada por WhatsApp (caso de 95 milhões que passou por Portugal, Executive Digest), bom para uma quinta-feira «IA no trabalho»
+- Criar com IA (adultos): bolo-rei e Dia de Reis, um convite ou uma receita com a IA (6 de janeiro)
+- Protege-te: o que fazer quando um telemóvel novo pede para restaurar a cópia de segurança do antigo
 
 ## IA no trabalho: temas usados
 

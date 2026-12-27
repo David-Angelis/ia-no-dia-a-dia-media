@@ -1,0 +1,110 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "Portagens (empresa)",
+ "numero": "Conta de empresa",
+ "gancho": {
+  "texto": "[QR code] para pagar?",
+  "cor": "alerta",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Portagem em atraso: 2,40 €. Evite a coima de 50 €."
+    ],
+    [
+     "eles",
+     "Leia o QR code para pagar hoje. ▦"
+    ]
+   ],
+   "texto": "Portagem em atraso? Pago já pelo código!"
+  },
+  {
+   "quem": "burlao",
+   "msgs": [
+    [
+     "eles",
+     "ÚLTIMO AVISO: o valor sobe à meia-noite."
+    ]
+   ],
+   "texto": "Último aviso! O valor sobe à meia-noite."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "eu",
+     "Recebi isto de uma empresa de portagens. Pago pelo QR code?"
+    ],
+    [
+     "ia",
+     "Não leias. É quishing: um QR code falso para roubar dados e dinheiro."
+    ],
+    [
+     "ia",
+     "Empresas a sério não pedem pagamentos por QR code numa mensagem."
+    ]
+   ],
+   "titulo": "QR code? Não leias",
+   "emoji": "warning",
+   "coracao": true,
+   "texto": "Não leias! É quishing: um QR code falso para roubar dados.",
+   "destaque": [
+    "quishing",
+    "falso"
+   ]
+  },
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eu",
+     "E se eu devo mesmo uma portagem?"
+    ]
+   ],
+   "texto": "E se eu devo mesmo uma portagem?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "carimbo": "BURLA",
+   "msgs": [
+    [
+     "ia",
+     "Confirma no site oficial, escrito por ti. Nunca pelo QR code da mensagem."
+    ]
+   ],
+   "titulo": "Confirma no site oficial",
+   "emoji": "magnifying-glass-tilted-left",
+   "texto": "Confirma no site oficial, escrito por ti. Nunca pelo código.",
+   "destaque": [
+    "oficial"
+   ]
+  },
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "texto": "Portagem? Passei a passagem de ano no sofá!"
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem viajou nas festas.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "Google, dez. 2026 · GNR"
+ },
+ "caption": "Recebeste uma mensagem com um QR code para pagar uma portagem? É burla.\n\nA Ana recebeu uma mensagem de uma «empresa de portagens»: 2,40 € em atraso, coima de 50 € se não pagasse hoje, e um QR code para pagar. Depois chegou o «último aviso». Antes de pagar, colou a mensagem numa app de IA e perguntou se era verdade.\n\nChama-se quishing, burla com QR codes. No alerta de dezembro, a Google descreve mensagens de perfis falsos de empresas, com avisos urgentes de portagens por pagar ou de créditos do banco, e um QR code que instala programas para roubar os acessos ao banco. A GNR também alertou para QR codes falsos em mensagens, parquímetros e encomendas.\n\nO que fazer:\n1. Não leias QR codes que chegam em mensagens inesperadas. Uma empresa a sério não te pede pagamentos assim.\n2. Se achas que deves mesmo alguma coisa, escreve tu o endereço do site oficial ou abre a app oficial, e confirma lá.\n3. Desconfia da pressa: «último aviso», «hoje» e «coima» são as palavras de sempre.\n4. Se já pagaste ou deste dados, liga logo ao teu banco pelo número do verso do cartão e apresenta queixa na PSP, na GNR ou na PJ.\n\nUma app de IA pode ajudar a dar uma segunda opinião, mas não substitui a confirmação no site oficial.\n\nJá recebeste alguma mensagem com um QR code?\n📩 Envia a quem andou na estrada nestas festas.\n\nFontes: Google, alerta de fraudes de dezembro de 2026 (10 dez.); GNR, alerta sobre quishing, via RFM (2026).\n\n#inteligenciaartificial #IA #burlas #ciberseguranca #portugal",
+ "short": {
+  "title": "Mensagem com QR code para pagar portagem? É burla",
+  "text": "A Ana quase pagou uma portagem por um QR code numa mensagem. O Tabi explica o que é o quishing. Segue @ia.no.dia.a.dia no Instagram.\n\n#burlas #ciberseguranca #inteligenciaartificial"
+ }
+}

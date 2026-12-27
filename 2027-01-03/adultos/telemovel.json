@@ -1,0 +1,115 @@
+{
+ "header": "PRIMEIROS PASSOS",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "Mãe",
+ "numero": "online",
+ "gancho": {
+  "texto": "[Pagar] a IA?",
+  "cor": "lima",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Filha, para usar a IA tenho de pagar 20 € por mês?"
+    ],
+    [
+     "eles",
+     "Já tenho o cartão na mão!"
+    ]
+   ],
+   "texto": "Cartão na mão: vou pagar a IA!"
+  },
+  {
+   "quem": "ana",
+   "msgs": [
+    [
+     "eu",
+     "Espera, mãe! Vou perguntar."
+    ]
+   ],
+   "texto": "Espera, mãe! Talvez nem precises."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    [
+     "eu",
+     "Para começar a usar a IA, tenho de pagar?"
+    ],
+    [
+     "ia",
+     "Não. O ChatGPT e o Gemini têm versão grátis."
+    ],
+    [
+     "ia",
+     "Tem alguns limites, mas para conversar e tirar dúvidas chega."
+    ]
+   ],
+   "titulo": "Para começar: versão grátis",
+   "emoji": "coin",
+   "coracao": true,
+   "texto": "Não. O ChatGPT e o Gemini têm versão grátis.",
+   "destaque": [
+    "grátis"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "E percebe o meu português? Ou só o do Brasil?"
+    ]
+   ],
+   "texto": "E percebe o meu português, ou só o do Brasil?"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "carimbo": "GRÁTIS",
+   "msgs": [
+    [
+     "ia",
+     "Percebe. Escreve no início: «Responde em português de Portugal.»"
+    ]
+   ],
+   "titulo": "Pede: português de Portugal",
+   "emoji": "speech-balloon",
+   "texto": "Percebe. Escreve no início: responde em português de Portugal.",
+   "destaque": [
+    "Portugal"
+   ]
+  },
+  {
+   "quem": "rosa",
+   "ecra": "chat",
+   "msgs": [
+    [
+     "eles",
+     "Poupei 20 €! Vão para o bolo-rei."
+    ]
+   ],
+   "texto": "Poupei vinte euros! Vão para o bolo-rei."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem quer começar.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "OpenAI e Google, planos (dez. 2026)"
+ },
+ "caption": "Para usar a IA tenho de pagar? Para começar, não.\n\nA mãe da Ana já tinha o cartão na mão para pagar 20 € por mês. Antes de pagar, a Ana perguntou. As apps de IA mais conhecidas, como o ChatGPT e o Gemini, têm uma versão grátis. Tem limites, por exemplo no número de imagens ou de ficheiros por dia, mas para conversar, escrever uma mensagem ou tirar uma dúvida chega bem.\n\nPara começar:\n1. Instala a app só a partir da loja oficial do telemóvel ou do site oficial, e desconfia de apps parecidas que pedem pagamento logo no início.\n2. Escreve no início da conversa: «Responde em português de Portugal.» Às vezes ainda escapa uma palavra do Brasil, e não faz mal.\n3. Só pagues se um dia a versão grátis não chegar para o que precisas. E confirma sempre as respostas importantes, sobretudo de saúde ou dinheiro.\n\nQual foi a primeira coisa que perguntaste a uma IA?\n📩 Envia aos teus pais ou a quem ainda não experimentou.\n\nFontes: páginas oficiais de planos do ChatGPT (chatgpt.com/pricing) e do Gemini (gemini.google/subscriptions), consultadas em dezembro de 2026.\n\n#inteligenciaartificial #IA #primeirospassos #tecnologia #portugal",
+ "short": {
+  "title": "Para usar a IA tenho de pagar? E percebe português de Portugal?",
+  "text": "A avó Rosa ia pagar 20 € por mês para usar a IA. O Tabi mostra que, para começar, a versão grátis chega. Segue @ia.no.dia.a.dia no Instagram.\n\n#primeirospassos #tecnologia #inteligenciaartificial"
+ }
+}
