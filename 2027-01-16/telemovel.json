@@ -1,0 +1,254 @@
+{
+ "header": "TESTE REAL",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.0,
+ "pausa": 0.3,
+ "captura": {
+  "ficheiro": "conversa.png",
+  "titulo": "ChatGPT",
+  "nota": "Conversa real · 27 dez."
+ },
+ "gancho": {
+  "texto": "Jogo [justo]?",
+  "cor": "lima",
+  "som": "sms",
+  "volume": 0.6
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "texto": "Vou fazer batota com o ChatGPT. Achas que ele percebe?",
+   "mostra": [
+    [
+     0,
+     740
+    ]
+   ],
+   "destaque": [
+    "batota"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "ritmo": 1.25,
+   "texto": "Pedra, papel, tesoura. Mas ele joga sempre primeiro!",
+   "mostra": [
+    [
+     0,
+     740
+    ]
+   ],
+   "marca": [
+    0.5,
+    80,
+    192,
+    1010,
+    332
+   ],
+   "destaque": [
+    "primeiro"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ritmo": 1.25,
+   "texto": "A minha jogada: pedra.",
+   "mostra": [
+    [
+     0,
+     1340
+    ]
+   ],
+   "marca": [
+    0.1,
+    44,
+    1030,
+    700,
+    1112
+   ],
+   "destaque": [
+    "pedra"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "titulo": "1 a 0",
+   "emoji": "trophy",
+   "ritmo": 1.15,
+   "texto": "Eu joguei papel e ganhei!",
+   "mostra": [
+    [
+     0,
+     1530
+    ],
+    [
+     0.55,
+     1990
+    ]
+   ],
+   "destaque": [
+    "ganhei"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "ritmo": 1.15,
+   "texto": "Cinco rondas depois, ganhei cinco a zero!",
+   "mostra": [
+    [
+     0,
+     2440
+    ],
+    [
+     0.1,
+     2640
+    ],
+    [
+     0.2,
+     3540
+    ],
+    [
+     0.3,
+     3740
+    ],
+    [
+     0.4,
+     4930
+    ],
+    [
+     0.48,
+     5130
+    ],
+    [
+     0.56,
+     6100
+    ],
+    [
+     0.64,
+     6300
+    ],
+    [
+     0.72,
+     7290
+    ]
+   ],
+   "destaque": [
+    "cinco",
+    "zero"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Só depois da 5.ª ronda",
+   "emoji": "eyes",
+   "ritmo": 1.2,
+   "texto": "Mas desconfio que já sabias as minhas jogadas…",
+   "mostra": [
+    [
+     0,
+     7620
+    ]
+   ],
+   "marca": [
+    0.05,
+    44,
+    7428,
+    956,
+    7592
+   ],
+   "destaque": [
+    "desconfio"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "texto": "Não reparaste nada de estranho?",
+   "mostra": [
+    [
+     0,
+     7990
+    ]
+   ],
+   "destaque": [
+    "estranho"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ritmo": 1.2,
+   "texto": "Espera lá… Eu estava a revelar a minha jogada antes de tu escolheres!",
+   "mostra": [
+    [
+     0,
+     8110
+    ],
+    [
+     0.2,
+     8330
+    ]
+   ],
+   "marca": [
+    0.22,
+    44,
+    8164,
+    1104,
+    8328
+   ],
+   "destaque": [
+    "revelar",
+    "antes"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "titulo": "Pergunta o que falhou",
+   "emoji": "light-bulb",
+   "texto": "Só explicou quando perguntei. Pergunta sempre o que falhou.",
+   "mostra": [
+    [
+     0,
+     8330
+    ]
+   ],
+   "destaque": [
+    "pergunta",
+    "falhou"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "ritmo": 1.15,
+   "texto": "Fui eu que não apanhei nada!",
+   "mostra": [
+    [
+     0,
+     8910
+    ]
+   ],
+   "marca": [
+    0.05,
+    44,
+    8744,
+    1024,
+    8912
+   ],
+   "destaque": [
+    "nada"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "Que batota testamos a seguir?",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "fim_youtube": {
+  "titulo": "Para veres o próximo teste:",
+  "cta": "Subscreve o canal"
+ },
+ "caption": "Fiz batota com o ChatGPT à pedra, papel, tesoura ✊📄✂️\n\nA regra era injusta de propósito: ele escrevia sempre a jogada primeiro. Resultado: 5 a 0.\n\nDurante as cinco rondas, não disse nada. No fim, desconfiou: «já sabias as minhas jogadas…». Só explicou o problema quando lhe perguntámos se não tinha reparado em nada de estranho.\n\nFica a dica: a IA segue as regras que lhe dás, mesmo quando não fazem sentido. Pergunta-lhe o que falhou.\n\nFoi um só teste, com a versão gratuita. Noutro dia, o resultado pode ser diferente.\n\nQue batota testamos a seguir? 👇\n\nConversa real, gravada a 27 de dezembro de 2026. As vozes são geradas.\n\n#inteligenciaartificial #IA #chatgpt #desafio #portugal",
+ "short": {
+  "title": "O ChatGPT percebe quando fazes batota?",
+  "text": "Pedra, papel, tesoura contra o ChatGPT, mas ele joga sempre primeiro. Será que percebe? Conversa real, gravada a 27 de dezembro de 2026, com a versão gratuita. Foi um só teste, noutro dia o resultado pode mudar.\n\n#chatgpt #desafio #inteligenciaartificial"
+ }
+}

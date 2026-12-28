@@ -18,6 +18,8 @@ O Buffer descarrega daqui as imagens e os videos atraves de `raw.githubuserconte
   - `python3 tools/retro.py <pasta>/cena.json [stills]` : jogo de plataformas retro em pixel art original (o Tiago entra na televisão; inimigos = burlas); modelo: `exemplos/retro/cena.json`
   - Modo jogo (vidas, pontos, «NÍVEL», sons de 8 bits): campo `jogo` do `cena.json`; modelo: `exemplos/modo-jogo/cena.json`
   - Abertura de impacto: campo `gancho` do `cena.json` (texto gigante, vinheta, som, grande plano); modelos: `2026-12-19/cena.json` e `2026-12-21/cena.json`
+  - Nova fórmula (aprovada pelo David, teste de 11 a 31/01/2027): uma história em vez de uma lição. O problema já a acontecer, a personagem enterra-se, uma reviravolta, um só conselho do Tabi e um fim com graça; modelos: `2027-01-12`, `2027-01-14` e `2027-01-16`
+  - Fim próprio para o YouTube: campo `fim_youtube` (cena.json e telemovel.json), que grava também `short-youtube.mp4`
   - Primeira fala (regra aprovada pelo David, 27/12/2026): começar pela frase mais intrigante do Reel, o problema já a acontecer, e nunca pela resposta. O contexto vem na 2.ª fala. O som do gancho entra logo no primeiro segundo
   - `python3 tools/fim_youtube.py reel.mp4 short.mp4` : versão YouTube de um Reel, com o botão final «Subscreve o canal» em vez de «Segue @ia.no.dia.a.dia» (pedido do David, 27/12/2026). O Reel do Instagram não muda; usar em todos os Shorts tirados de um Reel
   - `python3 tools/intro.py` : intro de 2,6 s dos vídeos longos do YouTube, depois do gancho (aprovada pelo David a 25/12/2026). Reels e Shorts ficam sem intro, logótipo ou assinatura

@@ -1,0 +1,151 @@
+{
+ "header": "IA NA ESCOLA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.0,
+ "pausa": 0.3,
+ "cenario": "aula",
+ "gancho": {
+  "texto": "Ao [quadro]!",
+  "cor": "alerta",
+  "som": "impacto",
+  "mensagem": {
+   "de": "Trabalho de Filosofia",
+   "texto": "Excelente, Tiago! 19/20"
+  }
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "dir": "professor",
+   "gesto": "susto",
+   "ritmo": 1.15,
+   "texto": "O professor adorou o meu trabalho. Estou tramado!",
+   "destaque": [
+    "adorou",
+    "tramado"
+   ]
+  },
+  {
+   "quem": "professor",
+   "gesto": "explica",
+   "ritmo": 1.2,
+   "texto": "Vem explicá-lo à turma, Tiago!",
+   "destaque": [
+    "turma"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "susto",
+   "ritmo": 1.1,
+   "texto": "Explicar?! Nem o li! Foi a IA.",
+   "destaque": [
+    "explicar"
+   ]
+  },
+  {
+   "quem": "professor",
+   "gesto": "aponta",
+   "titulo": "Paradigma = ?",
+   "emoji": "red-question-mark",
+   "texto": "Escreveste «paradigma». O que é?",
+   "destaque": [
+    "paradigma"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "texto": "É um país. Perto do Paraguai!",
+   "destaque": [
+    "país",
+    "paraguai"
+   ],
+   "imagem": {
+    "svg": "mapa.svg",
+    "titulo": "Mapa do Tiago"
+   }
+  },
+  {
+   "quem": "professor",
+   "pausa": 0.6,
+   "camara": [
+    "A"
+   ],
+   "texto": "E qual é a capital?",
+   "destaque": [
+    "capital"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "som_fim": "falha",
+   "pausa": 1.0,
+   "ritmo": 1.2,
+   "texto": "É a Cidade do Paradigma!",
+   "imagem": {
+    "svg": "mapa-capital.svg",
+    "titulo": "Mapa do Tiago"
+   }
+  },
+  {
+   "quem": "professor",
+   "ritmo": 1.2,
+   "texto": "Curioso. No teu trabalho, não era um país.",
+   "destaque": [
+    "não"
+   ],
+   "documento": {
+    "titulo": "TRABALHO DO TIAGO",
+    "nota": "19/20",
+    "linhas": [
+     "O que é um paradigma?",
+     "#Um paradigma é um modelo que orienta a forma de pensar."
+    ],
+    "revela": [
+     0.2,
+     0.8
+    ]
+   }
+  },
+  {
+   "quem": "tabi",
+   "centro": "tabi",
+   "gesto": "explica",
+   "coracao": true,
+   "camara": [
+    "C"
+   ],
+   "texto": "Tiago, se não sabes explicar, não é teu.",
+   "destaque": [
+    "explicar",
+    "teu"
+   ]
+  },
+  {
+   "quem": "tiago",
+   "mala": "tiago",
+   "camara": [
+    "M"
+   ],
+   "texto": "Então já não vou lá de férias?",
+   "destaque": [
+    "férias"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "Qual foi a tua pior resposta ao quadro?",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "fim_youtube": {
+  "titulo": "O Tiago vai tentar outra vez.",
+  "cta": "Subscreve o canal"
+ },
+ "caption": "19 em 20… até o professor pedir para explicar 😅\n\nO Tiago entregou um trabalho feito pela IA sem o ler. No papel, estava excelente. Ao quadro, o «paradigma» passou a ser um país perto do Paraguai.\n\nA regra do Tabi é simples: se não sabes explicar, não é teu. Antes de entregar, conta o trabalho em voz alta a alguém, sem olhar para o texto.\n\nQual foi a tua pior resposta ao quadro? Conta nos comentários 👇\n📩 Envia ao colega que também já fez isto.\n\nHistória inventada. As vozes são geradas.\n\n#inteligenciaartificial #IA #escola #estudantes #portugal",
+ "short": {
+  "title": "Sabes explicar o trabalho que a IA fez por ti?",
+  "text": "O professor adorou o trabalho do Tiago e chamou-o ao quadro. Só há um problema: foi a IA que o escreveu, e o Tiago nem o leu. Se não sabes explicar, não é teu.\n\n#escola #inteligenciaartificial #estudantes"
+ }
+}
