@@ -45,6 +45,9 @@
 | 2027-01-02 (sáb, 19h00 adultos telemóvel) | IA no dia a dia | – | Não para de apitar! Manual em alemão: foto da página + «explica-me em português de Portugal», e confirmar a segurança no site da marca (Ana + Tabi, telemóvel, 28 s) |
 | 2027-01-03 (dom, 12h30 jovens 3D) | IA na escola | – | Amanhã há aulas e esqueci tudo! Resumo dos sumários + 5 perguntas sem espreitar (Tiago, 3D, cenário sala) |
 | 2027-01-03 (dom, 19h00 adultos telemóvel) | Primeiros passos | – | Para usar a IA tenho de pagar? Versões grátis (ChatGPT, Gemini) e «responde em português de Portugal» (Rosa + Ana, telemóvel, 26 s). Sem episódio YouTube neste domingo: Ep. 4 agendado para 17/01 |
+| 2027-01-12 (ter, nova fórmula, à espera da aprovação do David) | Alerta burla · IA | – | O chefe pede 5 000 € em segredo, mas está ao pé da impressora: voz copiada (Ana + chefe + Tabi, 3D) |
+| 2027-01-14 (qui, nova fórmula, à espera da aprovação do David) | IA na escola | – | «Ao quadro!»: o Tiago tem de explicar o trabalho da IA e inventa um país, o Paradigma (Tiago + professor + Tabi, 3D, cenário aula) |
+| 2027-01-16 (sáb, nova fórmula, à espera da aprovação do David) | Teste real | – | Pedra, papel, tesoura com o ChatGPT a jogar sempre primeiro: 5 a 0, conversa real gravada pelo David a 27/12/2026 (Tiago + Tabi, telemóvel, modo captura) |
 
 Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). Só Reels a partir daí.
 
@@ -86,6 +89,7 @@ Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). S�
 | 2027-01-02 (19h00) | [OpenAI, ajuda: imagens no ChatGPT](https://help.openai.com/pt-pt/articles/8400551-chatgpt-image-inputs-faq) |
 | 2027-01-03 (12h30) | [ComparaJá, calendário escolar 2026/27](https://www.comparaja.pt/blog/calendario-escolar), [RFM, 16 dez. 2026](https://rfm.pt/atualidade/21101/ferias-de-natal-comecam-hoje-quantos-dias-de-descanso-tem-os-alunos-e-quando-voltam-as-aulas) |
 | 2027-01-03 (19h00) | [ChatGPT, planos](https://chatgpt.com/pricing/), [Gemini, planos](https://gemini.google/subscriptions/) |
+| 2027-01-12 | [4gnews, 4 mai. 2026](https://4gnews.pt/nova-burla-usa-ia-para-imitar-a-voz-do-teu-chefe/), [PJ via Renascença, 9 fev. 2026](https://rr.pt/noticia/pais/2026/02/09/policia-judiciaria-alerta-para-aumento-da-ceo-fraud-em-portugal/458726/) |
 | 2026-12-21 | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [Leak, 12 dez. 2026](https://www.leak.pt/atencao-mensagens-encomendas-retidas-natal-esquema-limpa-contas) |
 
 ## Ideias ainda por usar

@@ -1,0 +1,134 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 2,
+ "velocidade": 1.12,
+ "ritmo": 1.0,
+ "pausa": 0.3,
+ "cenario": "escritorio",
+ "aderecos": {
+  "cenario": [
+   "impressora"
+  ]
+ },
+ "tristes": [
+  "chefe"
+ ],
+ "gancho": {
+  "texto": "Só entre [nós]…",
+  "cor": "alerta",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "ana",
+   "esq": "ana",
+   "telefone": [
+    "ana"
+   ],
+   "gesto": "susto",
+   "texto": "O meu chefe quer cinco mil euros. Em segredo!",
+   "destaque": [
+    "cinco",
+    "mil",
+    "segredo"
+   ]
+  },
+  {
+   "quem": "burlao",
+   "ritmo": 1.1,
+   "texto": "Faz já a transferência, Ana. Não contes a ninguém.",
+   "destaque": [
+    "transferência",
+    "ninguém"
+   ],
+   "imagem": {
+    "svg": "chamada.svg",
+    "titulo": "«Não contes a ninguém»"
+   }
+  },
+  {
+   "quem": "ana",
+   "texto": "É a voz dele! Qual é a conta?",
+   "destaque": [
+    "voz"
+   ]
+  },
+  {
+   "quem": "burlao",
+   "ritmo": 1.1,
+   "texto": "Vou mandar-te a conta. E não me ligues.",
+   "destaque": [
+    "ligues"
+   ],
+   "imagem": {
+    "svg": "banco.svg",
+    "titulo": "Quase…"
+   }
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "centro": "chefe",
+   "gesto": "parado",
+   "camara": [
+    "O",
+    "C"
+   ],
+   "som": "lata",
+   "ritmo": 1.15,
+   "texto": "Ana, quem é aquele, ao pé da impressora?",
+   "destaque": [
+    "aquele"
+   ]
+  },
+  {
+   "quem": "ana",
+   "gesto": "susto",
+   "camara": [
+    "A"
+   ],
+   "texto": "O meu chefe! Então quem está ao telefone?!",
+   "destaque": [
+    "quem"
+   ]
+  },
+  {
+   "quem": "tabi",
+   "telefone": [],
+   "coracao": true,
+   "titulo": "Desliga e liga-lhe tu",
+   "emoji": "telephone-receiver",
+   "ritmo": 1.2,
+   "texto": "É uma voz copiada com inteligência artificial. Desliga, e liga-lhe tu.",
+   "destaque": [
+    "copiada",
+    "inteligência",
+    "artificial",
+    "desliga"
+   ]
+  },
+  {
+   "quem": "ana",
+   "camara": [
+    "A"
+   ],
+   "texto": "Cinco mil euros? Ele nem me paga o café!",
+   "destaque": [
+    "café"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "E tu, ligavas ao teu chefe?",
+  "cta": "Segue @ia.no.dia.a.dia"
+ },
+ "fim_youtube": {
+  "titulo": "Para não caíres na próxima:",
+  "cta": "Subscreve o canal"
+ },
+ "caption": "O chefe liga, tem pressa e pede segredo. E se não for ele? 📞\n\nCom IA, é possível copiar uma voz a partir de poucos segundos de áudio. Já houve um caso em que uma voz falsa de uma responsável «confirmou» uma transferência urgente.\n\nO que fazer:\n✅ Desliga.\n✅ Liga tu para o número que já conheces.\n✅ Urgente e secreto ao mesmo tempo? Desconfia.\n\nE tu, ligavas ao teu chefe para confirmar?\n📩 Envia a quem trata dos pagamentos na tua empresa.\n\nHistória inventada, burla real. Fontes: 4gnews (4 mai. 2026) e Polícia Judiciária, via Renascença (9 fev. 2026). As vozes são geradas.\n\n#inteligenciaartificial #IA #burlas #trabalho #portugal",
+ "short": {
+  "title": "O teu chefe pede dinheiro em segredo: é burla?",
+  "text": "A Ana recebe uma chamada do chefe: cinco mil euros, já, e sem contar a ninguém. Mas o chefe está ao pé da impressora. Com IA, é possível copiar uma voz: desliga e liga tu para o número que já conheces. História inventada, burla real. Fontes: 4gnews (4 mai. 2026) e Polícia Judiciária, via Renascença (9 fev. 2026).\n\n#burlas #inteligenciaartificial #trabalho"
+ }
+}

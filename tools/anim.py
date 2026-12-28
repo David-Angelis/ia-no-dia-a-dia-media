@@ -39,7 +39,8 @@ VOZES = {
     "ana": "rubberband=pitch=1.28:pitchq=quality:transients=smooth:detector=soft:window=standard,equalizer=f=3000:t=q:w=1:g=3",
 }
 # velocidade propria (>1 mais devagar); as outras usam a "velocidade" do JSON
-VEL = {"rosa": 1.38, "burlao": 1.22, "tiago": 1.22, "ana": 1.3}
+VOZES["professor"] = "rubberband=pitch=0.92:pitchq=quality,equalizer=f=2800:t=q:w=1:g=2"  # mais grave, sem efeito de telefone
+VEL = {"professor": 1.25, "rosa": 1.38, "burlao": 1.22, "tiago": 1.22, "ana": 1.3}
 WORK = "/tmp/anim_work"
 
 
