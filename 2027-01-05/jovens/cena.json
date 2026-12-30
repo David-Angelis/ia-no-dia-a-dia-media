@@ -1,0 +1,79 @@
+{
+ "header": "ALERTA BURLA · IA",
+ "music": 1,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "cenario": "sala",
+ "gancho": {
+  "texto": "Só [1,99 €] de portes?",
+  "cor": "alerta",
+  "som": "sms",
+  "mensagem": {
+   "de": "Prémios e Passatempos",
+   "texto": "Parabéns! Ganhaste uns auscultadores. Paga só 1,99 € de portes."
+  }
+ },
+ "falas": [
+  {
+   "quem": "tiago",
+   "esq": "tiago",
+   "telefone": ["tiago"],
+   "gesto": "festa",
+   "texto": "Ganhei uns phones! Só pago os portes!"
+  },
+  {
+   "quem": "tabi",
+   "dir": "tabi",
+   "titulo": "Prémio a pagar? Burla",
+   "emoji": "warning",
+   "gesto": "susto",
+   "texto": "Espera! Um prémio verdadeiro não te pede dinheiro.",
+   "destaque": ["dinheiro"]
+  },
+  {
+   "quem": "tiago",
+   "texto": "Mas a página tem fotos e milhares de seguidores!"
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Passo 1: vê o perfil",
+   "emoji": "magnifying-glass-tilted-left",
+   "texto": "Fotos feitas com IA e conta criada esta semana.",
+   "destaque": ["IA", "semana"]
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Passo 2: site oficial",
+   "emoji": "shield",
+   "coracao": true,
+   "texto": "Confirma na página oficial da marca. E nunca dês o cartão.",
+   "destaque": ["oficial", "cartão"]
+  },
+  {
+   "quem": "tiago",
+   "gesto": "susto",
+   "texto": "Não há sorteio! E eu já partilhei com vinte amigos…"
+  },
+  {
+   "quem": "tabi",
+   "titulo": "Prémio a pagar? É burla.",
+   "emoji": "stop-sign",
+   "texto": "Então avisa os vinte. Prémio que se paga é burla."
+  }
+ ],
+ "fim": {
+  "titulo": "Envia ao amigo que entra em todos os passatempos.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "24 Notícias, dez. 2026 · EBA"
+ },
+ "fim_youtube": {
+  "titulo": "Para não caíres na próxima burla:",
+  "cta": "Subscreve o canal"
+ },
+ "caption": "Ganhaste um prémio e só tens de pagar os portes? É burla.\n\nO Tiago recebeu uma mensagem de uma página de passatempos: tinha ganho uns auscultadores e só faltava pagar 1,99 € de portes. A página tinha fotos bonitas e milhares de seguidores, por isso parecia de confiança. Mas as fotos eram feitas com IA e a conta tinha sido criada nessa semana.\n\nNo início de dezembro, o 24 Notícias juntou vários alertas de prémios falsos: pedem uma taxa ou os portes, ou os dados do banco, e pedem-te para partilhares a mensagem com vários grupos ou amigos, para a burla chegar a mais gente. As autoridades europeias de supervisão financeira também avisam que os burlões usam a IA para criar perfis falsos.\n\nO que fazer:\n1. Um prémio verdadeiro não te pede dinheiro, nem para os portes, nem os dados do cartão.\n2. Vê o perfil com atenção: conta recente, fotos perfeitas demais e comentários todos iguais são maus sinais.\n3. Confirma o passatempo na página oficial da marca, procurada por ti, e não pelo link da mensagem.\n4. Se já deste os dados do cartão, conta logo aos teus pais e liguem ao banco.\n\nQue prémio te disseram que tinhas ganho sem teres participado?\n📩 Envia ao amigo que entra em todos os passatempos.\n\nFontes: 24 Notícias, «Burlas de Natal: falsas lojas online, mensagens dos CTT e prémios fraudulentos», 5 de dezembro de 2026; EBA, EIOPA e ESMA, guia «Fraudes e burlas financeiras online num mundo de IA».\n\n#inteligenciaartificial #IA #burlas #segurancaonline #portugal",
+ "short": {
+  "title": "Ganhaste um prémio mas tens de pagar os portes? É burla",
+  "text": "O Tiago ganhou uns auscultadores numa página de passatempos e só faltava pagar os portes. O Tabi mostra porque é burla. Subscreve o canal para mais vídeos. Segue @ia.no.dia.a.dia no Instagram.\n\n#burlas #segurancaonline #inteligenciaartificial"
+ }
+}
