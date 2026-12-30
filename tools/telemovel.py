@@ -7,7 +7,7 @@ analisa a mensagem. Vozes PT-PT (tools/voz.py), legendas grandes palavra a palav
 
 Campos do telemovel.json:
   "header", "music" (0..3), "velocidade", "fim": {"titulo", "cta", "fonte"}
-  "ritmo" (opcional, defeito 1.0): multiplica a duração das vozes (1.08 = 8 % mais lento) ; "pausa" (defeito 0.3 s) entre falas
+  "ritmo" (opcional, defeito 1.0): multiplica a duração das vozes (1.08 = 8 % mais lento) ; "pausa" (defeito 0.3 s) entre falas (os dois também por fala)
   "contacto": nome no topo da conversa (ex. «Filho (número novo)»), "numero": texto pequeno por baixo
   "estado_ia" (opcional): texto pequeno na app de IA (defeito «a verificar a mensagem»)
   "gancho": {"texto": "[Novo] número, mãe?" (até 22 letras, [palavra] a lima), "cor": "alerta" | "lima", "som": "impacto" | "sms" | "alarme", "volume": 0.4 (opcional, defeito 1: baixar se o som tapar a 1.ª palavra)}
@@ -20,6 +20,7 @@ Modo captura (gravação REAL de uma conversa, em vez de bolhas desenhadas):
   "captura": {"ficheiro": "conversa.png", "titulo": "ChatGPT", "nota": "Conversa real"} (imagem alta com a conversa inteira)
   e em cada fala "mostra": [[fração da fala, y em px da imagem], ...] (até onde a conversa está visível)
   e "marca": [fração, x0, y0, x1, y1] (moldura lima à volta de uma resposta). Modelo: 2027-01-05/adultos/telemovel.json
+"fim_youtube" (opcional): como em anim3d.py, grava tambem short-youtube.mp4 com outro cartao final. Modelo: 2027-01-16/telemovel.json
 Modelo: exemplos/telemovel/telemovel.json
 """
 import functools, json, os, re, shutil, subprocess, sys
@@ -40,7 +41,7 @@ def linha_temporal(spec):
     for i, fl in enumerate(spec["falas"]):
         ecra = fl.get("ecra", ecra)
         q = fl["quem"]
-        a = anim.gerar_voz(q, fl["texto"], round(anim.VEL.get(q, vel) * ritmo, 3))
+        a = anim.gerar_voz(q, fl["texto"], round(anim.VEL.get(q, vel) * fl.get("ritmo", ritmo), 3))
         d = len(a) / 44100
         msgs = fl.get("msgs", [])
         tot = sum(len(m[1]) + 12 for m in msgs) or 1; acc = t
@@ -55,7 +56,7 @@ def linha_temporal(spec):
                      "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None, "carimbo": fl.get("carimbo"),
                      "marca": {"t": t + fl["marca"][0] * d, "caixa": fl["marca"][1:]} if fl.get("marca") else None})
         mostra += [{"t": 0 if (i == 0 and f == 0) else t + f * d, "y": y} for f, y in fl.get("mostra", [])]
-        audios.append((t, a)); t += d + pausa
+        audios.append((t, a)); t += d + fl.get("pausa", pausa)
     total = t + 2.2
     tabi = personagens.svg("tabi", ecra="onda").replace("<svg ", '<svg width="74" height="94" ', 1)
     return {"dur": total, "header": spec.get("header", "IA NO DIA A DIA"), "fim": spec["fim"], "gancho": spec.get("gancho"),
@@ -105,11 +106,9 @@ def main(path, modo="render"):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
     music.make(tl["dur"], f"{WORK}/m.wav", spec.get("music", 0))
     dest = os.path.join(pasta, "reel.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{out}/%05d.jpg", "-i", f"{WORK}/voz.wav", "-i", f"{WORK}/m.wav",
-                    "-filter_complex", "[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5,aresample=44100,alimiter=limit=0.8:level=0[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", dest], check=True)
+    anim3d.codificar(out, WORK, dest)
     print("ok", dest, round(tl["dur"], 1), "s")
+    anim3d.final_youtube(spec, tl, web, out, WORK, pasta)
 
 
 if __name__ == "__main__":

@@ -45,6 +45,11 @@
 | 2027-01-02 (sáb, 19h00 adultos telemóvel) | IA no dia a dia | – | Não para de apitar! Manual em alemão: foto da página + «explica-me em português de Portugal», e confirmar a segurança no site da marca (Ana + Tabi, telemóvel, 28 s) |
 | 2027-01-03 (dom, 12h30 jovens 3D) | IA na escola | – | Amanhã há aulas e esqueci tudo! Resumo dos sumários + 5 perguntas sem espreitar (Tiago, 3D, cenário sala) |
 | 2027-01-03 (dom, 19h00 adultos telemóvel) | Primeiros passos | – | Para usar a IA tenho de pagar? Versões grátis (ChatGPT, Gemini) e «responde em português de Portugal» (Rosa + Ana, telemóvel, 26 s). Sem episódio YouTube neste domingo: Ep. 4 agendado para 17/01 |
+| 2027-01-05 (ter, 12h30 jovens 3D) | Alerta burla · IA | – | Só 1,99 € de portes? Falso passatempo: página com fotos feitas com IA e conta recente, prémio que se paga (Tiago + Tabi, 3D, cenário sala, 28 s) |
+| 2027-01-06 (qua, 19h00 adultos telemóvel) | Protege-te (confiança: «Perguntei à IA… e enganou-se») | – | Recusaram a troca! A IA garantiu 14 dias por lei, mas só valem para compras online; talão de troca e «pede a fonte» (Ana + Tabi, telemóvel, 23 s) |
+| 2027-01-12 (ter, nova fórmula, à espera da aprovação do David) | Alerta burla · IA | – | O chefe pede 5 000 € em segredo, mas está ao pé da impressora: voz copiada (Ana + chefe + Tabi, 3D) |
+| 2027-01-14 (qui, nova fórmula, à espera da aprovação do David) | IA na escola | – | «Ao quadro!»: o Tiago tem de explicar o trabalho da IA e inventa um país, o Paradigma (Tiago + professor + Tabi, 3D, cenário aula) |
+| 2027-01-16 (sáb, nova fórmula, à espera da aprovação do David) | Teste real | – | Pedra, papel, tesoura com o ChatGPT a jogar sempre primeiro: 5 a 0, conversa real gravada pelo David a 27/12/2026 (Tiago + Tabi, telemóvel, modo captura) |
 
 Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). Só Reels a partir daí.
 
@@ -70,6 +75,7 @@ Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). S�
 | 2026-12-29 | Jogo retro «Modo burla» 2 (12h30 jovens): falso suporte técnico, «Olá, sou o pai» a pedir o código, deepfake em videochamada | [Google, alerta de fraudes de dez. 2026 (10 dez.)](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/), [GNR via IOL, jun. 2026](https://www.iol.pt/seguranca/burla/gnr-avisa-para-novo-metodo-de-burla-que-imita-vozes-de-familiares-tenha-atencao-a-isto/20260626/6a3e5d4fd34e28842c859ca4), [Meta, ajuda: fraude e phishing](https://www.meta.com/pt-pt/help/policies/1273750300141929/) |
 | 2026-12-29 | Falsos números de apoio ao cliente publicados em fóruns e páginas (companhias aéreas, bancos) que pedem app de acesso remoto e código, Reel telemóvel 19h00 | [Google, alerta de fraudes de dez. 2026 (10 dez.)](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/) |
 | 2027-01-01 | Quishing: mensagem de perfil falso de empresa (portagem em atraso) com QR code para pagar, Reel telemóvel 19h00 | [Google, alerta de fraudes de dez. 2026 (10 dez.)](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/), [GNR via RFM, 2026 (quishing)](https://rfm.pt/atualidade/22642/gnr-alerta-para-nova-burla-que-pode-esvaziar-a-tua-conta-bancaria-em-segundos-ve-como-evitar-perder-dinheiro) |
+| 2027-01-05 | Falsos passatempos nas redes sociais: prémio que pede portes ou dados do cartão, perfil com fotos geradas por IA, pedido para partilhar, Reel 3D 12h30 jovens | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [EBA/EIOPA/ESMA, guia sobre fraudes na era da IA (PT)](https://www.eba.europa.eu/sites/default/files/2026-01/fa63af9a-bafd-4821-baee-48c7c8fb6490/Online%20financial%20frauds%20and%20scams%20in%20an%20AI%20world_PT.pdf) |
 | (exemplo, não publicado) | «Olá mãe»: falso filho com número novo a pedir dinheiro (exemplos/telemovel), não repetir como alerta | [GNR via IOL, jun. 2026](https://www.iol.pt/seguranca/burla/gnr-avisa-para-novo-metodo-de-burla-que-imita-vozes-de-familiares-tenha-atencao-a-isto/20260626/6a3e5d4fd34e28842c859ca4) |
 
 ## Fontes de outros posts
@@ -86,6 +92,8 @@ Nota: os carrosséis foram suprimidos a 22/12/2026 (chegavam a 3-12 pessoas). S�
 | 2027-01-02 (19h00) | [OpenAI, ajuda: imagens no ChatGPT](https://help.openai.com/pt-pt/articles/8400551-chatgpt-image-inputs-faq) |
 | 2027-01-03 (12h30) | [ComparaJá, calendário escolar 2026/27](https://www.comparaja.pt/blog/calendario-escolar), [RFM, 16 dez. 2026](https://rfm.pt/atualidade/21101/ferias-de-natal-comecam-hoje-quantos-dias-de-descanso-tem-os-alunos-e-quando-voltam-as-aulas) |
 | 2027-01-03 (19h00) | [ChatGPT, planos](https://chatgpt.com/pricing/), [Gemini, planos](https://gemini.google/subscriptions/) |
+| 2027-01-12 | [4gnews, 4 mai. 2026](https://4gnews.pt/nova-burla-usa-ia-para-imitar-a-voz-do-teu-chefe/), [PJ via Renascença, 9 fev. 2026](https://rr.pt/noticia/pais/2026/02/09/policia-judiciaria-alerta-para-aumento-da-ceo-fraud-em-portugal/458726/) |
+| 2027-01-06 (19h00) | [DECO PROteste, trocas e devoluções (abr. 2026)](https://www.deco.proteste.pt/familia-consumo/direitos-consumidor/dicas/trocas-devolucoes-direitos-consumidor-explicados), [RFM, 16 dez. 2026](https://rfm.pt/atualidade/24503/compras-de-natal-estes-sao-os-presentes-que-podes-nao-conseguir-trocar-ou-devolver) |
 | 2026-12-21 | [24 Notícias, 5 dez. 2026](https://24noticias.sapo.pt/vida/artigos/burlas-de-natal-falsas-lojas-online-mensagens-dos-ctt-e-premios-fraudulentos-saiba-como-se-proteger), [Leak, 12 dez. 2026](https://www.leak.pt/atencao-mensagens-encomendas-retidas-natal-esquema-limpa-contas) |
 
 ## Ideias ainda por usar
@@ -109,7 +117,7 @@ Privacidade:
 - O que acontece às fotos que envias a uma IA
 
 Confiança:
-- Série «Perguntei à IA… e enganou-se»: saúde, direito, dinheiro (com o porquê de confirmar)
+- Série «Perguntei à IA… e enganou-se»: saúde, dinheiro (direito já usado a 06/01/2027: trocas de prendas)
 
 Trabalho:
 
@@ -137,6 +145,9 @@ Trabalho:
 - Alerta burla: fraude do CEO com voz clonada por WhatsApp (caso de 95 milhões que passou por Portugal, Executive Digest), bom para uma quinta-feira «IA no trabalho»
 - Criar com IA (adultos): bolo-rei e Dia de Reis, um convite ou uma receita com a IA (6 de janeiro)
 - Protege-te: o que fazer quando um telemóvel novo pede para restaurar a cópia de segurança do antigo
+- Jovens: «moedas grátis» e prémios falsos em jogos online, que pedem o login da conta (Malwarebytes, jul. 2026; procurar alerta mais recente)
+- Saldos de janeiro: lojas falsas e anúncios com descontos impossíveis feitos com IA (procurar alerta oficial de janeiro)
+- Perguntei à IA e enganou-se: prazo para entregar um documento ou pagar um imposto (confirmar sempre no Portal das Finanças)
 
 ## IA no trabalho: temas usados
 

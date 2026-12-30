@@ -1,0 +1,78 @@
+{
+ "header": "IA NO DIA A DIA",
+ "music": 3,
+ "velocidade": 1.12,
+ "ritmo": 1.08,
+ "pausa": 0.45,
+ "contacto": "Loja (apoio ao cliente)",
+ "numero": "Conta de empresa",
+ "estado_ia": "a procurar a fonte",
+ "gancho": {
+  "texto": "[Recusaram] a troca!",
+  "cor": "lima",
+  "som": "sms"
+ },
+ "falas": [
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "msgs": [
+    ["eles", "Lamentamos, sem defeito não fazemos trocas."],
+    ["eu", "Mas a IA disse-me que a lei dá 14 dias!"]
+   ],
+   "texto": "Não trocam? A IA garantiu que era lei!"
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "msgs": [
+    ["eu", "Disseste que a loja tem de trocar a prenda. Qual é a fonte?"],
+    ["ia", "Enganei-me. Os 14 dias são para compras online ou à distância."],
+    ["ia", "Numa loja física, a troca depende das regras da própria loja."]
+   ],
+   "titulo": "14 dias? Só online",
+   "emoji": "balance-scale",
+   "coracao": true,
+   "texto": "Enganei-me: os catorze dias são só para compras online.",
+   "destaque": ["online"]
+  },
+  {
+   "quem": "ana",
+   "ecra": "chat",
+   "msgs": [
+    ["eu", "E com o talão de troca que veio com a prenda?"]
+   ],
+   "texto": "Espera! E o talão de troca que veio no saco?"
+  },
+  {
+   "quem": "ana",
+   "carimbo": "RESOLVIDO",
+   "msgs": [
+    ["eles", "Com talão de troca, sim. Traga a camisola com a etiqueta."]
+   ],
+   "texto": "Trocam! Só não posso contar à minha sogra."
+  },
+  {
+   "quem": "tabi",
+   "ecra": "ia",
+   "titulo": "Lei ou dinheiro? Pede a fonte",
+   "emoji": "magnifying-glass-tilted-left",
+   "texto": "Leis, saúde ou dinheiro? Pede a fonte e confirma. Até a mim.",
+   "destaque": ["fonte"]
+  }
+ ],
+ "fim": {
+  "titulo": "Envia a quem ainda tem prendas por trocar.",
+  "cta": "Segue @ia.no.dia.a.dia",
+  "fonte": "DECO PROteste · RFM, dez. 2026"
+ },
+ "fim_youtube": {
+  "titulo": "Para mais dicas como esta:",
+  "cta": "Subscreve o canal"
+ },
+ "caption": "A loja é obrigada a trocar uma prenda de que não gostaste? Nem sempre, e a IA pode baralhar isto.\n\nA Ana recebeu uma camisola da sogra e foi trocá-la. A loja recusou: sem defeito, não fazia trocas. Ela tinha perguntado a uma app de IA, que lhe garantiu que a lei dava 14 dias. Quando pediu a fonte, a resposta mudou: os 14 dias são para compras online. A conversa é uma reconstituição, mas esta confusão é comum.\n\nO que diz a DECO PROteste:\n1. Numa loja física, a loja não é obrigada a trocar um produto só porque não gostaste. Só há troca se a loja o anunciar, e nas condições que ela definir.\n2. Nas compras online, tens 14 dias a contar da entrega para devolver sem dar razões, com algumas exceções, como os produtos personalizados.\n3. Se o produto tiver defeito, a garantia legal é de 3 anos, comprado em loja ou online.\n\nSe a prenda trouxe talão de troca, lê as condições: costuma facilitar a troca, mas não obriga a loja a devolver o dinheiro.\n\nE com a IA: quando a pergunta é sobre leis, saúde ou dinheiro, pede a fonte e confirma num site oficial. A IA ajuda quase sempre, mas às vezes mistura regras parecidas e diz tudo com a mesma certeza.\n\nQue prenda tiveste de ir trocar este Natal?\n📩 Envia a quem ainda tem prendas por trocar.\n\nFontes: DECO PROteste, «Trocas e devoluções: direitos do consumidor explicados», abril de 2026; RFM, «Compras de Natal: estes são os presentes que podes não conseguir trocar ou devolver», 16 de dezembro de 2026.\n\n#inteligenciaartificial #IA #direitosdoconsumidor #compras #portugal",
+ "short": {
+  "title": "A loja é obrigada a trocar uma prenda? A IA enganou-se",
+  "text": "A Ana quis trocar uma prenda e a IA garantiu-lhe que a lei dava 14 dias. Só vale para compras online. Subscreve o canal para mais vídeos. Segue @ia.no.dia.a.dia no Instagram.\n\n#direitosdoconsumidor #compras #inteligenciaartificial"
+ }
+}

@@ -7,7 +7,7 @@ Requer: Node + Playwright (Chromium) e three.js: `cd tools/anim3d && npm install
 Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
   "header", "music", "velocidade", "fim": {"titulo", "cta", "fonte"}
   "ritmo" (opcional, por defeito 1.0): multiplica a duração das vozes (1.12 = 12 % mais lento) ; "pausa" (por defeito 0.3 s) entre falas
-  "cenario": "sala" (defeito) | "cozinha" | "escritorio" | "festa" (sala no dia a seguir a passagem de ano) | "natal" (sala com árvore de Natal, luzes, presentes e neve na janela; o Tabi põe um gorro de Pai Natal)
+  "cenario": "sala" (defeito) | "cozinha" | "escritorio" | "aula" | "festa" (sala no dia a seguir a passagem de ano) | "natal" (sala com árvore de Natal, luzes, presentes e neve na janela; o Tabi põe um gorro de Pai Natal)
   "gorro" (opcional): true/false força o gorro de Pai Natal do Tabi noutro cenário (por defeito só no cenário natal)
   falas[]: "quem", "texto", "esq", "dir", "telefone", "chamada" (como em anim.py; esq/dir/telefone passam as falas seguintes)
            "titulo": quando uma fala TRAZ um titulo, aparece um cartao lima no topo durante essa fala (o gancho da 1.a fala
@@ -22,7 +22,7 @@ Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
            Substitui o cartao da 1.a fala. A capa do Reel deve ser um quadro do gancho (thumbnailOffset 800).
            "coracao": true numa fala (normalmente o conselho mais util do Tabi): um coracao pulsa no ecra durante essa fala,
                     para lembrar o gosto sem o pedir por palavras.
-           "gesto": "susto" da uma cara assustada (olhos grandes, boca aberta), tambem quando a personagem se cala.
+           "gesto": "parado" deixa os bracos quietos ; "susto" da uma cara assustada (olhos grandes, boca aberta), tambem quando a personagem se cala.
            "documento" (opcional numa fala): folha grande no ecra, com a personagem em baixo:
                     {"titulo": "...", "nota": "Reconstituição", "linhas": ["texto", "#frase escondida"], "revela": [0.4, 0.9]}
                     Uma linha com # e branca no branco ate um marcador lima a revelar entre essas fracoes da fala (sem "revela": ja revelada).
@@ -32,11 +32,17 @@ Campos do cena.json (os de tools/anim.py, mais alguns opcionais):
            "medidor": [["CERTEZA", 100], ["VERDADE", 0]]: barras no topo, em vez do cartao.
            "som": "lata" | "fanfarra" | "falha" antes da fala ; "som_fim": o mesmo, no fim ; "pausa": silencio (s) depois desta fala ; "ritmo": so para esta fala ; "gesto": "puxa" (maos na cabeca, a puxar a panela).
   "aderecos" (opcional): {"tiago": ["panela"], "tabi": ["chapeu"]} ; "tristes": ["tiago"] (boca triste quando se cala). Modelo destes campos (e do cenario "festa"): 2027-01-02/jovens/cena.json.
+           "camara": ["C"] (opcional): escolhe os planos desta fala (letras de PL em cena.html; "C" = personagem do centro).
+           "mala": "tiago" (opcional): a personagem segura uma mala de viagem durante a fala.
+           Quem fala sem estar em cena (voz ao telefone): a camara fica em quem ouve.
+  "aderecos": {"cenario": ["impressora"]}: impressora avariada no escritorio, com o "chefe" (ao centro) a bater-lhe.
+  "fim_youtube" (opcional): {"titulo", "cta"}: grava tambem short-youtube.mp4, igual ao Reel mas com este cartao final.
+  Modelos: 2027-01-12/cena.json (chefe) e 2027-01-14/cena.json (cenario "aula", professor, mala).
   "jogo" (opcional, Reels em formato jogo de video): {"vidas": 3}. Mostra no topo as vidas (coracoes) e a pontuacao (★).
            Em cada fala, opcional: "nivel": "NÍVEL 1" (bandeira grande ao comecar a fala, com som), "pontos": 100 (a pontuacao
            sobe com «+100», clarao lima e som de moeda), "vida": -1 (um coracao parte-se, clarao vermelho, «-1 VIDA», som de erro).
            Modelo: exemplos/modo-jogo/cena.json.
-Personagens: tabi, rosa, tiago, ana, burlao. Uma personagem nova num lado entra a saltar; a que sai desliza para fora.
+Personagens: tabi, rosa, tiago, ana, burlao, chefe (sem voz), professor. Uma personagem nova num lado entra a saltar; a que sai desliza para fora.
 O 1.o quadro ja mostra o cartao da 1.a fala e a 1.a palavra (gancho). Planos de camara automaticos: um por fala (falas longas tem dois), plano geral nas «festas» e no fim.
 """
 import functools, http.server, json, os, re, shutil, subprocess, sys, threading
@@ -48,7 +54,7 @@ import anim, emoji, music, voz
 FPS = 30
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DIR3D = os.path.join(AQUI, "anim3d")
-WORK = "/tmp/anim3d_work"
+WORK = os.environ.get("ANIM3D_WORK", "/tmp/anim3d_work")  # outra pasta permite gerar dois Reels ao mesmo tempo
 X = {"esq": -1.15, "dir": 1.15, "centro": 0}
 PARAGEM = {"para", "com", "uma", "que", "não", "nao", "dos", "das", "aos", "num", "numa", "teu", "tua", "isto", "isso", "mais", "como", "pelo", "pela"}
 
@@ -129,7 +135,7 @@ def linha_temporal(spec, pasta="."):
         if i == 0 and words: words[0]["t0"] = 0  # gancho visivel logo no 1.o quadro
         segs.append({"quem": q, "t0": t, "t1": t + d, "env": anim.envelope(a).tolist(), "words": words, "card": card,
                      "gesto": gesto, "telefone": list(estado["telefone"]), "chamada": fl.get("chamada") if isinstance(fl.get("chamada"), str) else ("CHAMADA" if fl.get("chamada") else None),
-                     "esq": estado["esq"], "dir": estado["dir"], "centro": estado["centro"], "documento": fl.get("documento"), "medidor": fl.get("medidor"), "som": fl.get("som"), "som_fim": fl.get("som_fim"),
+                     "esq": estado["esq"], "dir": estado["dir"], "centro": estado["centro"], "documento": fl.get("documento"), "mala": fl.get("mala"), "medidor": fl.get("medidor"), "som": fl.get("som"), "som_fim": fl.get("som_fim"),
                      "imagem": dict(fl["imagem"], svg=open(os.path.join(pasta, fl["imagem"]["svg"])).read()) if fl.get("imagem") else None, "coracao": emoji.svg("red-heart", 190) if fl.get("coracao") else None})
         audios.append((t, a))
         t += d + fl.get("pausa", pausa)
@@ -147,7 +153,8 @@ def linha_temporal(spec, pasta="."):
     # planos de camara
     planos, conta = [], {}
     for i, s in enumerate(segs):
-        x = next((X[l] for l in ("esq", "centro") if s["quem"] == s[l]), X["dir"])
+        x = next((X[l] for l in ("esq", "centro") if s["quem"] == s[l]),
+                 X["dir"] if s["quem"] == s["dir"] or not s["esq"] else X["esq"])  # voz fora de cena: a camara fica em quem ouve
         ini = 0 if i == 0 else s["t0"] - 0.3
         fim = segs[i + 1]["t0"] - 0.3 if i + 1 < len(segs) else s["t1"] + 0.1
         if s["documento"] or s["imagem"]:
@@ -159,6 +166,7 @@ def linha_temporal(spec, pasta="."):
             alt = ("A", "O") if s["quem"] == "tabi" else ("A", "B")
             seq = [alt[(n + j) % 2] for j in range(max(1, int(np.ceil((fim - ini) / 2.6))))]  # um corte, no maximo, a cada 2,6 s
             if i == 0 and spec.get("gancho"): g0 = "H" if "panela" in spec.get("aderecos", {}).get(s["quem"], []) else "G"; seq = [g0] if g0 == "H" or fim - ini <= 1.8 else ["G", "A"]
+        seq = spec["falas"][i].get("camara") or seq
         passo = (fim - ini) / len(seq)
         for j, tp in enumerate(seq):
             planos.append({"t0": ini + j * passo, "t1": ini + (j + 1) * passo, "tipo": tp, "x": x})
@@ -228,6 +236,28 @@ def servidor(pasta):
     return srv
 
 
+def codificar(quadros, work, dest):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{quadros}/%05d.jpg", "-i", f"{work}/voz.wav", "-i", f"{work}/m.wav",
+                    "-filter_complex", "[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5,aresample=44100,alimiter=limit=0.8:level=0[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", dest], check=True)
+
+
+def final_youtube(spec, tl, web, quadros, work, pasta):
+    """Volta a gravar so os quadros do cartao final com "fim_youtube" e junta tudo em short-youtube.mp4."""
+    if not spec.get("fim_youtube"): return
+    json.dump(dict(tl, fim=spec["fim_youtube"]), open(f"{web}/tl.json", "w"), ensure_ascii=False)
+    i0, n = int(tl["segs"][-1]["t1"] * FPS), int(tl["dur"] * FPS)
+    json.dump([i / FPS for i in range(i0, n)], open(f"{work}/tempos_yt.json", "w"))
+    srv = servidor(web)
+    try:
+        subprocess.run(["node", os.path.join(DIR3D, "render.js"), f"http://127.0.0.1:{srv.server_address[1]}/index.html", quadros, f"{work}/tempos_yt.json", "1080", "1920", str(i0)], check=True, cwd=DIR3D)
+    finally:
+        srv.shutdown()
+    codificar(quadros, work, os.path.join(pasta, "short-youtube.mp4"))
+    print("ok", os.path.join(pasta, "short-youtube.mp4"))
+
+
 def main(path, modo="render"):
     spec = json.load(open(path)); pasta = os.path.dirname(os.path.abspath(path))
     preparar_node()
@@ -239,7 +269,7 @@ def main(path, modo="render"):
     json.dump(tl, open(f"{WORK}/web/tl.json", "w"), ensure_ascii=False)
     if modo == "stills":
         ts = ([0, 0.4] if tl["gancho"] else []) + [max(0.05, (s["t0"] + s["t1"]) / 2) for s in tl["segs"]] + [tl["dur"] - 0.5]
-        out = "/tmp/anim3d_stills"
+        out = WORK.replace("_work", "_stills")
     else:
         ts = [i / FPS for i in range(int(tl["dur"] * FPS))]
         out = f"{WORK}/fr"
@@ -275,11 +305,9 @@ def main(path, modo="render"):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
     music.make(tl["dur"], f"{WORK}/m.wav", spec.get("music", 0))
     dest = os.path.join(pasta, "reel.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{out}/%05d.jpg", "-i", f"{WORK}/voz.wav", "-i", f"{WORK}/m.wav",
-                    "-filter_complex", "[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5,aresample=44100,alimiter=limit=0.8:level=0[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", dest], check=True)
+    codificar(out, WORK, dest)
     print("ok", dest, round(tl["dur"], 1), "s")
+    final_youtube(spec, tl, f"{WORK}/web", out, WORK, pasta)
 
 
 if __name__ == "__main__":
